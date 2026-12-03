@@ -1,6 +1,6 @@
 ---
 title: Školák
-autor: Nikolaj Dirozo
+autor: Nikolaj Dorizo
 vydal: Mateřídouška
 rok: "1950"
 ---

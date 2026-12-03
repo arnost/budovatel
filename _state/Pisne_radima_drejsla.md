@@ -5,8 +5,6 @@ rok: "1956"
 
 <a href="/img/state/pisne_radima_drejsla.jpg"><img src="/img/state/pisne_radima_drejsla_nahled.jpg" width="300" height="426" alt="Obálka sborníku Písně Radima Drejsla s portrétem od Miloše Pošara" align="right" hspace="10"></a>
 
-*Popis sborníku, ze kterého jsou noty většiny Drejslových písní na budovatel.cz. Napsáno pro budovatel.cz.*
-
 Repertoární sborník č. 22 *Písně Radima Drejsla* vydal Ústřední dům československé armády ve spolupráci s Ministerstvem školství a kultury; vyšel 26. října 1956, tři a půl roku po skladatelově smrti, jako „materiály pro kulturně umělecké kroužky a soubory“. Sestavil ho, úvodní studii a poznámky k písním napsal Jiří Válek, který ve stejném roce vydal i monografii [Písně radosti a mládí](/state.phtml/predmluva_pisne_radosti_a_mladi). Metodické poznámky k nácviku připsal Václav Vaniš, korekturu a hudební revizi udělal Miroslav Ryšavý. Na obálce je olejový portrét Drejsla v důstojnické uniformě od malíře Miloše Pošara, jeho kamaráda z vojny.
 
 Písně jsou otištěné v úplných partiturách tak, jak je hrál Armádní umělecký soubor Víta Nejedlého: sóla, sbor, malý orchestr nebo harmoniky s kytarou, většinou s akordovými značkami. Instrumentace napsali kromě Drejsla i Alexej Fried, Jan Fadrhons, Oldřich Flosman, Lubomír Železný, Miloš Vacek, Vladimír Sommer, Svatopluk Havelka a další. Pro web jsme z nich přepsali melodii s akordy a celý text.

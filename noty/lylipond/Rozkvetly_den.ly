@@ -1,62 +1,87 @@
-\version "2.20.0"
+\version "2.24.0"
 \header {
-        title = "Rozkvetlý den" 
-        composer = "Radim Drejsl" 
-	poet = "Miloslav Zachata" 
+        title = "Rozkvetlý den"
+        composer = "Radim Drejsl"
+        poet = "Miloslav Zachata"
 }
 
-melody =  \relative c'' { 
-\clef treble       
-\time 4/4 
-\key es \major 
-c8. es16 c8 r r2 | bes8. c16 bes2. |
-as8 g f g as4 bes | g2. r4 |
+melody =  \relative c'' {
+        \clef treble
+        \time 4/4 \key c \minor \tempo "Radostně, ne rychle" 4=100
+c8. es16 c8 r r2 | bes8. c16 bes2. | as8 g f g as4 bes | g2. r4 |
 as8 g f g as4 bes | g2 es4 r | es8 d c d es4 f | d2. r4 |
-c'8. es16 c8 r r2 | bes8. c16 bes2. |
-as8 g f g as4 bes | g2. r4 |
-as8 g f g as4 bes | g2 es4 r | es8 d c d es4 f | d1 |
-\key c\major 
+\repeat volta 2 {
+\key c \minor
+c'8. es16 c2. | bes8. c16 bes2. | as8 g f g as4 bes | g2. r4 |
+as8 g f g as4 bes | g2 es4 r | es8 d c d es4 f | d2. r4 |
+\key c \major
 e2 d4 c | g'2 r8 g a b | c4 g f e | g2 r8 g a b |
-c4 g f e | a g a g | f a g f8 e | d2. r4 | 
-<e g >2 <a d,>4 <a c,> | <g b>2 r8 <g b>8 <a c> <b d> |
-<c e>4 <c g> <a f> <g e> | <g b>2 r8 <g b>8 <a c> <b d> |
-<c e>4 <c g> <a f> <g c,> | <f a >8 <a c>4 q8 ( q4 )  <a f> | 
-d, f f b, | d8 c d e g g a b | <c e>4 <c g> <a f> <g c,> | <f a >8 <a c>4 q8 ( q4 ) <a f> | d, f f <g d'> | c1 |
-
+c4 g f e | a g a g | f a g f8 e | d2. r4 |
+<e g>2 <d a'>4 <c a'> | <g' b>2 r8 <g b> <a c> <b d> |
+<c e>4 <g c> <f a> <e g> | <g b>2 r8 <g b> <a c> <b d> |
+<c e>4 <g c> <e g> <c e> | <f a>8 <a c>4 q8 ~ q4 <f a> | d4 f f b, |
+<< { \voiceTwo d8 c d e } \new Voice { \voiceOne g2 } >> \oneVoice g8 <g b> <a c> <b d> |
+<c e>4 <g c> <e g> <c e> | <f a>8 <a c>4 q8 ~ q4 <f a> | d4 f f <g d'> |
+}
+\alternative {
+  { c1 ~ | c4 r r2 }
+  { c1 ~ | c1 ~ | c4 r r2 \bar "|." }
+}
 }
 
 text = \lyricmode {
-Bez chle -- ba nej -- de jíst a bez vo -- dy nej -- de pít,
-bez o -- čí se ne -- dá dí -- vat,
-bez ra -- do -- sti nej -- de žít.
-Ať je tak, ne -- bo tak, ze ži -- vo -- ta ví -- ce má,
-je -- nom ten kdo ži -- vot ži -- je, 
-než ten, kter -- rý ne -- vní -- má.
-Že kaž -- dý den za -- čí -- ná tmou, kon -- čí slun -- cem sta -- čí
-se je -- nom tro -- chu po -- roz -- hléd -- nout, 
-ko -- lik je ko -- lem krás,
-dým z~to -- vá -- ren a hou -- fy dě -- tí nad pís -- kem,
-ti -- sí -- cem vě -- cí ži -- vot roz -- kvé -- tá a roz -- ví -- jí
-se, roz -- ví -- jí se v~nás, ti -- sí -- cem vě -- cí ži -- vot roz
--- kvé -- tá a roz -- ví -- jí se v~nás.
-
+Bez chle -- ba nej -- de jíst a bez vo -- dy ne -- jde pít,
+bez ra -- do -- sti ne -- lze zpí -- vat a bez lás -- ky ne -- jde žít.
+Ať pr -- ší, či je mráz, ze ži -- vo -- ta vždyc -- ky má
+je -- nom ten, kdo ži -- vot ži -- je, než ten, kte -- rý ne -- vní -- má,
+že ka -- ždý den za -- čí -- ná tmou, kon -- čí slun -- cem,
+sta -- čí se je -- nom tro -- chu po -- roz -- hléd -- nout, ko -- lik je ko -- lem krás,
+dým z~to -- vá -- ren a hou -- fy dě -- tí nad pí -- skem,
+ti -- sí -- cem vě -- cí ži -- vot roz -- kvé -- tá a roz -- ví -- jí se,
+roz -- ví -- jí se v~nás, ti -- sí -- cem vě -- cí ži -- vot roz -- kvé -- tá
+a roz -- ví -- jí se v~nás. v~nás.
 }
 
-accompaniment =\chordmode {
-		}
+textB = \lyricmode {
+\repeat unfold 28 { \skip 1 }
+Co při -- jde, až li -- dé za -- po -- me -- nou co je žal,
+člo -- vě -- ku pak víc ne -- zbu -- de, než a -- by se stá -- le smál
+na ka -- ždý den, kte -- rý mu kouk -- ne do o -- ken
+se bu -- de mu -- set z~do -- mu po -- roz -- hléd -- nout, ko -- lik je ko -- lem krás,
+den do -- ko -- řán je bo -- ha -- tý tak ja -- ko lán,
+}
 
- \score {
-      <<
-         \new ChordNames {
+accompaniment = \chordmode {
+c1:m c:m7 as2 bes:7 es1 as2 bes:7 es1 es2 c:m6 g1
+\repeat volta 2 {
+c1:m c:m7 f2:m7 bes:7 es1 f2:m7 bes:7 es1 es2 c:m6 g1
+c1 g:7 c g:7 c a:7 d:m7 d2:m g:7
+c1 g:7 c g:7
+c1 f d2:m g:7 c1 c1 f d2:m7 g:7
+}
+\alternative {
+  { c2 a4:m f c1 }
+  { c1 c c }
+}
+}
+
+\score {
+        <<
+          \new ChordNames {
              \set chordChanges = ##t
               \accompaniment
             }
-
-          \new Voice = "one" { \autoBeamOn \melody }
+          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
           \new Lyrics \lyricsto "one" \text
-       >>
-         \midi  { \tempo 4=120 }
-         \layout { linewidth = 20.0\cm  }
- }
+          \new Lyrics \lyricsto "one" \textB
+        >>
+        \layout { line-width = 18.0\cm }
+}
 
-
+\score {
+        \unfoldRepeats <<
+          \new ChordNames \accompaniment
+          \new Voice { \melody }
+        >>
+        \midi { \tempo 4=100 }
+}

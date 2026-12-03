@@ -1,0 +1,38 @@
+---
+title: Dopis vojákovi
+obdobi: budovatelske
+music: Radim Drejsl
+text: Miroslav Kroh
+---
+
+Dneska vám, chlapci na vojně,  
+pozdravení posílám,  
+do hor, do údolí,  
+až půjdu v poli,  
+ať letí jako vítr k nám.  
+*Sbor:* Do hor, do údolí, až půjdeme v poli, ať letí jako vítr k nám.  
+
+Růžičko moje voňavá,  
+komu já tě asi dám?  
+Chlapci rozmilému,  
+vojáku statečnému,  
+tomu, koho ráda mám.  
+*Sbor:* Chlapci rozmilému, vojáku statečnému, tomu, koho ráda mám.  
+
+Země nám kvete jako sad,  
+jako lípy, jež máš rád.  
+Ať v nás roste síla,  
+aby zvítězila,  
+v boji musíš vytrvat.  
+*Sbor:* Ať v nás roste síla, aby zvítězila, v boji musíš vytrvat!  
+
+Vám chci, chlapci, zazpívat,  
+až budete v poli stát,  
+že jsme spolu s vámi  
+srdcem, myšlenkami,  
+každý z nás všecky vás má rád.  
+*Sbor:* Že jste spolu s námi srdcem, myšlenkami, každý z nás všecky vás má rád.  
+
+*[Radim Drejsl](/state.phtml/radim_drejsl) ji složil pro Armádní umělecký soubor mezi druhou polovinou roku 1951 a začátkem roku 1952, kdy se po pochodových a žertovných písních začal věnovat lyrické písni; Jiří Válek ji spolu s [Ukolébavkou](/pisen.phtml/ukolebavka) a [Písní o Fučíkovi](/pisen.phtml/pisen_o_fucikovi) řadí k nejlepším Drejslovým lyrickým písním.*
+
+*Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

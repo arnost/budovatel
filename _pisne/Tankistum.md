@@ -33,6 +33,6 @@ neleknem' se ran.
 
 *Refrén*
 
-*Píseň složil [Radim Drejsl](/state.phtml/radim_drejsl) v roce 1950 pro Armádní umělecký soubor Víta Nejedlého a rychle zdomácněla mezi vojáky. Původně se jmenovala Sláva tankům, pod tímto názvem ji uvádí monografie Jiřího Válka (1956) i soupis na české Wikipedii. S Miroslavem Krohem napsal Drejsl i další vojenské písně a Kroh pro něj začal psát libreto opery o Janu Želivském, kterou po Drejslově smrti zhudebnil Miloš Vacek.*
+*Píseň složil [Radim Drejsl](/state.phtml/radim_drejsl) v roce 1950 pro Armádní umělecký soubor Víta Nejedlého a rychle zdomácněla mezi vojáky. Původně se jmenovala Sláva tankům: podle Jiřího Válka napadl Drejsla nápěv rovnou s těmito slovy a Kroh pak text dopsal k hotové melodii. S Miroslavem Krohem napsal Drejsl i další vojenské písně a Kroh pro něj začal psát libreto opery o Janu Želivském, kterou po Drejslově smrti zhudebnil Miloš Vacek.*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

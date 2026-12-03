@@ -14,31 +14,32 @@ Když se ráno vstávalo, budíček krutě zněl,
 já jsem vstával poslední, až když přišel velitel.  
 *Sbor:* Pravdu má, až když přišel velitel.  
 
-Velitel šel ke kufru: „Ukaž mi, co tam máš!“  
-Já tam nemám celkem nic, jenom galimatyáš.  
+Velitel šel ke kufru: „Ukaž mně, co tam máš?“  
+Já tam neměl celkem nic, jenom galimatyáš.  
 *Sbor:* Jenom galimatyáš.  
 
-Tak mi v nudných rajonech míjely všední dny,  
+Pak mi v nudných rajonech míjely všední dny,  
 že jsem nechtěl pořádek, dělal jsem ho za všechny.  
-
-*Sbor:*  
-Poslyšte však, co se stalo, co lajdáka předělalo:  
+*Sbor:* Poslyšte však, co se stalo, co lajdáka předělalo.  
 
 Přišla doba vánoční, o které z nás každý snil,  
 v rámci velké nadílky jsem dárky s psaním rozbalil.  
 *Sbor:* Nadílku vánoční, dárky s psaním rozbalil.  
+Poslyšte, co v psaní bylo, co lajdáka zahanbilo.  
 
 Pionýři píšou tři: „My ve tvých stopách jdem,  
 my chceme býti v učení jak ty vzorným vojákem.“  
-*Sbor:* Jééé!  
+*Sbor:* Juj!  
 
-Že to psaní zabralo, rota poznala,  
+*Sbor:* Že to psaní zabralo, rota poznala,  
 hned po svátcích vánočních nová éra nastala.  
-Místo jeho, kavalec, oku lahodí,  
-v morálce i výcviku s celou rotou závodí,  
-ze všech starých neřestí nic ho neláká,  
+
+Výstroj jeho, kavalec, oku lahodí,  
+v morálce i výcviku s celou rotou závodí.  
+
+Ze všech starých neřestí nic ho neláká,  
 je první v rotě kandidát na vzorného vojáka.  
 
 *Vojenskou častušku složil [Radim Drejsl](/state.phtml/radim_drejsl) na text Miroslava Kroha v roce 1951 pro Armádní umělecký soubor Víta Nejedlého. Ještě téhož roku ji soubor nahrál pro Supraphon (71019-M) se sólistou Jindřichem Jandou; na druhé straně desky je Drejslova častuška Voják a sršeň. Noty vyšly v Repertoárním sborníku Ústředního domu armády Písně Radima Drejsla (1956).*
 
-*Text přepsán poslechem z nahrávky.*
+*Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956); na nahrávce se text v několika slovech liší.*

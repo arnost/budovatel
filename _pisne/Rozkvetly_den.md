@@ -6,35 +6,28 @@ text: Miloslav Zachata
 youtube: ziqK55Wbr34
 ---
 
-
 Bez chleba nejde jíst a bez vody nejde pít,  
-bez očí se nedá dívat,  
-bez radosti nejde žít.  
-Ať je tak, nebo tak,   
-ze života více má,  
-jenom ten kdo život žije,   
-než ten, kterrý nevnímá.  
+bez radosti nelze zpívat a bez lásky nejde žít.  
 
-  
-
-Že každý den začíná tmou, končí sluncem   
-stačí se jenom trochu porozhlédnout,   
-kolik je kolem krás,  
+Ať prší, či je mráz, ze života vždycky má  
+jenom ten, kdo život žije, než ten, který nevnímá,  
+že každý den začíná tmou, končí sluncem,  
+stačí se jenom trochu porozhlédnout, kolik je kolem krás,  
 dým z továren a houfy dětí nad pískem,  
-tisícem věcí život rozkvétá   
-a rozvíjí se, rozvíjí se v nás,   
-tisícem věcí život rozkvétá a rozvíjí se v~nás.
 
-  
+*Refrén:*  
+tisícem věcí život rozkvétá a rozvíjí se,  
+rozvíjí se v nás,  
+tisícem věcí život rozkvétá a rozvíjí se v nás.  
 
-Co příjde, až lidé, zapomenou co je žal,
-člověku pak víc nezbude, než aby se stále smál.
-na každý den, který mu koukne do oken,
-se bude musit z domu porozhlédnout,   
-kolik je kolem krás,  
-den dokořán je bohatý tak jako lán  
-tisícem věcí život rozkvétá   
-a rozvíjí se, rozvíjí se v nás,   
-tisícem věcí život rozkvétá a rozvíjí se v~nás.
+Co přijde, až lidé zapomenou co je žal,  
+člověku pak víc nezbude, než aby se stále smál  
+na každý den, který mu koukne do oken,  
+se bude muset z domu porozhlédnout, kolik je kolem krás,  
+den dokořán je bohatý tak jako lán,  
+
+*Refrén*
 
 *[Radim Drejsl](/state.phtml/radim_drejsl) napsal píseň v roce 1949 pro Lidový soubor konzervatoře. Refrén ho podle monografie Jiřího Válka napadl rovnou s vlastním politickým textem „Dál, jsme už dál, o dvacet procent nad normál a ještě tři stupínky a zesmutní mistr Churchill a Maršál“ (Maršál je Marshallův plán). Nepolitický text, podle kterého dostala píseň název, napsal po domluvě se skladatelem jeho spolužák Miloslav Zachata (1925–1970), později televizní režisér a scenárista.*
+
+*Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

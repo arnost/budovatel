@@ -11,6 +11,7 @@ budu_cekat_mileho_zpatky_z_letu: {takt: "2/4", tonina: "d moll", od: "c'", do: "
 budujeme: {takt: "4/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}
 byl_jest_v_kunstate: {takt: "2/4", tonina: "A dur", od: "fis'", do: "e''", rozsah: "malá septima", pultony: 10, prvni: 0}
 castuska_do_svedomi: {takt: "3/4", tonina: "D dur", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
+castuska_o_nejmilejsich: {takt: "2/4", tonina: "G dur", od: "d'", do: "f''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 5}
 cesty: {takt: "3/4", tonina: "F dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -7}
 chceme_mir: {takt: "4/4", tonina: "As dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 clovek_mezi_hvezdami: {takt: "4/4", tonina: "C dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
@@ -26,6 +27,7 @@ do_daleka_prostira_se_rodna_zem: {takt: "4/4", tonina: "As dur", od: "f'", do: "
 do_prace_jiz: {takt: "4/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 dobre_je_ze_uz_neni_pana: {takt: "2/4", tonina: "A dur", od: "e'", do: "d''", rozsah: "malá septima", pultony: 10, prvni: 0}
 dohnat_a_predehnat: {takt: "2/2", tonina: "f moll", od: "f'", do: "f''", rozsah: "oktáva", pultony: 12, prvni: 1}
+dopis_vojakovi: {takt: "4/4", tonina: "A dur", od: "dis'", do: "fis''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 0}
 drug_tito: {takt: "4/4", tonina: "G dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: 0}
 dubinuska: {takt: "2/4", tonina: "f moll", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 3}
 dva_sokoli: {takt: "4/4", tonina: "g moll", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 7}
@@ -65,6 +67,7 @@ jaci_jsou_ti_cesi: {takt: "2/4", tonina: "A dur", od: "e'", do: "a''", rozsah: "
 jaro_na_fronte: {takt: "4/4", tonina: "b moll", od: "c'", do: "b''", rozsah: "oktáva a malá septima", pultony: 22, prvni: 0}
 jde_dal_po_uralu_capajeva_voj: {takt: "2/4", tonina: "B dur", od: "es'", do: "d''", rozsah: "velká septima", pultony: 11, prvni: 5}
 jde_frantik_kolem_zahradky: {takt: "", tonina: ""}
+jdem_a_jdem: {takt: "4/4", tonina: "c moll", od: "d'", do: "f''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 0}
 jen_dal: {takt: "4/4", tonina: "D dur", od: "d'", do: "fis''", rozsah: "oktáva a velká tercie", pultony: 16, prvni: 0}
 jeste_nikdy_nebylo: {takt: "2/4", tonina: "D dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -1}
 jsou_li_krasne_mlade_kvety_v_maji: {takt: "4/4", tonina: "f moll", od: "f'", do: "f''", rozsah: "oktáva", pultony: 12, prvni: 7}
@@ -72,6 +75,7 @@ k_1_maji_1934: {takt: "4/4", tonina: "E dur", od: "cis'", do: "e''", rozsah: "ok
 k_1_maji_sebestik: {takt: "2/4", tonina: "A dur", od: "e'", do: "e''", rozsah: "oktáva", pultony: 12, prvni: -5}
 kalinka: {takt: "2/4", tonina: "g moll", od: "f'", do: "f''", rozsah: "oktáva", pultony: 12, prvni: 0}
 kamaradi: {takt: "4/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
+kandidat: {takt: "2/4", tonina: "B dur", od: "c'", do: "g''", rozsah: "oktáva a kvinta", pultony: 19, prvni: -4}
 kantata_o_stalinovi: {takt: "4/4", tonina: "g moll", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
 kde_je_jan_zizka: {takt: "4/4", tonina: "A dur", od: "f'", do: "d''", rozsah: "velká sexta", pultony: 9, prvni: 0}
 kdo_by_vas_vojaci: {takt: "2/4", tonina: "D dur"}
@@ -161,6 +165,7 @@ pionyrska_pochodova_grossman: {takt: "4/4", tonina: "F dur", od: "c'", do: "d''"
 pionyrska_pochodova_starokadomskij: {takt: "2/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}
 pionyrsky_satek: {takt: "2/4", tonina: "D dur", od: "cis'", do: "d''", rozsah: "oktáva a malá sekunda", pultony: 13, prvni: -3}
 pisen_albanske_armady: {takt: "4/4", tonina: "F dur", od: "a", do: "f''", rozsah: "oktáva a malá sexta", pultony: 20, prvni: 0}
+pisen_bitevnich_letcu: {takt: "4/4", tonina: "d moll", od: "A", do: "fis'", rozsah: "oktáva a velká sexta", pultony: 21, prvni: -2}
 pisen_brigady: {takt: "2/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 pisen_ceskych_sedlaku: {takt: "4/4", tonina: "F dur", od: "f'", do: "d''", rozsah: "velká sexta", pultony: 9, prvni: 0}
 pisen_frontoveho_sofera: {takt: "4/4", tonina: "C dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
@@ -171,6 +176,7 @@ pisen_k_taborovemu_ohni: {takt: "4/4", tonina: "d moll", od: "c'", do: "as''", r
 pisen_komunisticke_strane: {takt: "2/2", tonina: "G dur", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 pisen_kosmonautu: {takt: "4/4", tonina: "F dur", od: "h", do: "f''", rozsah: "oktáva a tritón", pultony: 18, prvni: -1}
 pisen_krumpacu: {takt: "2/4", tonina: "C dur", od: "g'", do: "f''", rozsah: "malá septima", pultony: 10, prvni: 0}
+pisen_kulometnych_cet: {takt: "4/4", tonina: "f moll", od: "c", do: "es'", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 7}
 pisen_letce: {takt: "2/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 7}
 pisen_miru: {takt: "2/4", tonina: "D dur", od: "a", do: "e''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 0}
 pisen_mladych_brigadniku: {takt: "2/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 2}
@@ -180,6 +186,7 @@ pisen_nejstastnejsich: {takt: "2/4", tonina: "G dur", od: "d'", do: "d''", rozsa
 pisen_o_arcibiskupu_zbynkovi: {takt: "", tonina: "C dur", od: "h", do: "d''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: -2}
 pisen_o_bratrstvi: {takt: "4/4", tonina: "G dur", od: "d'", do: "f''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 0}
 pisen_o_ckalovu: {takt: "4/4", tonina: "D dur", od: "a", do: "g''", rozsah: "oktáva a malá septima", pultony: 22, prvni: 5}
+pisen_o_fucikovi: {takt: "4/4", tonina: "g moll", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -2}
 pisen_o_hrdinech_dneprovske_prepravy: {takt: "4/4", tonina: "F dur", od: "g", do: "as''", rozsah: "25 půltónů", pultony: 25, prvni: 0}
 pisen_o_kozacce: {takt: "4/4", tonina: "d moll", od: "d'", do: "f''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 2}
 pisen_o_leninovi: {takt: "4/4", tonina: "C dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 5}
@@ -191,6 +198,7 @@ pisen_o_prvnim_maji: {takt: "4/4", tonina: "G dur", od: "h", do: "d''", rozsah: 
 pisen_o_rozhodnem_kroku: {takt: "4/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 5}
 pisen_o_rudem_tisku: {takt: "2/2", tonina: "f moll", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}
 pisen_o_scorsovi: {takt: "2/2", tonina: "e moll", od: "e'", do: "e''", rozsah: "oktáva", pultony: 12, prvni: -3}
+pisen_o_snu_jednoho_sofera: {takt: "2/4", tonina: "B dur", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -1}
 pisen_o_sovetske_armade: {takt: "4/4", tonina: "As dur", od: "c", do: "f'", rozsah: "oktáva a kvarta", pultony: 17, prvni: 1}
 pisen_o_stalinovi: {takt: "4/4", tonina: "C dur", od: "c'", do: "e''", rozsah: "oktáva a velká tercie", pultony: 16, prvni: -7}
 pisen_o_stalinovi_dobias: {takt: "4/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 7}
@@ -207,6 +215,7 @@ pisen_uderniku: {takt: "4/4", tonina: "F dur", od: "c'", do: "e''", rozsah: "okt
 pisen_vzbourenych_sedlaku: {takt: "4/4", tonina: "D dur", od: "a", do: "h'", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -5}
 pisen_z_fronty_o_stalinovi: {takt: "2/4", tonina: "c moll", od: "c'", do: "es''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: -3}
 pisen_zemedelske_brigady: {takt: "2/4", tonina: "D dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: -3}
+pisnicka_na_vojne: {takt: "4/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 2}
 pisnicka_panu_presidentovi: {takt: "2/4", tonina: "F dur", od: "c'", do: "c''", rozsah: "oktáva", pultony: 12, prvni: 0}
 pisnicka_petiletky: {takt: "4/4", tonina: "F dur", od: "c'", do: "es''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: -7}
 pisou_mi_psani: {takt: "2/4", tonina: "D dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: 0}
@@ -240,6 +249,7 @@ pratele: {takt: "4/4", tonina: "D dur", od: "d'", do: "d''", rozsah: "oktáva", 
 predzpevaka_poslys_ceto: {takt: "4/4", tonina: "G dur", od: "e'", do: "a''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -7}
 priroda_nam_kaze: {takt: "4/4", tonina: "G dur", od: "g'", do: "e''", rozsah: "velká sexta", pultony: 9, prvni: 2}
 prisaha: {takt: "4/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -3}
+prisaha_miru: {takt: "4/4", tonina: "As dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -3}
 proc_jsem_social: {takt: "3/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
 prvni_maj: {takt: "2/4", tonina: "D dur", od: "d'", do: "h'", rozsah: "velká sexta", pultony: 9, prvni: 2}
 radost_z_prace: {takt: "2/2", tonina: "C dur", od: "c'", do: "e''", rozsah: "oktáva a velká tercie", pultony: 16, prvni: 0}
@@ -249,7 +259,7 @@ rijnova: {takt: "2/4", tonina: "D dur", od: "d'", do: "h'", rozsah: "velká sext
 rodna_zeme: {takt: "4/4", tonina: "g moll", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 rodny_sevastopol: {takt: "4/4", tonina: "", od: "A", do: "f'", rozsah: "oktáva a malá sexta", pultony: 20, prvni: 0}
 rovnost_chceme: {takt: "2/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -2}
-rozkvetly_den: {takt: "4/4", tonina: "Es dur", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 3}
+rozkvetly_den: {takt: "4/4", tonina: "c moll", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 3}
 rozletela_se_stroju_kola: {takt: "2/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 2}
 ruda_armada: {takt: "2/4", tonina: "As dur", od: "c'", do: "es''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 0}
 rudy_prapor: {takt: "4/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 9}
@@ -272,6 +282,7 @@ soudruzi_vzhuru: {takt: "4/4", tonina: "D dur", od: "a", do: "d''", rozsah: "okt
 soudruzko_koreo_bud_zdrava: {takt: "4/4", tonina: "a moll", od: "a", do: "e''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 0}
 sovetsti_vojaci: {takt: "2/4", tonina: "Es dur", od: "c'", do: "c''", rozsah: "oktáva", pultony: 12, prvni: -2}
 sportovni_pochod: {takt: "4/4", tonina: "As dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -1}
+srdce_pratel_blizka_jsou: {takt: "4/4", tonina: "E dur", od: "h", do: "fis''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 0}
 stalinuv_odkaz: {takt: "4/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 2}
 stavime_domy: {takt: "4/4", tonina: "D dur", od: "d'", do: "h'", rozsah: "velká sexta", pultony: 9, prvni: 1}
 stavime_novy_svet_pauer: {takt: "2/4", tonina: "f moll", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 12}
@@ -294,6 +305,7 @@ tramvaj: {takt: "3/8", tonina: "D dur", od: "d'", do: "cis''", rozsah: "velká s
 tri_tankisti: {takt: "4/4", tonina: "D dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: 2}
 u_studanky: {takt: "4/4", tonina: "C dur", od: "a", do: "e''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 1}
 udernicka: {takt: "2/4", tonina: "C dur", od: "d'", do: "a''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 0}
+ukolebavka: {takt: "2/2", tonina: "D dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -5}
 usmevava_zem: {takt: "4/4", tonina: "Es dur", od: "b", do: "es''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
 uz_vyslo_slnko: {takt: "2/4", tonina: "F dur", od: "c'", do: "f''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}
 v_boj_kdyz_tahl_hrdina_capajev: {takt: "2/4", tonina: "B dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -1}
@@ -305,6 +317,7 @@ valka_valka: {takt: "4/4", tonina: "C dur", od: "e'", do: "f''", rozsah: "oktáv
 varjag: {takt: "4/4", tonina: "F dur", od: "c'", do: "e''", rozsah: "oktáva a velká tercie", pultony: 16, prvni: 3}
 varsavjanka: {takt: "4/4", tonina: "e moll", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 ve_jarmu_co_tak_dlouho_hyne: {takt: "6/8", tonina: "F dur", od: "c'", do: "g''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 9}
+ve_jmenu_jana_zizky: {takt: "4/4", tonina: "C dur", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 velika_laska: {takt: "3/4", tonina: "G dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -2}
 velky_svatek: {takt: "2/4", tonina: "D dur", od: "h", do: "d''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 4}
 verni_sobe: {takt: "4/4", tonina: "a moll", od: "a", do: "e''", rozsah: "oktáva a kvinta", pultony: 19, prvni: -12}
@@ -328,6 +341,7 @@ zavzpominal_kozak: {takt: "3/4", tonina: "G dur", od: "H", do: "g''", rozsah: "3
 zdravime_vitezstvi: {takt: "2/4", tonina: "A dur", od: "d'", do: "fis''", rozsah: "oktáva a velká tercie", pultony: 16, prvni: 0}
 zdvihni_se_vzhuru: {takt: "2/4", tonina: "G dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: 2}
 zdvihni_se_zdvihni: {takt: "2/4", tonina: "D dur", od: "e'", do: "fis''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}
+zeme_krasna: {takt: "4/4", tonina: "f moll", od: "a", do: "f''", rozsah: "oktáva a malá sexta", pultony: 20, prvni: 0}
 zemedelska: {takt: "2/4", tonina: "g moll", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 7}
 zitra: {takt: "4/4", tonina: "C dur", od: "h", do: "e''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 1}
 zitra_se_bude_tancit_vsude: {takt: "", tonina: "", od: "e'", do: "fis''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}

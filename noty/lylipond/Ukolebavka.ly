@@ -5,20 +5,20 @@
         poet = "Miloslav Zachata"
 }
 
-melody =  \relative c'' {
+melody =  \fixed c' {
         \clef treble
         \time 2/2 \key d \major \tempo "Volně" 4=80
-d2^"Alt sólo" a | d a | g4 fis g e | a2 a | b fis | a e | d4 r r2
+d'2^"Alt sólo" a | d' a | g4 fis g e | a2 a | b fis | a e | d4 r r2
 \repeat volta 2 {
-  a'4 a d d | a2.( g8 fis) | e4 e g g | e r r2 |
-  g4 b b g | d e e g | a1 | fis4 r r2 |
-  g4 g d' d | g,2.( fis4) | e e b' b | e,2.( d4) | cis cis d e |
+  a4 a d' d' | a2.( g8 fis) | e4 e g g | e r r2 |
+  g2 \tuplet 3/2 { b4 b g } | b, cis d e | fis1 | fis4 r r2 |
+  g4 g d' d' | g2.( fis4) | e e b b | e2.( d4) | cis cis d e |
 }
 \alternative {
   { d2 cis | fis1 | fis4 r r2 |
-    g4 g d' d | g,2.( fis4) | e e b' b | e,2.( d4) | cis cis d e |
+    g4 g d' d' | g2.( fis4) | e e b b | e2.( d4) | cis cis d e |
     d2 cis | d1 | d4 r r2 | }
-  { d4 cis2 a4 | d1~ | d2 d4 r | d2( a) \bar "|." }
+  { d4 cis2 a,4 | d1~ | d2 d4 r | d2( a,) \bar "|." }
 }
 }
 
@@ -57,5 +57,5 @@ tvůj něž -- ný spá -- nek. hm
         \unfoldRepeats <<
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=80 }
+        \midi { }
 }

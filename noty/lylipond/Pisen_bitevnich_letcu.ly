@@ -15,7 +15,7 @@ c'2 a4 g4 | f4 f4 e4 d4 | e4 b,4 cis4 d4 | e2. e8. fis16 |
 \key d \major
 d4. a,8 d4 e4 | fis4 a4 b4 d'4 | e'8. d'16 b2 d'4 | a2. b4 |
 e4 e4 e4 fis4 | a4 g4 fis4 e4 | d4. b,8 d4 b4 | a2 r4 e8. fis16 |
-d4. a,8 d4 e4 | fis4 a4 b4 d'4 | e'8. d'16 b2 d'4 | e'2. d'4 |
+d4. a,8 d4 e4 | fis4 a4 b8 d'4. | e'8. d'16 b2 d'4 | e'2. d'4 |
 \alternative {
   \volta 1 {
     fis'8. d'16 a2 fis4 | d'8. b16 fis2 d4 | a4 g4 e4 g4 | fis2 r4 d'4 |
@@ -84,5 +84,5 @@ d1 | d1 | g1 | g2. gis4:dim |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

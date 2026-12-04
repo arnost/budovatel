@@ -12,7 +12,7 @@ melody = {
 d''4~ d''8 c''16 bes'16 c''4 d''4 | bes'4 bes'4 r8 bes'8 a'8 g'8 |
 c''4 c''4 bes'8 a'8 d'8 a'8 | g'2. r4 |
 d''4~ d''8 c''16 bes'16 c''4 d''4 | f'4 f'4 r2 |
-d''4~ d''8 c''16 bes'16 c''4 d''4 | bes'4 r4 r2 |
+f''4~ f''8 es''16 d''16 es''4 f''4 | d''4 r4 r2 |
 f''4~ f''8 es''16 d''16 es''4 f''4 | d''4 d''4 es''8 d''8 c''8 bes'8 |
 a'4 c''4 bes'8 a'8 d'8 fis'8 | \key g \major g'2. d'8 g'8 |
 a'4 g'2 d'8 g'8 | a'4 g'2 d'8 g'8 |
@@ -29,9 +29,9 @@ d''4 c''4 g''4 fis''8 e''8 |
     d''8 c''8 b'8 c''8 d''4 d''8 e''8 |
     \key b \major fis''4 r4 e''8 dis''8 cis''8 dis''8 | fis''2. dis''8 e''8 |
     \time 3/4 fis''2.~ | \time 2/4 fis''2~ | fis''2~ |
-    \tempo "Důrazně" fis''8 r8 fis'8 b'8 | cis''4 b'8 r8 |
-    \time 4/4 \tempo "Klidně" fis''4 fis''4 fis''2~ | fis''4 fis''4 fis''2 |
-    \time 3/4 \tempo "Důrazně" fis'8 b'8 cis''4 b'4 | \time 1/4 r4 \bar "|."
+    \tempo "Důrazně" 4=88 fis''8 r8 fis'8 b'8 | cis''4 b'8 r8 |
+    \time 4/4 \tempo "Klidně" 4=69 fis''4 fis''4 fis''2~ | fis''4 fis''4 fis''2 |
+    \time 3/4 \tempo "Důrazně" 4=88 fis'8 b'8 cis''4 b'4 | \time 1/4 r4 \bar "|."
   }
 }
 }
@@ -113,5 +113,5 @@ c1 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=88 }
+        \midi { }
 }

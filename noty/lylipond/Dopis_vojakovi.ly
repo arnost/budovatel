@@ -72,5 +72,5 @@ a1 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

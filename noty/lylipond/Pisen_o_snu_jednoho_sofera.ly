@@ -7,14 +7,14 @@
 
 melody =  \relative c'' {
         \clef treble
-        \time 2/4 \key bes \major \tempo "Žertovně" 4=108
+        \time 2/4 \key bes \major \tempo "Žertovně" 4=112
 \repeat volta 2 {
 bes8 a bes f | c' b c f, | d' d c bes | a4 d, |
 g8 fis g bes | c ees ees c | d d f, d' | c4 bes |
 bes8 a bes f | c' b c f, | d' d c bes | a8 d,4\fermata r8 |
 g8 fis g bes | c ees ees c | d d f, d' | c4 bes | \break
 \key fis \major
-fis8 fis ais fis | gis gis b gis | ais ais c ais | b8 gis r4 |
+fis8 fis ais fis | gis gis b gis | ais ais cis ais | b8 gis r4 |
 fis8 fis ais fis | gis gis b gis | ais ais ais b | cis a r4 |
 \key c \major
 a8 a d a | bes bes d bes | b b d b | dis4 b |
@@ -95,5 +95,5 @@ c4 g8 a:m g4 c g4. d8:7 g2
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=108 }
+        \midi { }
 }

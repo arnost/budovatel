@@ -23,8 +23,8 @@ melody =  \relative c'' {
           d2 c4 r4 |
           f4 g a8 g f d |
           c2 r2 |
-          d'4 bes g8 e g c |
-          c4 c r4 d,8 e |
+          d'4 bes g8 e g d' |
+          d4 c r4 d,8 e |
           f4 des2 es8 f |
           as8 ges des2 des'8 des |
           d4 d2 d8 d |
@@ -40,7 +40,7 @@ melody =  \relative c'' {
         c4 f~ f8 c bes as |
         bes4 es~ es8 d c bes |
         r8 c b c e d a d |
-        r4 c8 bes c4 c |
+        r4 d8 c c4 c |
         f1~ |
         f4 r4 r2 \bar "|."
 }
@@ -124,5 +124,5 @@ accompaniment = \chordmode {
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=80 }
+        \midi { }
 }

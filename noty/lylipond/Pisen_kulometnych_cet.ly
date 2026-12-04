@@ -21,9 +21,18 @@ bes4 g f d | c f a d' | bes2 g |
     f2~ f8 r8 r4 |
     \key f \minor
     f4 c' c' f | ees bes bes ees | des aes aes des | f g c r |
-    f4 c' c' f | ees' des' c' bes | aes r \tuplet 3/2 { aes aes g } | c' c' c' r |
+    f4 c' c' f | ees' des' c' bes | \tag #'layout {
+      << { \voiceTwo aes4 r \tuplet 3/2 { bes aes f } }
+         \new Voice = "v34a" { \autoBeamOff \voiceOne \tiny aes4 f bes g } >> \oneVoice
+    }
+    \tag #'midi { aes4 r \tuplet 3/2 { bes aes f } } | c' c' c' r |
     f4 c' c' f | ees bes bes ees | des aes aes des | f g c r |
-    f4 c' c' f | ees' des' c' bes | aes f bes g | c' c' c' r |
+    f4 c' c' f | ees' des' c' bes | aes f bes g |
+    \tag #'layout {
+      << { \voiceTwo c'4 r r2 }
+         \new Voice = "v34b" { \autoBeamOff \voiceOne \tiny c'4 c' c' r } >> \oneVoice
+    }
+    \tag #'midi { c'4 r r2 } |
     \key f \major
   }
   {
@@ -41,24 +50,24 @@ ku -- lo -- met -- ná na -- še pí -- seň bo -- jo -- vá.
 Od sví -- tá -- ní do set -- mě -- ní u -- čí -- me se bo -- jo -- vat.
 „Tu pa -- leb -- ní po -- sta -- ve -- ní, směr pro -- těj -- ší bu -- do -- va.“
 Na -- bí -- jí -- me s~chu -- tí dra -- vou, ja -- ko -- by měl za -- ště -- kat.
-„Na dva pr -- sty od ní vpra -- vo ci -- zí Pé -- Té -- Ká.“ _ _
+„Na dva pr -- sty od ní vpra -- vo ci -- zí Pé -- Té -- Ká.“
 vá.
 }
 
 textc = \lyricmode {
 \repeat unfold 63 { \skip 1 }
 Kdy -- by vra -- zi v~ran -- ní ro -- se pro -- ni -- kli k~nám na -- no -- vo,
-a -- by ble -- skem o -- zva -- lo se: „Ku -- lo -- me -- ty ho -- to -- vo!
+a -- by ble -- skem o -- zva -- lo \set associatedVoice = "v34a" se: „Ku -- lo -- me -- \set associatedVoice = "one" ty _ ho -- to -- vo!
 Ho -- to -- vo, tož dáv -- kou dlou -- hou, dáv -- kou dlou -- hou, dáv -- kou pal!“
-„A -- by víc než nit -- ku pou -- hou ni -- kdo po nich ne -- se -- bral.“
+„A -- by víc než nit -- ku pou -- hou ni -- kdo po \set associatedVoice = "v34b" nich ne -- se -- bral.“
 }
 
 textd = \lyricmode {
 \repeat unfold 63 { \skip 1 }
 Nás po -- sla -- ly do ar -- má -- dy krá -- sná ze -- mě, šťa -- stný lid.
-Buď -- me je -- jich ba -- ri -- ká -- dy, buď -- me je -- jich štít. _ _
+Buď -- me je -- jich ba -- ri -- ká -- \set associatedVoice = "v34a" dy, buď -- me je -- \set associatedVoice = "one" jich _ štít. _ _
 Lá -- sku k~prá -- ci, mír a kvě -- ty, sku -- teč -- ný ráj na ze -- mi,
-věr -- ně stře -- ží ku -- lo -- me -- ty, kte -- ré má -- me v~ru -- ce my!
+věr -- ně stře -- ží ku -- lo -- me -- ty, kte -- ré má -- \set associatedVoice = "v34b" me v~ru -- ce my!
 }
 
 accompaniment = \chordmode {
@@ -89,7 +98,7 @@ bes2 e:7 f1 bes2 c:7
              \set chordChanges = ##t
               \accompaniment
             }
-          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
+          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \removeWithTag #'midi \melody }
           \new Lyrics \lyricsto "one" \text
           \new Lyrics \lyricsto "one" \textc
           \new Lyrics \lyricsto "one" \textd
@@ -100,7 +109,7 @@ bes2 e:7 f1 bes2 c:7
 \score {
         \unfoldRepeats <<
           \new ChordNames \accompaniment
-          \new Voice { \melody }
+          \new Voice { \removeWithTag #'layout \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

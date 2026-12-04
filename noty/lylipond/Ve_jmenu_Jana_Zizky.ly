@@ -7,13 +7,13 @@
 
 melody = \fixed c' {
         \clef treble
-        \time 4/4 \key c \major \tempo "Rázně" 4=104
+        \time 4/4 \key c \major \tempo "Rázně" 4=112
 \repeat volta 2 {
 a4 a2. | a8 b c'4 a g | f8 f f4 r d | g4 r r2 |
 c'2 c' | d'8 c'4 b8 a4 c' | b8 e e4 r c' | b4 r r2 |
 e4 e8 e fis4 d | a4 e r2 |
 a4. b8 cis'4 cis' | gis4 r r2 | a4. b8 cis'4 cis' | b4 gis r cis' |
-a4. e8 b a gis fis | e4 r r2 | f4 f8 f c'4 c' | c'2 g |
+a4. fis8 b a gis fis | e2 r2 | f4 f8 f c'4 c' | c'2 g |
 g4 d8 e f4 g | e2 r | g4 d8 e f4 g | e4 g a c' |
 d'4. a8 d' c' b a | g1 | g4 g8. g16 a4 f | c'4 g r2 |
 c'4. d'8 e'4 e' | b1 | c'4. d'8 ees'4 ees' | e'4 e' d' c' |
@@ -81,5 +81,5 @@ g2:7 e:7 a1:m f2 fis:dim c2 e4 a:m g2 g:7
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=104 }
+        \midi { }
 }

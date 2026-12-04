@@ -7,10 +7,11 @@
 
 melody =  \relative c'' {
         \clef treble
-        \time 4/4 \key e \major \tempo "Pochodem" 4=112
+        \time 4/4 \key e \major
         \repeat volta 2 {
+          \tempo "Pochodem" 4=116
           b4 b b8 gis4 b8 |
-          cis8. b16 b8 gis fis e fis4 |
+          cis8. cis16 b8 gis fis e fis4 |
           gis4 gis b8 gis4 b8 |
           cis,8 cis cis e fis e fis4 |
           gis8. gis16 fis8 e cis4. b8 |
@@ -18,11 +19,11 @@ melody =  \relative c'' {
           cis,8 cis cis e fis e fis4 |
           \time 2/4 gis8 gis gis b |
           \time 4/4 cis2.^\markup { \italic "poco ritenuto" } b8 r8 \bar "||"
-          \tempo "Poněkud volněji"
+          \tempo "Poněkud volněji" 4=100
           b,4 e fis4. gis8 |
           a8. a16 gis8 b fis4 e |
           e4 gis b4. cis8 |
-          cis8 b gis a gis2 |
+          cis8 b e, fis gis2 |
           gis4 gis cis4. dis8 |
           e8. e16 dis8 cis b4 gis |
           e4 gis cis4. b8 |
@@ -84,5 +85,5 @@ accompaniment = \chordmode {
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

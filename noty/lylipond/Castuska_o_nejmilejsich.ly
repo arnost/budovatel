@@ -26,7 +26,11 @@ melody =  \relative c' {
         }
         \key g \major
         \mark \markup { \musicglyph "scripts.coda" }
-        d'8 c b a\fermata | a b c d | e8 fis,4. | g2 | R2 \bar "|."
+        d'8 c b a\fermata |
+        \tempo "poco meno" 4=112
+        a b c d | e8 fis,4. |
+        \tempo "a tempo" 4=132
+        g2 | R2 \bar "|."
 }
 
 text = \lyricmode {
@@ -87,5 +91,5 @@ accompaniment = \chordmode {
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=132 }
+        \midi { }
 }

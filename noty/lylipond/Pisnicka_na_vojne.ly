@@ -108,5 +108,5 @@ f1 | g2:m7 c |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=126 }
+        \midi { }
 }

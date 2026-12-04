@@ -19,9 +19,9 @@ bes2 bes2 | c'2 des'2 | es'2. bes8 c'8 | as2 ~ as8 r8 r4 \bar "||"
 f4.^"Sbor" a8 g8 f8 e8 d8 | c4 f16 a8. c'4 r4 | d'8 c'8 bes8 a8 g8 f4 g8 | a4 r4 r2 |
 f4. a8 g8 f8 e8 d8 | c4 f8 a8 c'4 r4 | c'4 a8 c'8 bes4 f8 a8 | g4 r4 r2 |
 bes2 ~ bes8 a8 bes8 c'8 | a2 a4 r4 | g4 g8 f8 e8 f8 g8 a8 | f4 r4 r4 e4 |
-d4 f4 a4 c'4 | a2. c'4 | a4 f4 a4 c'4 | a2 g2 |
+d4 f4 a4 c'4 | a2. f4 | d4 f4 a4 c'4 | a2 g2 |
 f4. a8 g8 f8 e8 d8 | c4 f8 a8 c'4 r4 | c'4 c'8 c'8 a4 c'4 | d'2. ~ d'8 r8 |
-d'4 d'8 d'8 c'4 a4 | c'4 f'4 d'4 a4 | c'4 bes8 g8 d'4 a4 | f2 ~ f8 r8 r4 |
+d'4 d'8 d'8 c'4 bes4 | c'4 f'4 d'4 a4 | c'4 bes8 g8 d'4 e4 | f2 ~ f8 r8 r4 |
 }
 f2. a4 | g4 f4 e4 d4 | c2 f4 a4 | c'2. ~ c'8 r8 |
 c'2 c'4 c'4 | a2 c'2 | d'1 ~ | d'2 c'4 r4 |
@@ -70,5 +70,5 @@ a k~ží -- ti pro -- bou -- zí ce -- lý svět. __
         \unfoldRepeats <<
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

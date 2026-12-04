@@ -5,6 +5,20 @@
         poet = "Miloslav Zachata"
 }
 
+% v MIDI jen melodie: z dvojhlasu (akordů) spodní hlas, který nese nápěv, horní je přidaný hlas
+spodniHlas = #(define-music-function (m) (ly:music?)
+  (map-some-music
+    (lambda (x)
+      (if (music-is-of-type? x 'event-chord)
+          (let* ((els (ly:music-property x 'elements))
+                 (notes (filter (lambda (e) (music-is-of-type? e 'note-event)) els))
+                 (rest (filter (lambda (e) (not (music-is-of-type? e 'note-event))) els)))
+            (if (> (length notes) 1)
+                (begin (set! (ly:music-property x 'elements) (cons (car notes) rest)) x)
+                #f))
+          #f))
+    m))
+
 melody =  \relative c'' {
         \clef treble
         \time 4/4 \key c \minor \tempo "Radostně, ne rychle" 4=100
@@ -20,7 +34,8 @@ c4 g f e | a g a g | f a g f8 e | d2. r4 |
 <e g>2 <d a'>4 <c a'> | <g' b>2 r8 <g b> <a c> <b d> |
 <c e>4 <g c> <f a> <e g> | <g b>2 r8 <g b> <a c> <b d> |
 <c e>4 <g c> <e g> <c e> | <f a>8 <a c>4 q8 ~ q4 <f a> | d4 f f b, |
-<< { \voiceTwo d8 c d e } \new Voice { \voiceOne g2 } >> \oneVoice g8 <g b> <a c> <b d> |
+\tag #'layout { << { \voiceTwo d8 c d e } \new Voice { \voiceOne g2 } >> \oneVoice }
+\tag #'midi { d8 c d e } g8 <g b> <a c> <b d> |
 <c e>4 <g c> <e g> <c e> | <f a>8 <a c>4 q8 ~ q4 <f a> | d4 f f <g d'> |
 }
 \alternative {
@@ -71,7 +86,7 @@ c1 f d2:m g:7 c1 c1 f d2:m7 g:7
              \set chordChanges = ##t
               \accompaniment
             }
-          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
+          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \removeWithTag #'midi \melody }
           \new Lyrics \lyricsto "one" \text
           \new Lyrics \lyricsto "one" \textB
         >>
@@ -81,7 +96,7 @@ c1 f d2:m g:7 c1 c1 f d2:m7 g:7
 \score {
         \unfoldRepeats <<
           \new ChordNames \accompaniment
-          \new Voice { \melody }
+          \new Voice { \spodniHlas \removeWithTag #'layout \melody }
         >>
-        \midi { \tempo 4=100 }
+        \midi { }
 }

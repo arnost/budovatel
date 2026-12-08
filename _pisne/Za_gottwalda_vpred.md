@@ -28,10 +28,11 @@ Nejvyššímu veliteli
 hrdě hlásíme,  
 že budeme mistry zbraní,  
 úkol splníme.  
-|: K poctě své zbraně,  
+K poctě své zbraně,  
 ať zahřmí salvy děl,  
 za slávu naší rodné strany,  
-za Gottwalda vpřed! :|  
+za Gottwalda vpřed!  
+*Sbor:* K poctě své zbraně, pro život příštích let, za slávu naší rodné strany, za Gottwalda vpřed!  
 
 *Bojový pochod složil [Radim Drejsl](/state.phtml/radim_drejsl) roku 1951 pro Armádní umělecký soubor Víta Nejedlého, jehož byl uměleckým vedoucím. Na desku Supraphonu ho soubor nahrál v roce 1953 se sólistou Iljou Doležalem.*
 

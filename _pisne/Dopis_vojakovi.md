@@ -33,6 +33,6 @@ srdcem, myšlenkami,
 každý z nás všecky vás má rád.  
 *Sbor:* Že jste spolu s námi srdcem, myšlenkami, každý z nás všecky vás má rád.  
 
-*[Radim Drejsl](/state.phtml/radim_drejsl) ji složil pro Armádní umělecký soubor mezi druhou polovinou roku 1951 a začátkem roku 1952, kdy se po pochodových a žertovných písních začal věnovat lyrické písni; Jiří Válek ji spolu s [Ukolébavkou](/pisen.phtml/ukolebavka) a [Písní o Fučíkovi](/pisen.phtml/pisen_o_fucikovi) řadí k nejlepším Drejslovým lyrickým písním.*
+*[Radim Drejsl](/state.phtml/radim_drejsl) ji složil pro Armádní umělecký soubor mezi druhou polovinou roku 1951 a začátkem roku 1952, kdy se po pochodových a žertovných písních začal věnovat lyrické písni; Jiří Válek ji spolu s [Ukolébavkou](/pisen.phtml/ukolebavka) a [Písní o Fučíkovi](/pisen.phtml/pisen_o_fucikovi) řadí k nejlepším Drejslovým lyrickým písním. V Armádním uměleckém souboru se v roce 1952 zpívala pod názvem „Dopis milému“ jako ženské sólo se sborem v úpravě A. Švehly (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 2](/state.phtml/pisne_aus_vn_2), 1952).*
 
 *Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

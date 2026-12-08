@@ -61,6 +61,6 @@ A s tiem vesele křikněte,
 braň svú rukama chutnajte,  
 Bóh pán náš! křikněte.  
 
-*Nejznámější husitská píseň, bojová hymna husitských vojsk, v níž je v kostce obsažen i Žižkův vojenský řád; autor není jistě znám, od Zdeňka Nejedlého (1913) se obvykle připisuje táborskému knězi Janu Čapkovi. Nápěv později citoval Bedřich Smetana v symfonických básních Tábor a Blaník i v opeře Libuše, Václav Dobiáš ho roku 1952 upravil pro sólo, sbor a orchestr. Nápěv i text jsou podle nejstaršího zápisu v Jistebnickém kancionálu.*
+*Nejznámější husitská píseň, bojová hymna husitských vojsk, v níž je v kostce obsažen i Žižkův vojenský řád; autor není jistě znám, od Zdeňka Nejedlého (1913) se obvykle připisuje táborskému knězi Janu Čapkovi. Nápěv později citoval Bedřich Smetana v symfonických básních Tábor a Blaník i v opeře Libuše, Václav Dobiáš ho roku 1952 upravil pro sólo, sbor a orchestr. Nápěv i text jsou podle nejstaršího zápisu v Jistebnickém kancionálu. Armádní umělecký soubor Víta Nejedlého ji zpíval v Dobiášově úpravě se zmodernizovaným textem o třech slokách (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 2](/state.phtml/pisne_aus_vn_2), 1952).*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

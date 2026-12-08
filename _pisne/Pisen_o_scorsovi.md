@@ -56,6 +56,6 @@ Rusky:
 Знамя Щорса красное на ветру шумит.  
 Эх! На ветру шумит.  
 
-*Píseň je věnována Nikolaji Ščorsovi, veliteli divize Rudé armády za občanské války. Text napsal v roce 1935 Michail Golodnyj (1903–1949), očitý svědek občanské války na Ukrajině (zpěvník jej mylně připisuje Michailu Isakovskému), Matvej Blantěr ho zhudebnil v roce 1936. Píseň zazněla ve filmu Alexandra Dovženka Ščors (1939) a za druhé světové války byla hymnou partyzánského oddílu Ščorsova jména v běloruských bažinách; zpívali ji i bojovníci interbrigád ve Španělsku.*
+*Píseň je věnována Nikolaji Ščorsovi, veliteli divize Rudé armády za občanské války. Text napsal v roce 1935 Michail Golodnyj (1903–1949), očitý svědek občanské války na Ukrajině (zpěvník jej mylně připisuje Michailu Isakovskému), Matvej Blantěr ho zhudebnil v roce 1936. Píseň zazněla ve filmu Alexandra Dovženka Ščors (1939) a za druhé světové války byla hymnou partyzánského oddílu Ščorsova jména v běloruských bažinách; zpívali ji i bojovníci interbrigád ve Španělsku. Armádní umělecký soubor Víta Nejedlého zpíval Kubištův překlad přepracovaný Miroslavem Krohem (šest slok) v úpravě M. Munclingera (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 2](/state.phtml/pisne_aus_vn_2), 1952).*
 
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

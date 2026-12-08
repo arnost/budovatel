@@ -18,7 +18,7 @@ f4. es8 d4 c | bes bes a g |
 }
 \alternative {
 { f4 es' d c | bes r r2 | R1 | }
-{ f4 es' d c | a r r2 \bar "|." }
+{ f4 es' d c | bes r r2 \bar "|." }
 }
 }
 
@@ -36,14 +36,14 @@ za Gott -- wal -- da vpřed!
 
 accompaniment = \chordmode {
 \repeat volta 3 {
-bes1 bes c2:m f:7 bes1:7
-bes1:7 bes:7 c2:m f8 d4.:7 g1:m
+bes1 bes c2:m f:7 bes1
+bes1 bes c2:m f8 d4.:7 g1:m
 es1 bes es d es bes2 bes:dim f1:7 bes
-es2. e4:dim bes1 es d es g2.:m es4
+es2. e4:dim bes1 es d es g2:m d4:m es4
 }
 \alternative {
 { f1:7 bes bes }
-{ f1:7 f:7 }
+{ f1:7 bes }
 }
 }
 
@@ -64,5 +64,5 @@ es2. e4:dim bes1 es d es g2.:m es4
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

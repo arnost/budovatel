@@ -48,7 +48,7 @@ Refrén
 
 Rozkvěť do radosti, země milá,  
 vítězná písni, rozleť se výš,  
-dny bojů slávou jsou naplnila,  
+dny bojů slávou jsi naplnila,  
 ve dnech míru se víc proslavíš.  
 
 Refrén
@@ -90,7 +90,7 @@ Rusky:
 Силы Армии нашей несметны,  
 Сталин к славе Отчизну ведёт.  
 Наша Армия в битвах бессмертна,  
-Как бессмертный советский народ.  
+Как бессмертен советский народ.  
 
 Припев
 

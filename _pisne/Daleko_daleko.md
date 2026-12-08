@@ -87,6 +87,6 @@ Rusky:
 О тебе, моё сердце,  
 Я забыть не могу.  
 
-*Leningradský skladatel Georgij Nosov (1911–1970) složil většinu svých písní na slova básníka Alexandra Čurkina (1903–1971). Nosov za války vedl soubor písní a tanců 23. armády Leningradského frontu, Čurkin je autorem textu slavné písně Вечер на рейде (1941).*
+*Leningradský skladatel Georgij Nosov (1911–1970) složil většinu svých písní na slova básníka Alexandra Čurkina (1903–1971). Nosov za války vedl soubor písní a tanců 23. armády Leningradského frontu, Čurkin je autorem textu slavné písně Вечер на рейде (1941). Píseň patřila k repertoáru Alexandrovova souboru; Armádní umělecký soubor Víta Nejedlého ji zpíval s jiným českým textem Miroslava Kroha „Daleko v širou dál“ (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 2](/state.phtml/pisne_aus_vn_2), 1952).*
 
 *Noty a text podle sborníku [Sborové písně a tance Sovětské armády](/state.phtml/misto_uvodu_sborove_pisne_a_tance_sovetske_armady) (1952).*

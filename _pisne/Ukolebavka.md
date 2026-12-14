@@ -34,6 +34,6 @@ Při prvním útoku padnete rozbiti
 a naše zbraně, a naše nenávist  
 a naše síla vás rozdrtí v prach!  
 
-*[Radim Drejsl](/state.phtml/radim_drejsl) ji složil pro Armádní umělecký soubor mezi druhou polovinou roku 1951 a začátkem roku 1952, kdy se po pochodových a žertovných písních začal věnovat lyrické písni. Na desce Supraphonu z roku 1951 (71024-V) ji zpívají Libuše Sajbrtová a Ladislav Mráz, v pozdější reedici je uvedena jako „Ukolébavka (tzv. Stalinova)“. Noty zde zachycují úvod a první dvě sloky; třetí sloka a závěr jsou ve sborníku zpracovány pro sbor.*
+*[Radim Drejsl](/state.phtml/radim_drejsl) ji složil pro Armádní umělecký soubor nejpozději v létě 1951 jako jednu z prvních lyrických písní po pochodových a žertovných: zpěvník z srpna 1951 ji otiskl mezi písněmi z programů souboru z let 1950–51. Tehdy se jmenovala Vojenská ukolébavka a ve druhé sloce stálo „strýček Stalin hlídá tvůj spánek“, ve sboru „Strýček Stalin bdí“ (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1), 1951) – odtud přízvisko „Ukolébavka (tzv. Stalinova)“ v pozdější reedici nahrávky. Na desce Supraphonu z roku 1951 (71024-V) ji zpívají Libuše Sajbrtová a Ladislav Mráz. Noty zde zachycují úvod a první dvě sloky; třetí sloka a závěr jsou ve sborníku zpracovány pro sbor.*
 
 *Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

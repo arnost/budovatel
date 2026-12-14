@@ -62,6 +62,6 @@ Rusky:
 
 *Припев*
 
-*Zpěvník ji uvádí jako ruskou národní píseň, ve skutečnosti však slova i hudbu napsal roku 1860 Ivan Petrovič Larionov (1830–1889) pro ochotnické divadelní představení v Saratově. Rozšířila se díky sboru Dmitrije Agreněva-Slavjanského, světově proslulou ji udělalo zpracování A. V. Alexandrova pro jeho soubor.*
+*Zpěvník ji uvádí jako ruskou národní píseň, ve skutečnosti však slova i hudbu napsal roku 1860 Ivan Petrovič Larionov (1830–1889) pro ochotnické divadelní představení v Saratově. Rozšířila se díky sboru Dmitrije Agreněva-Slavjanského, světově proslulou ji udělalo zpracování A. V. Alexandrova pro jeho soubor. Armádní umělecký soubor Víta Nejedlého ji zpíval v překladu J. Burghausera („Do háječku pod borovičku tam položte mě, tam chci spát…“) (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1), 1951).*
 
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

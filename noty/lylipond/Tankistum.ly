@@ -34,7 +34,7 @@ accompaniment = \chordmode {
 \repeat volta 3 {
 as1 c as as des c:7 f:m g:7
 c1 g:7 f c b e:m d:7 g:7
-c1 g:7 f f fis:dim g/d d4:m g2.:7 c1
+c1 g:7 f f fis:dim c/g d4:m g2.:7 c1
 }
 }
 
@@ -55,5 +55,5 @@ c1 g:7 f f fis:dim g/d d4:m g2.:7 c1
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=104 }
+        \midi { }
 }

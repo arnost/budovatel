@@ -28,6 +28,6 @@ den dokořán je bohatý tak jako lán,
 
 *Refrén*
 
-*[Radim Drejsl](/state.phtml/radim_drejsl) napsal píseň v roce 1949 pro Lidový soubor konzervatoře. Refrén ho podle monografie Jiřího Válka napadl rovnou s vlastním politickým textem „Dál, jsme už dál, o dvacet procent nad normál a ještě tři stupínky a zesmutní mistr Churchill a Maršál“ (Maršál je Marshallův plán). Nepolitický text, podle kterého dostala píseň název, napsal po domluvě se skladatelem jeho spolužák Miloslav Zachata (1925–1970), později televizní režisér a scenárista.*
+*[Radim Drejsl](/state.phtml/radim_drejsl) napsal píseň v roce 1949 pro Lidový soubor konzervatoře. Refrén ho podle monografie Jiřího Válka napadl rovnou s vlastním politickým textem „Dál, jsme už dál, o dvacet procent nad normál a ještě tři stupínky a zesmutní mistr Churchill a Maršál“ (Maršál je Marshallův plán). Nepolitický text, podle kterého dostala píseň název, napsal po domluvě se skladatelem jeho spolužák Miloslav Zachata (1925–1970), později televizní režisér a scenárista. V roce 1951 se zpívala starší verze textu („bez očí se nedá dívat, bez radosti nejde žít“, „Ať je tak nebo tak“) (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1), 1951).*
 
 *Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

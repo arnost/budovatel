@@ -54,5 +54,5 @@ es2. es8 des | c1:7 | f4:m f:7 bes2 | es1 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=116 }
+        \midi { }
 }

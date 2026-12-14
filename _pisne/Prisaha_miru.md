@@ -3,6 +3,7 @@ title: Přísaha míru
 obdobi: budovatelske
 music: Radim Drejsl
 text: Miloslav Zachata
+youtube: H51ajeOrZ3U
 ---
 
 Mír a lásku poutá věky domov pokojný,  

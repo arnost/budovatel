@@ -2,7 +2,7 @@
 \header {
         title = "Voják úderník"
         composer = "Radim Drejsl"
-        poet = "Radim Drejsl"
+        poet = "Miroslav Kroh"
 }
 
 melody = {
@@ -123,5 +123,5 @@ s1 | b1:7 | cis1:m | gis1:m | cis1:m | cis1:m | e2 b2:7 | e1 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=126 }
+        \midi { }
 }

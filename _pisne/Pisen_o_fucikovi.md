@@ -53,6 +53,6 @@ odkaz živým zní: Rád vás mám, lidé, vítězní,
 rád vás mám, lidé, bděte!  
 Lidé vítězní, lidé, bděte!  
 
-*Podle Jiřího Válka si [Radim Drejsl](/state.phtml/radim_drejsl) nejdřív vymyslel nápěv spolu se základními slovy „Země zpívá, země hřímá…“ a „lidé, bděte“; Miloslav Zachata pak text dokončil ve spolupráci se skladatelem. Píseň vydal Supraphon na desce v roce 1951 (71024-V, spolu s Drejslovou Ukolébavkou) a vyšla i ve sbornících Písně Armádního souboru VN a Zpěvy míru. Se stejnojmennou Drejslovou písní ze hry Dobrá píseň (Repertoární sborník ÚDA č. 9) nesouvisí.*
+*Podle Jiřího Válka si [Radim Drejsl](/state.phtml/radim_drejsl) nejdřív vymyslel nápěv spolu se základními slovy „Země zpívá, země hřímá…“ a „lidé, bděte“; Miloslav Zachata pak text dokončil ve spolupráci se skladatelem. Píseň vydal Supraphon na desce v roce 1951 (71024-V, spolu s Drejslovou Ukolébavkou) a vyšla i ve sbornících Písně Armádního souboru VN a Zpěvy míru. Se stejnojmennou Drejslovou písní ze hry Dobrá píseň (Repertoární sborník ÚDA č. 9) nesouvisí. V roce 1951 měla třetí sloka jiný text: „Mír, pro něj lidé bděte, vždyť není nad něj dražšího slova, mír, to zní celým světem výzva Fučíkova…“ (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1), 1951).*
 
 *Noty a text podle sborníku [Písně Radima Drejsla](/state.phtml/pisne_radima_drejsla) (Repertoární sborník č. 22, Ústřední dům československé armády, 1956).*

@@ -83,6 +83,6 @@ Nech žije Stalin!
 Nech žije Sovietsky sväz!  
 (svetový mier!)  
 
-*Kantátu zkomponoval Miroslav Barvík pod dojmem básně Fera Citovského jako ohlas na americkou intervenci v Koreji. Kantáta pochází z roku 1950. Miroslav Barvík (1919–1998) byl v letech 1949–1953 generálním tajemníkem Svazu československých skladatelů a podílel se na vyřazování moderní hudby z repertoáru; po roce 1968 ho vyloučili z KSČ a odvolali z místa ředitele brněnské opery.*
+*Kantátu zkomponoval Miroslav Barvík pod dojmem básně Fera Citovského jako ohlas na americkou intervenci v Koreji. Kantáta pochází z roku 1950. Miroslav Barvík (1919–1998) byl v letech 1949–1953 generálním tajemníkem Svazu československých skladatelů a podílel se na vyřazování moderní hudby z repertoáru; po roce 1968 ho vyloučili z KSČ a odvolali z místa ředitele brněnské opery. Zpěvník Armádního uměleckého souboru končí kantátu voláním „Nech žije Kim-Ir-sen! Nech žije Stalin!“ a sborovým „Nech žije Sovetský sväz!“, za které v závorce nabízí náhradu „svetový mier!“ (zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1), 1951).*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

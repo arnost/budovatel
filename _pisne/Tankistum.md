@@ -27,7 +27,7 @@ s námi v nový čas.
 
 *3. sloka:*  
 Děvčátko ti růži dává,  
-květiny se sypou se všech stran,  
+květiny se sypou ze všech stran,  
 nemáme strachu z nepřátel,  
 neleknem' se ran.  
 

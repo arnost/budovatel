@@ -2,7 +2,7 @@
 title: Voják úderník
 obdobi: budovatelske
 music: Radim Drejsl
-text: Radim Drejsl
+text: Miroslav Kroh
 youtube: J3cEF7UwUrM
 ---
 
@@ -53,6 +53,6 @@ voják a úderník.
 
 *Refrén*
 
-*Zpěvník Armáda zpívá připisuje hudbu i slova Radimu Drejslovi, soupis díla v monografii Jiřího Válka (1956) i česká Wikipedie však uvádějí text Miroslava Kroha a rok vzniku 1950. Ještě v roce 1950 ji Armádní umělecký soubor natočil pro Armádní diskotéku se sólistou Iljou Doležalem. Více o skladateli: [Radim Drejsl](/state.phtml/radim_drejsl).*
+*Zpěvník Armáda zpívá připisuje hudbu i slova Radimu Drejslovi, zpěvník [Písně Armádního uměleckého souboru Víta Nejedlého 1](/state.phtml/pisne_aus_vn_1) (1951), soupis díla v monografii Jiřího Válka (1956) i česká Wikipedie však uvádějí jako autora slov Miroslava Kroha; píseň vznikla v roce 1950. Ještě v roce 1950 ji Armádní umělecký soubor natočil pro Armádní diskotéku se sólistou Iljou Doležalem. Více o skladateli: [Radim Drejsl](/state.phtml/radim_drejsl).*
 
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

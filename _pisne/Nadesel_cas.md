@@ -2,7 +2,7 @@
 title: Nadešel čas
 obdobi: budovatelske
 music: Ludvík Podéšť
-text:  S. K. Neumann
+text: Stanislav Neumann
 ---
 
 
@@ -24,4 +24,4 @@ v jednotné fronťe jdem.
 Nadešel čas. Je třeba říci: 
 naše je tahle zem.
 
-*Básník S. K. Neumann (1875–1947), od roku 1945 národní umělec, zemřel v červnu 1947. Ludvík Podéšť (1921–1968) byl skladatel a dirigent, v letech 1953–1956 vedl Armádní umělecký soubor Víta Nejedlého. Na Neumannovu báseň složil také Miroslav Barvík mužský sbor Nadešel čas (Čí je ta zem?), který podle *Obrany lidu* z 28. dubna 1951 vydala Hudební matice a doporučovala ho vojenským pěveckým souborům.*
+*Text napsal básník Stanislav Neumann (1927–1970), ne S. K. Neumann, který zemřel už v červnu 1947. Na stejná slova složil Miroslav Barvík mužský sbor Nadešel čas (Čí je ta zem?), který vydala Hudební matice v roce 1950 (Sborový repertoir č. 4) a Obrana lidu z 28. dubna 1951 ho doporučovala vojenským pěveckým souborům; jako autora slov uvádí Stanislava Neumanna i Národní knihovna. Ludvík Podéšť (1921–1968) byl skladatel a dirigent, v letech 1953–1956 vedl Armádní umělecký soubor Víta Nejedlého; jeho Nadešel čas otevírá sešit písní a častušek Radost pro smíšený sbor s harmonikou (Orbis 1951).*

@@ -2,7 +2,7 @@
 \header {
         title = "Nadešel čas" 
         composer = "Ludvík Podéšť" 
-	poet = "Stanislav Kostka Neuman" 
+	poet = "Stanislav Neumann" 
 }
 
 melody =  \relative c' {        

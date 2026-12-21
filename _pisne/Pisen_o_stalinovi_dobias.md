@@ -31,6 +31,6 @@ Stalin volnost, Stalin radost,
 Stalin vzor proletářů třídy,  
 jemu sláva, ej!  
 
-*Nezaměňovat s [Písní o Stalinovi](/pisen.phtml/pisen_o_stalinovi) od M. Blantěra. Konstanty Ildefons Gałczyński (1905–1953) psal po válce také verše v duchu socialistického realismu; Jan Pilař (1917–1996) se jako překladatel z polštiny věnoval hlavně jeho poezii. Píseň o Stalinovi uvádí česká Wikipedie mezi typickými Dobiášovými budovatelskými písněmi vedle Pojďte s námi na brigádu.*
+*Nezaměňovat s [Písní o Stalinovi](/pisen.phtml/pisen_o_stalinovi) od M. Blantěra. Konstanty Ildefons Gałczyński (1905–1953) psal po válce také verše v duchu socialistického realismu; Jan Pilař (1917–1996) se jako překladatel z polštiny věnoval hlavně jeho poezii. Píseň o Stalinovi uvádí česká Wikipedie mezi typickými Dobiášovými budovatelskými písněmi vedle Pojďte s námi na brigádu. Podle *Obrany lidu* z 28. dubna 1951 ji v roce 1950 vydala Hudební matice Svazu čs. skladatelů v úpravě pro sólový zpěv nebo sbor s klavírem a zvlášť jako kapesní hlas.*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

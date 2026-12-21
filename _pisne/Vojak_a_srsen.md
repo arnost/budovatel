@@ -13,7 +13,7 @@ z důvodů známých nepovíme.
 *Sbor:* Z důvodů známých nepovíme.  
 
 Přiletěl černožlutý sršeň,  
-narazil strážnému za předprseň.  
+narazil strážnému na předprseň.  
 Spadl do louže, případ vážný,  
 hleďme, co podnikne vážný strážný.  
 
@@ -38,21 +38,21 @@ v poslední bylo to však chvíli,
 host mu vlez právě pod košili.  
 
 V té chvíli se už nedohodli,  
-sršeň se projevil co by podlý.  
+sršeň se projevil coby podlý.  
 Bouli měl strážný až se šklebil  
 a sršeň –  
 *Sbor:* a sršeň?  
 Zadržen nebyl!  
 
 *Sbor:*  
-Z toho měl strážný naučení,  
-že pod tím kabátem místo není,  
+Z toho měj, strážný, naučení,  
+že pod tvým kabátem místo není,  
 místo pro hosta i když přijde plačky,  
 ať je už zdejší nebo cizí značky,  
 nenech se ho hrabat ve výstroji,  
 neboť ty nevíš, co na tě strojí,  
 i když ti pěje slávu, chválu,  
-měj ho před ústím samopalu.  
+měj ho před muškou samopalu.  
 
 *Kroh nejdřív uveřejnil Voják a sršeň jako satirickou báseň o ostražitosti na stráži. [Radim Drejsl](/state.phtml/radim_drejsl) obvykle skládal nejdřív melodii a slova se k ní psala dodatečně, tady ale výjimečně zhudebnil hotový text a v krátké době z něj udělal rozsáhlou píseň (podle Válka skoro 150 taktů), v níž se základní nápěv mění podle děje ve valčík, rychlé trioly nebo pochod. Jeho životopisec Jiří Válek jí v roce 1956 vytýkal, že melodie je víc ušitá na vtipnou deklamaci textu než spontánní. Armádní umělecký soubor Víta Nejedlého ji v roce 1951 nahrál pro Supraphon (71019-M), na druhé straně desky je častuška [Kandidát](/pisen.phtml/kandidat).*
 

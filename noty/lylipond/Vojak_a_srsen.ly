@@ -67,7 +67,7 @@ mís -- to i čas, jak z~řá -- dů ví -- me,
 z~dů -- vo -- dů zná -- mých ne -- po -- ví -- me.
 Z~dů -- vo -- dů zná -- mých ne -- po -- ví -- me.
 Při -- le -- těl čer -- no -- žlu -- tý sr -- šeň,
-na -- ra -- zil stráž -- né -- mu za před -- pr -- seň.
+na -- ra -- zil stráž -- né -- mu na před -- pr -- seň.
 Spa -- dl do lou -- že, pří -- pad váž -- ný,
 hleď -- me, co pod -- nik -- ne váž -- ný stráž -- ný.
 Stráž -- ný je do -- brák do té mí -- ry,
@@ -87,18 +87,18 @@ vo -- já -- ku pro -- hléd -- ni to -- ho hos -- ta,
 v~po -- sled -- ní by -- lo to však chví -- li,
 host mu vlez prá -- vě pod ko -- ši -- li.
 V~té chví -- li se už ne -- do -- hod -- li,
-sr -- šeň se pro -- je -- vil co by po -- dlý.
+sr -- šeň se pro -- je -- vil co -- by po -- dlý.
 Bou -- li měl stráž -- ný až se škle -- bil
 a sr -- "šeň –" a sr -- šeň?
 Za -- dr -- žen ne -- byl!
-Z~to -- ho měl stráž -- ný na -- u -- če -- ní,
-že pod tím ka -- bá -- tem mís -- to ne -- ní,
+Z~to -- ho měj, stráž -- ný, na -- u -- če -- ní,
+že pod tvým ka -- bá -- tem mís -- to ne -- ní,
 mís -- to pro hos -- ta i když přij -- de plač -- ky,
 ať je už zdej -- ší ne -- bo ci -- zí znač -- ky,
 ne -- nech se ho hra -- bat ve vý -- stro -- ji,
 ne -- boť ty ne -- víš, co na tě stro -- jí,
 i když ti pě -- je slá -- vu, chvá -- lu,
-měj ho před ús -- tím sa -- mo -- pa -- lu.
+měj ho před muš -- kou sa -- mo -- pa -- lu.
 }
 
 accompaniment = \chordmode {

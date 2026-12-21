@@ -3,6 +3,7 @@ title: Slavný den
 obdobi: budovatelske
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
+youtube: rAH8kMe9f8A
 ---
 
 Ráno když všední den začíná,  
@@ -31,6 +32,6 @@ O kolik srdcí víc a hlav!
 
 *Refrén*
 
-*Ludvík Podéšť (1921–1968) je vedle Víta Nejedlého a Radima Drejsla pokládán za klasika budovatelské písně; v letech 1953–1956 vedl Armádní umělecký soubor Víta Nejedlého a psal i operety, filmovou hudbu a populární písně, např. Babičko, nauč mě charleston.*
+*Ludvík Podéšť (1921–1968) je vedle Víta Nejedlého a Radima Drejsla pokládán za klasika budovatelské písně; v letech 1953–1956 vedl Armádní umělecký soubor Víta Nejedlého a psal i operety, filmovou hudbu a populární písně, např. Babičko, nauč mě charleston. Píseň uzavírá Podéšťův sešit Radost pro smíšený sbor s harmonikou (Orbis 1951); v témže roce ji pod názvem Všední den nahrála pro Supraphon brněnská kulturní brigáda Radost.*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

@@ -3,6 +3,7 @@ title: Směr Praha
 obdobi: mezivalecne
 music: E. Toman
 text: J. Mareš
+youtube: 0GlK-xk6d7E
 ---
 
 Přes spáleniště, přes krvavé řeky,  

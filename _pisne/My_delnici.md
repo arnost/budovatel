@@ -1,6 +1,7 @@
 ---
 title: My dělníci
 obdobi: delnicke
+youtube: t5XftvrRYAM
 ---
 
 My dělníci jsme na světě  

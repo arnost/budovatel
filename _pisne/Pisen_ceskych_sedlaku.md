@@ -1,6 +1,7 @@
 ---
 title: Píseň českých sedláků
 obdobi: selske
+youtube: HRHytELZFBM
 ---
 
 Žádný neví, co je nouze, kdo ji nezkusil.  

@@ -3,6 +3,7 @@ title: Národ muzikantů
 obdobi: budovatelske
 music: Václav Dobiáš
 text:  František Halas
+youtube: YaxzsSHGshQ
 ---
 
 Že jsme národ muzikantů  

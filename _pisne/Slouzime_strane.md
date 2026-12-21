@@ -1,6 +1,7 @@
 ---
 title: Sloužíme straně
 obdobi: budovatelske
+youtube: vgKAVLIfdrs
 ---
 
 *1. sloka:*  

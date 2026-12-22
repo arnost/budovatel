@@ -45,7 +45,7 @@ No, mister Carter, no!
 Kdyby však přece jen v šíleném okamžiku  
 prst vaší ruky stiskl zlověstný vypínač,  
 a vlnami zalomil by k nebi  
-gigant Atlantikuy
+gigant Atlantikuy  
 na tím, že ze sna nikde neprocitne spáč,  
 kdyby nad světadíly  
 jak vraždící meteory  

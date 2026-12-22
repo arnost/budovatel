@@ -11,7 +11,7 @@ Někdy pěšky, jindy tramvají.
 kterému se stráně poddají?
 
 Bylo třeba plánů, rvavé práce,  
-překonávat mnohá úskalí  .
+překonávat mnohá úskalí  .  
 Přišla nová, smělá generace   
 a čtvrtě si ruce podaly.
 

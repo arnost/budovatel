@@ -15,7 +15,7 @@ Jak město mládlo v dešti střel
 jak náhle stichly vzlyky a hrály harmoniky   
 a jeden refrén všude zněl 
 
-refrain: 
+refrain:  
 Mám chuť žít  
 vítr mraky dešťů smet  
 Mám chuť žít  
@@ -26,7 +26,7 @@ Mám chuť žít
 všechny struny znějí v dur
 
 Otcové stárnou, ty jsi mlád  
-čteš znova příběh barikád
+čteš znova příběh barikád  
 Zde stáli za rozbřesku, jak štíty proti stesku  
 když novou éru začli psát
 

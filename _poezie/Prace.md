@@ -70,8 +70,8 @@ zájmy své země klást
 nad svoje zájmy vlastní,   
 tvá šťastná bude vlast!"
 
-Tož, pojďme svorně všichni
-budovat lepší svět,
-v němž dělník pánu nemá
+Tož, pojďme svorně všichni  
+budovat lepší svět,  
+v němž dělník pánu nemá  
 už víc co závidět.
 

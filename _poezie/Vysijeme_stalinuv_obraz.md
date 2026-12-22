@@ -5,7 +5,7 @@ vydal: Československý spisovatel, Praha
 rok: "1953"
 ---
 
-Na pole jde matka s kloučky:
+Na pole jde matka s kloučky:  
 `-` Jen se čiňte, děti, nu!  
 Vyplejeme len pěkňoučký,  
 posvačíme ve stínu.“

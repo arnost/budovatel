@@ -38,6 +38,6 @@ cestou všade známou:
 budovať továrne.
 
 Já budem ťa ospevovať    
-ešte krajšie z lásky  ,
+ešte krajšie z lásky  ,  
 abys dobre vedel,  
 že služíme vlasti.

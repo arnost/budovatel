@@ -33,7 +33,7 @@ druhý hektar tam,
 dejte nám jich tisíc,  
 já se nelekám.
 
-Čepici do čela,
+Čepici do čela,  
 se zpěvem plyn přidám zvesela  
 a traktor jak panna poskočí  
 hej, z cesty, teď se útočí.

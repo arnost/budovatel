@@ -37,7 +37,7 @@ Válečný koráb mlčí,
 světla jsou zhasnuta,  
 koráb je jako němý.
 
-Několik už dní americký koráb válečný, 
+Několik už dní americký koráb válečný,  
 naložený děly a tanky,   
 po moři pluje,   
 jak zmije klikatí svůj směr,    

@@ -134,7 +134,7 @@ Bunkr se zalkl. Jak bohatýr z báje
 neváhal jsi chřtán smrti zardousit.  
 Ty jsi snad věděl, horce vzpomínaje,   
 že milovat Tě za to bude lid.    
-Ty splnil ‘s čestně slavně, Matrosove   -
+Ty splnil ‘s čestně slavně, Matrosove   -  
 povinnost k vlasti, i daň šťastnějším dnům.  
 Strana, jež kdysi tavila Tě - nové    
 zas kádry má… A k nebesům - - -    

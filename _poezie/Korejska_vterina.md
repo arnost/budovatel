@@ -8,7 +8,7 @@ rok: "1954"
 
 V zrcadle stojatých vod   
 zmrtvěly snopečky rýže  
-slunce
+slunce  
 ohnivý bod  
 váhalo klesat níže.
  

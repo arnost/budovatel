@@ -17,7 +17,7 @@ Parádemarš a bubny znovu dlažbu drtí.
 Černý lid krvácí v Africe.   
 Tohle se nehodí do vaší matrice,   
 kterou nazýváte život.  
-Vymněte z víček hnis svých dřímot! 
+Vymněte z víček hnis svých dřímot!  
 Vás volám také, apatici,  
 spokojení i nevěřící.   
 Ať můj hlas jako výbuch metanitu    

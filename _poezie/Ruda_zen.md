@@ -32,7 +32,7 @@ jsme Spartakův výstražný křik.
 Jdem klidit rudou žeň, již vy jste zaseli   
 bezměrným útiskem a slzami a krví;  
 abychom o sklizeň se třeba nepřeli,  
-jdem pro ni prví  .
+jdem pro ni prví  .  
 Jdem pro ni s kladivy i srpy -  
 již dost jsme trpěli, ať také jiní trpí!  
 Už zkvetly Maniny, ať rozkvete i Brno  

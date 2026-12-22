@@ -34,7 +34,7 @@ do rachoty zvesela. (jen zvesela)
 *2. sloka:*  
 My o všech světových plánech víme,   
 jimž by válka přišla vhod.    
-My bez bázně na ně odpovíme
+My bez bázně na ně odpovíme  
 prací pro život.    
 
 

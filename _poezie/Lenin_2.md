@@ -11,7 +11,7 @@ z tvrdé žuly skal
 leží tichý,   
 leží nepohnutý.   
 Nad světem však   
-plane, hrdě vzdutý,
+plane, hrdě vzdutý,  
 prapor, jejž on   
 k boji pozvedal.
 

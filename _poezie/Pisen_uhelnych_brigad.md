@@ -17,7 +17,7 @@ jsme první pluky dvouletky!
 
 Jdem v těžkou bitvu - my to víme,    
 do zemských hlubin bojovat -    
-My mámu, děti opouštíme
+My mámu, děti opouštíme  
 pro mír a teplo domova.
 
 Klec padá - štola rozšumí se   

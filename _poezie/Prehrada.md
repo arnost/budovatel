@@ -18,7 +18,7 @@ s nimiž jsi zde zbyl
 když hmota v pevný tvar se  
 proměnila     
 a vlna divoké řeky se v marném útoku     
-nad přehradní zdí roztříštila jako svět
+nad přehradní zdí roztříštila jako svět  
 starý.
 
 Teď - tisíců občanů pýcha   

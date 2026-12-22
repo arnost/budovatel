@@ -35,7 +35,7 @@ bezohledných cyniků
 láme lípu voňavou  
 co víc mám říct  
 
-R:
+R:  
 Lidi dám na vás, vážně už je čas  
 chránit si svou zem  
 Sochy zahrady všechny poklady  

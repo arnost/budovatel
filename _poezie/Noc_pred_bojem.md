@@ -23,7 +23,7 @@ Těžká je bucharů ruka,
 udeřit chce se jim strašně.   
 Noci, slyš!     
 Tys velká jak věk.    
-Začni, sirénu spusť   -
+Začni, sirénu spusť   -  
 Všechno se rozběhne, zaduní, zarachotí,    
 Srdce, ztiš se, ztiš!   
 Ve větru stojím     

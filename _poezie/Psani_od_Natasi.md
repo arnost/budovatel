@@ -15,7 +15,7 @@ na palubě je nesl iljušin,
 zahovořilo z něho písmo známé   
 a pionýrský šátek Natašin.
 
-"Vzpomeň si na nás, až jej budeš vázat"   -
+"Vzpomeň si na nás, až jej budeš vázat"   -  
 tak Nataša mi z Moskvy napsala -    
 "po něm Ti pionýrský oddíl vzkázal,  
 abys mu vždycky čest jen dělala.

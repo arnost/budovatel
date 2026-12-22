@@ -60,7 +60,7 @@ Stalin - slovo jako zvon!
 
 Kdo, jak On, po desítky let   
 na přídi lodi stojí?   
-Šestinu země pozoruje svět.
+Šestinu země pozoruje svět.  
 V boji.
 
 Tam - nouze o práci, stávky, těžko žít.  

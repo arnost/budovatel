@@ -35,5 +35,5 @@ A to by hrálo, aby svět,
 ten jejich, v stínu lehlý svět  
 už jednou nezanechal válek!
 
-A ten mír bude!
+A ten mír bude!  
 A děti budou!!

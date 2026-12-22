@@ -9,7 +9,7 @@ jak v roce 45,
 soudruhu, sovětský vojáku,   
 přijmi šeříkový květ.
 
-ref:
+ref:  
 Přijď k nám zas   
 a u nás v rodince,   
 napijem se ze džbánku,  

@@ -6,7 +6,7 @@ rok: "1960"
 ---
 
 S půlnoci hodiny třetí již bijí   
-slunce jas v dáli krvavě září, 
+slunce jas v dáli krvavě září,  
 pochodem průvod po dlouhé míli    
 s hrdostí kráčí kladenští proletáři.
 

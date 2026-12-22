@@ -15,6 +15,6 @@ la la la la la la, la la la,
 la la la la la la, la la la.  
 Halou! Halou! Halou! Halou!
 
-*Píseň složil Václav Dobiáš (1909–1978), skladatel, který po válce přešel od moderní hudby k budovatelským písním (Budujeme, Pojďte s námi na brigádu), od roku 1950 učil skladbu na pražské AMU a v roce 1976 se stal národním umělcem.*
+*Podle zpěvníku My všichni (1949) byla píseň, kterou složil [Václav Dobiáš](/state.phtml/vaclav_dobias), odměněna I. cenou na světovém festivalu mládeže v Praze roku 1947.*
 
 *Noty a text podle [Zpěvníku pro 1. až 5. postupný ročník všeobecně vzdělávacích škol](/state.phtml/uvod_zpevnik_pro_1_az_5_rocnik) (1955).*

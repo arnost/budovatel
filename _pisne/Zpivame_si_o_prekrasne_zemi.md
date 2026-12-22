@@ -14,7 +14,7 @@ v dál po stříbrném obláku,
 v dál po stříbrném obláku.
 
 Refrén:  
-Zpívej písně o hučící vodě,  
+Zpívej píseň o hučící vodě,  
 jak se s jarem valí po kraji.  
 Zpívej písně, zpívej o svobodě,  
 zpívej o máji.  

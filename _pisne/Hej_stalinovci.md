@@ -1,5 +1,5 @@
 ---
-title: Hej stalinovci
+title: Hej, Stalinovci!
 obdobi: budovatelske
 music: Vladimír Sommer
 text: Miloslav Zachata
@@ -18,10 +18,10 @@ dělat lepší svět!
    
 
 *Refrén:*  
-Hej Stalinovci do rachoty zvesela,   
+Hej, Stalinovci, do rachoty zvesela,   
 v práci se chceme dostat zemi do čela.   
 Nás spousta práce čeká,    
-hej nás ale nepoleká,    
+hej, nás ale nepoleká,    
 po svém žít a dělat chceme    
 a my to dokážeme. Hej, Stalinovci,    
 do rachoty zvesela. (jen zvesela)

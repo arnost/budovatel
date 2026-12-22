@@ -1,5 +1,5 @@
 ---
-title: Zpátky ni krok
+title: Zpátky ni krok!
 obdobi: budovatelske
 music: Josef Stanislav
 text: Rambousková-Nejedlý
@@ -8,21 +8,21 @@ youtube: xqffU_XwrDg
 
 *1. sloka:*  
 Pojď, národe, věrný národe,  
-s presidentem Gottwaldem  
-on nás vede stále výš a výš  
+s presidentem Gottwaldem,  
+on nás vede stále výš a výš,  
 skutečnost už není snem.  
-Kdos vítězně s ním bojoval  
+Kdos vítězně s ním bojoval,  
 mu stůj po boku bok.  
-Již vzhůru, vzhůru soudruzi a zpátky ni krok.
+Již vzhůru, vzhůru, soudruzi, a zpátky ni krok.
 
 *2. sloka:*  
-Teď národe, dělný národe  
-k slavné budoucnosti jdem,  
+Teď národe, dělný národe,  
+k slavné budoucnosti jdem  
 za svým presidentem dál a dál,  
 svého cíle dosáhnem.  
 Kdo v práci vlast chceš budovat,  
 vždy stůj po boku bok.  
-Již vzhůru, vzhůru soudruzi a zpátky ni krok.
+Již vzhůru, vzhůru, soudruzi, a zpátky ni krok.
 
 *3. sloka:*  
 Dnes národe, slavný národe,  
@@ -31,8 +31,8 @@ svému presidentu věrnost svou
 navždy pevně přísahej.  
 Kam vedl nás tam dospějem,  
 ať jásá marně sok,  
-Již vzhůru, vzhůru soudruzi a zpátky ni krok.
+Již vzhůru, vzhůru, soudruzi, a zpátky ni krok.
 
-*Josef Stanislav (1897–1971) napsal píseň v roce 1952. Její název připomíná výzvu Kupředu, zpátky ni krok!, vydanou 25. února 1948 na podporu komunistického převratu, kterou Stanislav také podepsal.*
+*Píseň vyšla už v roce 1949 ve zpěvníku My všichni. Její název připomíná výzvu Kupředu, zpátky ni krok!, vydanou 25. února 1948 na podporu komunistického převratu, kterou Josef Stanislav (1897–1971) také podepsal.*
 
-*Noty porovnány s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*
+*Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949), který nemá 3. sloku; noty porovnány i s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

@@ -7,7 +7,7 @@ youtube: vauvUs7eY_8
 ---
 
 Chcem vzbudit stroje,  
-které dřímou.  
+které dřímou,  
 chcem zapnout je na věčný spěch,  
 a s nimi v tempu práce zpívat  
 dělníci kontinentů všech!
@@ -15,13 +15,13 @@ dělníci kontinentů všech!
 *Refrén:*  
 Hoj, druzi moji, nastupujem,  
 za naše práva zní náš zpěv,  
-my každou oběť, přineseme,  
-život štěstí, svoji krev.
+my každou oběť přineseme,  
+život, štěstí, svoji krev.
 
 Nad námi prapor nových řádů,  
 přes pevniny a moře vlá,  
 do jedné fronty milionů  
-armáda práce svolává.
+armádu práce svolává.
 
 *Refrén:*
 

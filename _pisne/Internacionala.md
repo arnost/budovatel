@@ -27,14 +27,14 @@ dejme se na pochod!
 Internacionála je zítřka lidský rod,:|  
 
 *2. sloka:*  
-Dělníci, též rolníci, bratři.  
-Jsme velkou stranou dělnickou.  
+Dělníci, též rolníci, bratři,  
+jsme velkou stranou dělnickou.  
 Všem lidem jenom země patří  
 a zahaleči ať již jdou!  
 Dost napásla se naší muky  
-vran supů hejna kroužící,  
-rozptýlí den příští shluky,  
-věčné vzplá slunce zářící.  
+vran, supů hejna kroužící,  
+rozptýlí den příští jich shluky,  
+věčně vzplá slunce zářící.  
 
 *Refrén*
 

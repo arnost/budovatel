@@ -12,7 +12,7 @@ melody =  \relative c' {
 d4->^"SOLO" f8. g16 a4-> d, | d8. d16 f8. g16 a4-> d, |
 \phrasingSlurDotted f8.\( f16 bes8.\) d16 f4-> d |
 \phrasingSlurDotted c4\( d8\) c a2 |
-f'4^"SBOR" e8. c16 a4 a | g8[ bes] d8. cis16 a4-> gis\fermata |
+f'4^"SBOR" e8. d16 a4 a | g8[ bes] d8. cis16 a4-> gis\fermata |
 a4 d,8. e16 f4 d |
 }
 \alternative {
@@ -60,5 +60,5 @@ d2.:m f4 g2:m d4:m e d1:m
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=96 }
+        \midi { }
 }

@@ -8,7 +8,7 @@ youtube: h7e7ltLyrts
 
 My dobře známe cíl za kterým jdem,  
 důvěru soudruhů nezklamem.  
-A naše práce vždy svět promění,  
+A naše práce ta svět promění,  
 socialismus to jsme my.
 
 refrain: Stavíme silnice, stavíme cesty  
@@ -20,7 +20,7 @@ stavíme lepší budoucnost.
 
 2) Pro jasnou hlavu a pro tvrdou pěst  
 pro práce vítězství, práce čest.    
-brigády mládí ti svět promění,  
+brigády mládí, ty svět promění,  
 socialismus to jsme my.
 
 

@@ -14,7 +14,7 @@ a4 fis8 a | d cis b4 | a fis8 a | b a g4 | fis d | g8 fis e4 | d r | R2 |
 \time 4/4
 \mark "Refrén"
 a'4 fis8. g16 a8 b a r | a4 fis8. g16 a8 b a r | a4 d b8 a g4 | a r r2 |
-a4 fis8. g16 a8 b a4 | a fis8. g16 a8 b a4 | a d8 b a4 g | fis r r2 \bar "|."
+a4 fis8. g16 a8 b a4 | a fis8. g16 a8 b a4 | a d8 b a4 e' | d r r2 \bar "|."
 }
 
 text = \lyricmode {
@@ -34,10 +34,10 @@ jak šav -- le ta -- se -- ná.
 
 accompaniment = \chordmode {
 \repeat volta 2 {
-d2 g d4 b:7 e2:m b:m a:7 d s
+d2 g d e:m b:m a:7 d s
 }
 d1 d d2 g d1
-d1 d d2. a4:7 d1
+d1 d d2 a d1
 }
 
 \score {
@@ -58,5 +58,5 @@ d1 d d2. a4:7 d1
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=96 }
+        \midi { }
 }

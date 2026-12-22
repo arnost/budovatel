@@ -6,6 +6,33 @@ text: František Halas
 youtube: fH8tpq9Cgik
 ---
 
+Teď, když máme, co jsme chtěli,  
+do rachoty zvesela,  
+ať těm, kteří za nás mřeli,  
+žádný hanbu nedělá.
+
+*Refrén:*  
+|: Vyhrňme si rukávy,  
+když se kola zastaví,  
+hej, rup! hola hej!  
+hej, rup! hola hej! do práce se dej! :|
+
+Hubu utře, kdo se válí,  
+republika práce je,  
+tomu čest, kdo nezahálí,  
+ten je její naděje.
+
+*Refrén*
+
+Makat není otročina,  
+která spadla na tebe,  
+dneska, chlapci, to je jiná,  
+dnes děláme pro sebe.
+
+*Refrén*
+
+*Jiná podoba textu, s refrénem zakončeným „la la la la la“:*
+
 Prohraje to, kdo se válí,  
 republika práce je.  
 Tomu čest, kdo nezahálí,  
@@ -23,33 +50,8 @@ která spadla na tebe,
 Dneska hochu, věc to jiná,  
 dnes děláme na sebe.
 
-*Refrén:*
+*Refrén*
 
-*V [Českém revolučním zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (1953) má píseň tento text (slova František Halas):*
+*[Václav Dobiáš](/state.phtml/vaclav_dobias) složil píseň na slova Františka Halase v červnu 1945. V roce 1946 vyhrála soutěž nakladatelství Melantrich a v roce 1949 byla hlavním motivem agitační veselohry Pan Novák s Jindřichem Plachtou (podle diplomové práce J. Jiráčka, 2017). Stejný text jako zpěvník My všichni má i [Český revoluční zpěvník](/state.phtml/predmluva_cesky_revolucni_zpevnik) (1953). Básník František Halas (1901–1949) zemřel už rok po únorovém převratu.*
 
-1. Teď, když máme, co jsme chtěli,  
-do rachoty zvesela,  
-ať těm, kteří za nás mřeli,  
-žádný hanbu nedělá.
-
-*Refrén:*  
-|: Vyhrňme si rukávy,  
-když se kola zastaví,  
-hej rup! holahej!  
-hej rup! holahej! do práce se dej! :|
-
-2. Hubu utře, kdo se válí,  
-republika práce je,  
-tomu čest, kdo nezahálí,  
-ten je její naděje.  
-*Refrén:*
-
-3. Makat není otročina,  
-která spadla na tebe,  
-dneska, chlapci, to je jiná,  
-dnes děláme pro sebe.  
-*Refrén:*
-
-*Václav Dobiáš (1909–1978) patřil po roce 1948 k hlavním skladatelům budovatelských písní a byl i poslancem za KSČ; Budujeme stojí v jeho díle vedle písní jako Pojďte s námi na brigádu nebo Píseň o Stalinovi. Od roku 1950 učil skladbu na AMU. Básník František Halas (1901–1949) zemřel už rok po únorovém převratu.*
-
-*Noty porovnány s Českým revolučním zpěvníkem (Karbusický, Vanický, 1953).*
+*Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949).*

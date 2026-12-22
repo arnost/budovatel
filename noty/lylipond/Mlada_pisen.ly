@@ -11,7 +11,7 @@ melody =  \relative c' {
 \partial 2 e4 f |
 \repeat volta 2 {
 g2 g4 e | g2 g4 e | f4 g2. ~ | g4 r c e | d2 c4 g | e2 f4 g | f2 f ~ | f4 r d e |
-f4 r f d | f4 r f d | e4 f r2 | r2 g4 a | b b r c | d1 | d4 c a g ~ | g4 r e f |
+f4 r f d | f4 r f d | e4 f r2 | r2 g4 a | b b r c | d1 | d4 e c g ~ | g4 r e f |
 g2 g4 e | g2 g4 e | f4 g2. ~ | g4 r c d | e2 e4 c | e2 e4 c | a1 ~ | a4 r a b |
 c4 r c a | c4 a2 a4 | g2 g4 f | e2 g4 a | f4 f2 e4 | d2 f4 g | e2 f | g2 a4 b |
 c2 c4 a | c4 a2 a4 | g4 c2 d4 | e2 d4 e | f1 ~ | f4 r a,4 b |
@@ -29,7 +29,7 @@ do -- kud pták v~srd -- ci tvém ja -- ře zpí -- vá, __
 den co den, rok co rok na -- še řa -- dy
 rych -- le ros -- tou, jak tkáň __ věč -- ně ži -- vá. __
 Kdo jde sám, spad -- ne dřív než -- li vzle -- tí, __
-jed -- not -- ni doj -- dem dřív mno -- hem dál, __
+jed -- not -- ní doj -- dem dřív mno -- hem dál, __
 od -- pad -- ne ja -- ko sme -- tí, kdo sám stra -- nou stál,
 kdo se ště -- tí jak páv, ať jen kle -- je víc,
 ať je zdráv, kdo se ne -- dá, ať zve -- dá svou líc
@@ -69,5 +69,5 @@ b1 b c c2. a4:7 d1:m d2:m g:7
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=132 }
+        \midi { }
 }

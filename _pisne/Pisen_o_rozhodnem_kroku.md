@@ -24,4 +24,6 @@ Pochodem pochod, k vítěznému ránu,
 soudruzi vzhůru jdem a jdem a jdem,  
 jdem a jdem a jdem, jdem a jdem a jdem!  
 
+*Píseň vyšla už v roce 1949 ve zpěvníku My všichni.*
+
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

@@ -17,7 +17,8 @@ z šlechetné práce vyplývá.
 Buď práci čest,  
 buď práci čest. (Ta čest.)
 
-pozdější verze poslední sloky  
+*Ve zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949) následují dvě sloky, pozdější podoby sloky desáté a deváté:*
+
 Ta práce, matka pokroku  
 a s ní armáda otroků  
 jde hájit svoji čest  
@@ -25,6 +26,14 @@ Zásada naše na světě
 po šťastném boji rozkvete.  
 Buď práci čest,  
 buď práci čest. (Ta čest.)
+
+Jen muži práce, nelkejte  
+a k zápasu se chystejte,  
+již přichází nám zvěst,  
+že práce zvítěziti má,  
+že padnout musí krutá zla.  
+Buď práci čest,  
+buď práci čest!
 
 *Celá píseň podle prvního vydání z roku 1887 (Český revoluční zpěvník) má ještě tyto sloky:*
 

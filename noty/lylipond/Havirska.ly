@@ -18,7 +18,7 @@ as'8 as' as' bes' c'' c'' d'' d'' | d''2. r4 |
 es''4 es''8 d'' c'' bes' as' g' | f'4 r r2 |
 c''4 c''8 bes' as' g' f' es' | d'4 r r2 |
 es'4 es'8. f'16 g'4 g' | c''4 as' g' r8 g' |
-es''8 es'' d'' c'' b'4 d'' | c''2. es'8 f' \bar "||"
+es''8 es'' d'' c'' b'4 d'' | c''2. e'8 f' \bar "||"
 \key c \major
 g'8. a'16 g'8. fis'16 g'8. g'16 a'8. b'16 | c''2 g'4 r |
 e'8 e' e'4 d''8 d'' d''4 | c''4 b' g' e'8 f' |
@@ -106,5 +106,5 @@ f2 g | c1
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

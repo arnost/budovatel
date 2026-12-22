@@ -7,19 +7,21 @@ youtube: YaxzsSHGshQ
 ---
 
 Že jsme národ muzikantů  
-zahrajeme z vesela,  
+zahrajem zvesela,  
 každému z těch kalkulantů,  
 co sázejí na děla.  
 Zahrajem jim od podlahy,  
-bez houslí u naších vrat,  
-|:automaty bez námahy  
-naučí je tancovat:|
+bez houslí u našich vrat,  
+automaty bez námahy  
+naučí je tancovat, (ta-ra-ra-dá)  
+automaty bez námahy  
+naučí je tancovat.
 
 Domova jsme stráže bdělé,  
 my armáda lidová,  
 nakrmíme nepřítele,  
 hustou kaší z olova.  
-Zahrajem jim, jak se sluší,  
+Zahrajem mu, jak se sluší,  
 o svůj lid se opřeme,  
 |:uvidíte na mou duši,  
 jak mu to pak natřeme.:|
@@ -33,4 +35,6 @@ až kulomet zaštěká,
 |:kdo sáhne na republiku,  
 pozná nás už zdaleka.:|
 
-*Václav Dobiáš (1909–1978) patřil po roce 1948 k nejaktivnějším autorům budovatelských písní a byl poslancem Národního shromáždění za KSČ. Básník František Halas (1901–1949), po válce předseda Syndikátu českých spisovatelů, zemřel v říjnu 1949, píseň tedy vznikla nejpozději tehdy.*
+*Jedna z písní, které [Václav Dobiáš](/state.phtml/vaclav_dobias) po válce složil na slova Františka Halase (1901–1949), tehdy předsedy Syndikátu českých spisovatelů.*
+
+*Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949).*

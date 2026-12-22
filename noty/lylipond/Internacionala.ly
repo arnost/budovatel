@@ -25,13 +25,13 @@ a4. (  b8) c4 r8 c | b4. b8 a4. a8 | \partial 2. g2.
 text = \lyricmode {
 Již vzhů -- ru, psan -- ci té -- to ze -- mě, již
 vzhů -- ru vši -- chni jež hlad zhnět! Teď du -- ní prá -- vo v~jí --
-cnu te -- mně a vý -- buch za -- hřmí na -- po -- sled! Od4 mi -- nu
+cnu te -- mně a vý -- buch za -- hřmí na -- po -- sled! Od mi -- nu
 -- lo -- sti spěj -- me zpá -- tky, o -- tro -- ci vzhů -- ru k~cí --
 lům
 svým! Již chví se svě -- ta zá -- klad vra -- tký, my ni -- čím ne --
 jsme, bu -- ďme vším! Po -- sle -- dní bi -- tva 
-vzplá -- la dej -- me se na po -- chod! In -- ter -- na -- ci -- o
---ná -- la je zí -- třka li -- dský rod, po -- sle -- dní bi -- tva
+vzplá -- la dej -- me se na po -- chod! In -- ter -- na -- ci -- o --
+ná -- la je zí -- třka li -- dský rod, po -- sle -- dní bi -- tva
 vzplá -- la, dej -- me se na po -- chod! In -- ter -- na -- ci -- o --
 ná -- la je zí -- třka li -- dský rod.
 

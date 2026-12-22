@@ -6,9 +6,9 @@
 }
 
 melody =  \relative c' {
-        \time 4/4\key f \major
+        \time 4/4\key f \major \tempo "Rázně" 4=100
 	\partial 4
-c4 | \repeat volta 2 { f4. c8 a4 c | f g a f8 (  g) | a4. g8 a4 bes |
+c4 | \repeat volta 3 { f4. c8 a4 c | f g a f8 (  g) | a4. g8 a4 bes |
 c4. bes8 a4 g | f4 e8 (  f) a4. g8 | g2 ~ g8 r c,4 |
 e4. c8 e  f g a | bes2 (  bes8) r c,4 | a'4. g8 f8 (  g) a (  bes) |
 c4. bes8 a4 f | d'2 d | c2 r4 f, | g2 c2 |
@@ -36,12 +36,6 @@ f1 | f1 | bes1 | f1 | c1 | f1 | f1
           \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
           \new Lyrics \lyricsto "one" \text
         >>
-        
-  \midi {
-    \tempo 4 = 120
-    }
-
-
         \layout {
           line-width = 18.0\cm
           % rucni tramce netvori melisma (jako v LilyPond 1.x)
@@ -49,3 +43,10 @@ f1 | f1 | bes1 | f1 | c1 | f1 | f1
         }
 }
 
+\score {
+        \unfoldRepeats <<
+          \new ChordNames \accompaniment
+          \new Voice { \melody }
+        >>
+        \midi { }
+}

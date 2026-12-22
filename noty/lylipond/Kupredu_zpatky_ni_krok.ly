@@ -19,7 +19,7 @@ bes8 a g bes a4 f | g8 f e a d,4. r8\fermata \bar "||"
 a'2^"Refrén" d4 d | cis2 a | b4 a g b | fis2 e4 r |
 d4 fis8 a d4 d | cis8 b a b cis4 r |
 e2 cis4 b | a4 r r2 | e'2 cis4 b | a4 r r2 |
-d4 d8. d16 b!4 g | a4. g8 e2 | d'4 d8. d16 b4 cis | d4. r8 r2 |
+d4 d8. d16 b!4 g | a4. fis8 e2 | d'4 d8. d16 b4 cis | d4. r8 r2 |
 b4 b8 cis e d cis b | a4. g8 fis2 |
 e4 b' cis d | e2( a,4) r |
 a2 d4 d | cis2 a | b4 a g b | a4. r8 r2 |
@@ -83,5 +83,5 @@ d1 g d2 g4 a:7 d1
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=108 }
+        \midi { }
 }

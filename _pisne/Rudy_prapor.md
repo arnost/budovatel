@@ -11,7 +11,7 @@ Pryč s tyrany a zrádci všemi,
 Nechť zhyne starý, podlý svět,  
 my nový život chcem na zemi,  
 [v němž nesmí býti žádných běd].  
-Dále jen, dále jen vzesme zpěv,  
+Dále jen, dále jen vznesme zpěv,  
 náš prapor nade trůny vlaje,  
 nese on, pomsty hrom, lidu hněv,  
 volnosti nese zjev   

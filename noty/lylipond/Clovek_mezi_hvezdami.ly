@@ -35,7 +35,7 @@ le -- tí, le -- tí nad ná -- mi.
 V~té ne -- ko -- neč -- né fi -- a -- lo -- vé tmě.
 Kde i slun -- ce je jen je -- dna z~mno -- ha hvězd.
 Od -- po -- ví -- dá na do -- ta -- zy ze ze -- mě měk -- kou 
-zpív -- nou rus -- kou ře -- čí...
+zpěv -- nou rus -- kou ře -- čí...
 Je -- ho jmé -- no je člo -- věk.
 }
 

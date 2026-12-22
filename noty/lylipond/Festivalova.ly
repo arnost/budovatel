@@ -32,7 +32,7 @@ ta v~kaž -- dém lid -- ském srd -- ci je.
 Mí -- ro -- vá fron -- ta v~ma -- pách ne -- ní,
 ta v~kaž -- dém lid -- ském srd -- ci je.
 Mla -- dý mi ú -- sty ze -- mě zdra -- ví __
-fe -- sti -- val ná -- dě -- je, __ fe -- sti -- val slá -- vy.
+fe -- sti -- val na -- dě -- je, __ fe -- sti -- val slá -- vy.
 Mí -- ro -- vá fron -- ta v~ma -- pách ne -- ní,
 ta v~kaž -- dém lid -- ském srd -- ci je.
 Mí -- ro -- vá fron -- ta v~ma -- pách ne -- ní,

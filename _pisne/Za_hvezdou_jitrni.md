@@ -10,7 +10,7 @@ youtube: NhVVLsRoyWE
 *Pochod německé demokratické mládeže*
 
 Za hvězdou jitřní pojďme   
-vpřed  soudruzi všichni vráz.   
+vpřed  soudruzi všichni v ráz.   
 Pak zvítězíme všude hned,   
 nepřátel padne hráz.   
 Jen kupředu krok vyřídit!   

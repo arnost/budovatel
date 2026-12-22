@@ -8,20 +8,20 @@ preklad: Jelena Holečková
 
 *1. sloka:*  
 Nezemřel, živ je náš Lenin je s námi,  
-u Kremlu rodněhoon klidně spí.  
+u Kremlu rodného on klidně spí.  
 |:Stříbrných jedlí průvod ho chrání,  
-hvězdy tam na stráži spí.:|
+hvězdy tam na stráži bdí.:|
 
 *2. sloka:*  
 Sejem a sklízíme, tavíme kovy,  
-Jak tys to dokázal nám v díle svěm.  
+Jak tys to dokázal nám v díle svém.  
 |:Jak jarním sluncem, tak tvými slovy  
 ruská je prohřátá zem.:|
 
 *3. sloka:*  
 Za ruskou zem. šťastnou budoucnost svoji  
 šel na smrt odvážně náš národ sám  
-|:Záštitou jistou v nesmírněm boji  
+|:Záštitou jistou v nesmírném boji  
 rudý Tvůj prapor byl nám:|
 
 *4. sloka:*  

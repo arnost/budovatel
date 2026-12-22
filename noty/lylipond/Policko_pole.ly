@@ -39,7 +39,7 @@ ru -- dý vo -- jín, hr -- di -- na to sla -- vný. Ech!
 Dív -- ky se dí -- va -- jí
 ces -- ta na -- še jak se tá -- hne,
 tá -- hne se ce -- sta na -- še v~dá -- li,
-ve -- se -- le se voj -- sko po -- ní
+ve -- se -- le se voj -- sko po ní
 va -- lí. Ech!
 sla -- vní.
 }

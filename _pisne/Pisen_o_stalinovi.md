@@ -35,7 +35,7 @@ pravou radost život náš ji dá.
 
 *Refrén:*
 
-Narostla nám svělá mocná křídla,  
+Narostla nám světlá mocná křídla,  
 směle vpřed z nás každý může jít.  
 V zemi naší hojnosti jsou zřídla,  
 k její slávě písně budou znít.

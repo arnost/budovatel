@@ -23,7 +23,7 @@ s~ním kupředu,
 pionýrům zdar!
 
 *2. sloka:*  
-Vhůru úderníci, za desel let  
+Vzhůru úderníci, za deset let  
 vystřídáme my vás,  
 Za socialismus, za lepší svět,  
 je do práce čas.

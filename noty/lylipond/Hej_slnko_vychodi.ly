@@ -30,7 +30,7 @@ a b cis d | e e d cis | d2 ( |  d8) r8 r4 |
 
 text = \lyricmode {
 Na -- di -- šel sve -- ta no -- vý čas a nám
-za -- svi -- rli krá -- sne rá -- na, keď člo -- vek
+za -- svi -- tli krá -- sne rá -- na, keď člo -- vek
 prá -- ce vznie -- sol hlas: zdvi -- hol be -- dá -- ra,
 zni -- čil pá -- na. Po -- vznie -- sol prá -- ce 
 vne -- se -- nosť, bo z~nej naj -- väč -- šia ply -- nie

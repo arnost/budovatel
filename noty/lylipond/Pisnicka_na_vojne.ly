@@ -59,7 +59,7 @@ textC = \lyricmode {
 \set stanza = "3."
 \repeat unfold 3 { \skip 1 }
 svět -- ni -- ce pro -- bu -- dí,
-vy -- ra -- zí ra -- dost -- ně ze hru -- dí
+vy -- ra -- zí ra -- dost -- ně ze hru -- di
 zpěv vlas -- ti má -- jo -- vý,
 vo -- já -- ci mu v_pí -- sni od -- po -- ví.
 Bu -- dí -- ček, tram -- po -- ty,

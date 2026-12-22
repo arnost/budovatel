@@ -29,9 +29,9 @@ cnu te -- mně a vý -- buch za -- hřmí na -- po -- sled! Od4 mi -- nu
 -- lo -- sti spěj -- me zpá -- tky, o -- tro -- ci vzhů -- ru k~cí --
 lům
 svým! Již chví se svě -- ta zá -- klad vra -- tký, my ni -- čím ne --
-jsme, bu -- ďme vším! Pos -- sle -- dní bi -- tva 
+jsme, bu -- ďme vším! Po -- sle -- dní bi -- tva 
 vzplá -- la dej -- me se na po -- chod! In -- ter -- na -- ci -- o
---ná -- la je zí -- třka li -- dský rod, po -- sle -- dní bit -- tva
+--ná -- la je zí -- třka li -- dský rod, po -- sle -- dní bi -- tva
 vzplá -- la, dej -- me se na po -- chod! In -- ter -- na -- ci -- o --
 ná -- la je zí -- třka li -- dský rod.
 

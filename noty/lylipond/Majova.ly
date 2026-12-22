@@ -22,7 +22,7 @@ a2 | g8 fis e fis | g4 a |}
 text = \lyricmode {
 
 Mi -- lá mo -- je mi -- lá, do -- bře je mi na té na -- ší
-krá -- sné rod -- dné ze -- mi.
+krá -- sné rod -- né ze -- mi.
 Já -- sej zpí -- vej, náš pra -- po -- re,
 vlaj, sla -- ví -- me dnes Pr -- vní máj. máj.
 

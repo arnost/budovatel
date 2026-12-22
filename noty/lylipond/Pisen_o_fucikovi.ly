@@ -39,7 +39,7 @@ d''4 c''4 g''4 fis''8 e''8 |
 
 textA = \lyricmode {
 \set stanza = "1."
-Zas ja -- ro v_po -- lích svi -- tí, zas roz -- tál v_slun -- ci bí __ _ lý __ _ sníh,
+Zas ja -- ro v_po -- lích sví -- tí, zas roz -- tál v_slun -- ci bí __ _ lý __ _ sníh,
 ví -- tr u -- le -- hl v_kví -- tí a u -- di -- ve -- ně ztich,
 báj pře -- krá -- sná když zně -- la o člo -- vě -- ku, v_je -- ho či -- nech hrdin -- ských.
 Ze -- mě zpí -- vá, ze -- mě hří -- má, ze -- mě chce dí -- ky v_prá -- ci vzdát

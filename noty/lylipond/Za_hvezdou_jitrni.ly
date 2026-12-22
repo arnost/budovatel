@@ -18,8 +18,8 @@ b'4. b8 c4. b8 | a4 ( e' ) c a | <g d'>4.  <d  d'>8  <b' d>4. < a c>8 | <g b>2
 }
 
 text = \lyricmode {
-Za hvě -- zdou jitř -- ní pojďme v~před sou -- dru -- zi 
-v~ši -- chni v~ráz. Pak zví -- tě -- zí -- me všude hned, 
+Za hvě -- zdou jitř -- ní pojďme vpřed sou -- dru -- zi 
+vši -- chni v~ráz. Pak zví -- tě -- zí -- me všude hned, 
 ne -- přá -- tel pa -- dne hráz. Jen ku -- pře -- du krok 
 vy -- ří -- dit! Děl -- ní -- ci mla -- dí chce -- te jít? 
 My jsme mla -- dá gar -- da, mla -- dý pro -- le -- ta -- ri -- át.

@@ -29,7 +29,7 @@ Aby zítra líp si děti hraly,
 aby všechno náleželo všem,   
 aby z lidských snah   
 zmizel věčný strach,   
-postavíme štastnou zem.   
+postavíme šťastnou zem.   
 Proto dnešní den o zítřku zpívá,   
 srdce mládne jako v předjaří,   
 teď už nechcem znát    

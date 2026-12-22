@@ -18,7 +18,7 @@ Za tebou je lid!
 Pod prapory republiky,   
 pozor! vlevo hleďte šiky!  
 na ramena nohy brali,  
-když husitsjou slýchávali.  
+když husitskou slýchávali.  
 Zahubit se nenecháme,  
 odkaz otců v srdci máme.  
 Dobře miř a klid!   

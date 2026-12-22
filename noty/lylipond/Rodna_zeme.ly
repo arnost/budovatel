@@ -29,7 +29,7 @@ text = \lyricmode {
 Nám rod -- ná ze -- mě ži -- vot da -- la,
 včas vrá -- tí -- me jí všech -- no zpět,
 jsme je -- jí stráž, jsme pev -- ná ská -- la
-a z~na -- ších ru -- kou ro -- ste svět.
+a z~na -- šich ru -- kou ro -- ste svět.
 Vpřed, dě -- ti prá -- ce, stráž -- ci dí -- la,
 jež po sta -- le -- tí sta -- věl lid,
 v~něm svo -- bo -- da již vě -- ky ži -- la,

@@ -7,7 +7,7 @@ youtube: h7e7ltLyrts
 ---
 
 My dobře známe cíl za kterým jdem,  
-důvěrů soudruhů nezklamem.  
+důvěru soudruhů nezklamem.  
 A naše práce vždy svět promění,  
 socialismus to jsme my.
 

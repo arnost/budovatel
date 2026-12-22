@@ -40,7 +40,7 @@ sílí náš krok, hotoucí vzpory dech.
 A my už jdem, v pochodu milionů,  
 roste náž zpěv z krve a popele,  
 smrt rozsejem v ozvěnu dětských stonů,  
-rozbitých snů odvázžní mstitelé.
+rozbitých snů odvážní mstitelé.
 
 *Refrén:*
 
@@ -65,7 +65,7 @@ rovný jsme národ mezi národy.
 Do konce my už zůstaneme spolu,  
 věrná stráž štěstí míru, svobody.
 
-varainta refrenu:  
+varianta refrénu:  
 S velikou armádou rvát se jdem se smrtí,  
 nás s Rudou armádou nikdo nerozdrtí.  
 My svorní a silní pěsti své zvedáme,  

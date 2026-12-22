@@ -14,7 +14,7 @@ melody =  \relative c'' { \clef treble
 }}
 
 text = \lyricmode {
- Ta -- druž -- ste -- vní pra -- čka do -- bře pe -- re, aj do -- bře pe -- re, aj do -- bře pe -- re, ne -- do -- že -- re
+ Ta druž -- ste -- vní pra -- čka do -- bře pe -- re, aj do -- bře pe -- re, aj do -- bře pe -- re, ne -- do -- že -- re
 }
 texti = \lyricmode {
  Ta žá -- dné prá -- dél -- ko ne -- do -- že -- re, aj ne -- do -- že -- re, aj 

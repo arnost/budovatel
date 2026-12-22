@@ -5,7 +5,7 @@ music: Václav Dobiáš
 text:  František Halas
 ---
 
-Budouctnost nám neustele,  
+Budoucnost nám neustele,  
 my si sami ustelem,  
 rozdrtíme nepřítele  
 po husitsku, po našem.

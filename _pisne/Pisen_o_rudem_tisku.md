@@ -13,7 +13,7 @@ S námi na stráž do všech bitev náš rudý tisk jde vždy se bít, vždy se 
 
 *2. sloka:*  
 Jdeme za novou krásnější zem za svůj chléb, svobodu se bít.  
-Svírá me vždy pevně v tom boji svůj rudý tisk co dobrý štít!  
+Svíráme vždy pevně v tom boji svůj rudý tisk co dobrý štít!  
 Nestůjte stranou, kamarádi, vzhůru jdem v boj za lepší svět!  
 Jednotu tisk rudý kuje, jež bude koncem našich běd, našich běd.  
 

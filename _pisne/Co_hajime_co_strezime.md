@@ -29,7 +29,7 @@ mír, jenž je tak drahý prostým lidem všem.
 Co náš voják hájí, nad čím voják bdí,  
 co si věrně chrání s bojovnickou ctí?  
 Nade vším, co svěřil nám náš rodný lid,  
-budem poctivě a neunavně bdít.  
+budem poctivě a neúnavně bdít.  
 
 Rusky:
 

@@ -8,7 +8,7 @@ youtube: f2RLQtZyfKM
 ---
 
 Ten jehož srdce se neulekne,  
-kdo oběti nebojí se,  
+kdo obětí nebojí se,  
 vše co je u nás mladé a pěkné,  
 pod prapor náš zařadí se.  
 

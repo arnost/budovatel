@@ -41,7 +41,7 @@ g''4( f''8 es''16 d'') es''8( g'') |
 text = \lyricmode {
 Oj, ty ste -- pi ši -- ro -- ká, ste -- pi da -- le -- ká.
 Oj, ty Vol -- ho má -- tuš -- ko, Vol -- ho, hlu -- bo -- ká. __
-Oj, to or -- li ne -- le -- tí __ vzhů -- ru ko -- blo -- ze,
+Oj, to or -- li ne -- le -- tí __ vzhů -- ru k~o -- blo -- ze,
 to jdou bur -- lá -- ci vzhů -- ru __ _ po Vol -- ze.
 Ne -- leť or -- lí -- ku __ níz -- ko u ze -- mě,
 ne -- choď bur -- lá -- ku blíz -- ko u bře -- hu. __

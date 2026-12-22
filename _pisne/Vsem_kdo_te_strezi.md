@@ -10,7 +10,7 @@ Ulice zvolna vychládá, odchází další den,
 Praha se k spánku ukládá v závoji luceren.  
 
 Klid její noci nezjitří, nikdo, kdo není zván  
-včera jak dnes i pozítří spí s okny do kořán.  
+včera jak dnes i pozítří spí s okny dokořán.  
 
 *Refrén:*  
 Díky těm, kdo tě střeží, město mé,  
@@ -20,7 +20,7 @@ Díky všem, bez rozdílů, že své mládí a sílu
 s láskou tvé kráse darem dávají  
 
 Až budík poplach zakvílí, nejde o vloupání,  
-to všechny byty vybílí zářivé svítaní  
+to všechny byty vybílí zářivé svítání  
 
 Pak teprv oni do skříní stejnokroj skládají,  
 zatím co město s předsíní loudá se k tramvajím.  

@@ -32,9 +32,9 @@ c4 b | a b |
 
 text = \lyricmode {
 \set stanza = "1."
-Slu -- ní -- čko nám hře -- je, svi -- tí
+Slu -- ní -- čko nám hře -- je, sví -- tí
 na hři -- ště i za -- hra -- du,
-ko -- lem cest ať ro -- ste kvi -- tí,
+ko -- lem cest ať ro -- ste kví -- tí,
 už chy -- stá -- me bri -- gá -- du.
 Vzhů -- ru, vzhů -- ru na bri -- gá -- du,
 ni -- kdo ne -- chce zů -- stat vza -- du,

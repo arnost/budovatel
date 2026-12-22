@@ -36,7 +36,7 @@ Mír a lá -- sku pou -- tá vě -- ky do -- mov po -- ko -- jný, __
 my pro -- to ze -- mi chrá -- ní -- me klid,
 ať mů -- že šťa -- stně žít, v~mí -- ru žít. __
 Když my po -- cho -- du -- jem, tak du -- ní zem,
-pra -- cu -- jí -- ci s~vo -- já -- ky jdou,
+pra -- cu -- jí -- cí s~vo -- já -- ky jdou,
 sí -- la na -- še ro -- ste krok za kro -- kem,
 jsme li -- do -- vou ar -- má -- dou.
 S~ná -- mi nej -- de vál -- ka, my sa -- mi pro -- ti vál -- ce jdem.
@@ -54,7 +54,7 @@ textB = \lyricmode {
 \set stanza = "2."
 Dá -- lným svě -- tem jar -- ní bou -- ře mí -- rem bu -- rá -- cí, __
 už ne -- za -- sta -- ví svůj prud -- ký let
-a k~ží -- ti pro -- bou -- zí ce -- lý svět. __
+a k~ži -- tí pro -- bou -- zí ce -- lý svět. __
 }
 
 \score {

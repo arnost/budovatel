@@ -19,7 +19,7 @@ které skočí o sto let,
 v soutěži a budování:  
 Za lepší nový svět!
 
-Všech úderek ruce sloubíme  
+Všech úderek ruce skloubíme  
 pro blaho vlasti míru  
 a kdo by chtěl nový řád nám brát,  
 z nás vyroste Stalingrad!  

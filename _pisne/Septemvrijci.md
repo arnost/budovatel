@@ -7,7 +7,7 @@ youtube: 7QfEvHffdS8
 
 Již slunko se k Dunaji sklání  
 a pás horstva spáti se zdá,  
-slyš, Boteva výzva jde pláni  
+slyš, Boteva výzva jde plání  
 a vzpoury teď žár znovu plá.
 
 My svobodu svou chceme míti  

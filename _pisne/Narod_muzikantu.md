@@ -15,7 +15,7 @@ bez houslí u naších vrat,
 |:automaty bez námahy  
 naučí je tancovat:|
 
-Domova jsme stráže dbělé,  
+Domova jsme stráže bdělé,  
 my armáda lidová,  
 nakrmíme nepřítele,  
 hustou kaší z olova.  

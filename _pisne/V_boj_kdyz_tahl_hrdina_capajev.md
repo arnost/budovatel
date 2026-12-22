@@ -1,9 +1,9 @@
 ---
-title: V boj když táhle hrdina Čapajev
+title: V boj když táhl hrdina Čapajev
 obdobi: mezivalecne
 ---
 
-V boj když táhle hrdina Čapájev,  
+V boj když táhl hrdina Čapájev,  
 býval zvyklý v čele jít.
 
 Rázně řídil partyzánů boje   
@@ -18,7 +18,7 @@ sám je vždyť je sirotou.
 Toužil rvát se v čapajevském boji,  
 přál si do smrti se být.
 
-V boj kdž táhle hrdina Čapájev,  
+V boj kdž táhl hrdina Čapájev,  
 býval zvyklý v čele jít.
 
 Командир герой герой Чапаяев  

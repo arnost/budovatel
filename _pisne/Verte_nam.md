@@ -10,7 +10,7 @@ Neříkejte, že vás nic nebolí,
 vždyť se to nás všech dotýká.  
 Dnes vemte na minulost kladiva  
 a všichni pojďte s námi vpřed.  
-nikdo ať nečině se nedívá,  
+nikdo ať nečinně se nedívá,  
 pojď s námi stavět lepší svět!
 
 Věřte nám, nový svět lepší musí být.  
@@ -21,5 +21,5 @@ vede nás kupředu, kamarádi proletáři.
 
 Věřte nám, že dáme světu lepší řád,  
 věřte nám a pojďte za něj bojovat,  
-pro káždého z nás je na světě dost práce,  
+pro každého z nás je na světě dost práce,  
 jen se jí nebát.

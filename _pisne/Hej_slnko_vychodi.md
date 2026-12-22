@@ -13,7 +13,7 @@ zdvihol bedára, zničil pána.
 Povzniesol práce vnesenosť,  
 bo z nej najväčšia plynie sláva.  
 Vykvitli nové záhrady,  
-kde len holápúšť pred tým stála.
+kde len holá púšť pred tým stála.
 
 první opakování  
 Hej, hej, svet sa už budí,  

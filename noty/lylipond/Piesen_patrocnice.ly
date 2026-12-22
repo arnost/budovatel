@@ -25,7 +25,7 @@ d''4 c'' | b'2 | a'4 b' | c''2~ | c''8 r r4 \bar "|."
 text = \lyricmode {
 Poď -- me vše -- tci v_päť -- roč -- ni -- ci,
 ru -- ka v_ru -- ke s_bra -- tom brat,
-spoj -- me si -- lu k_to -- mu cie -- lu,
+spoj -- me si -- lu k_to -- mu cie -- ľu,
 no -- vý svet si zbu -- do -- vať.
 Ťaž -- kos -- tí sa ne -- bo -- jí -- me,
 do -- bre vie -- me, kde náš cieľ,

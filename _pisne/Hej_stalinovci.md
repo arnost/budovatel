@@ -21,7 +21,7 @@ dělat lepší svět!
 Hej Stalinovci do rachoty zvesela,   
 v práci se chceme dostat zemi do čela.   
 Nás spousta práce čeká,    
-hej nás ale nepolká,    
+hej nás ale nepoleká,    
 po svém žít a dělat chceme    
 a my to dokážeme. Hej, Stalinovci,    
 do rachoty zvesela. (jen zvesela)

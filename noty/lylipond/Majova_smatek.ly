@@ -29,7 +29,7 @@ g4 g8 g | g4 e8 g | a4 a8 a | a4 g8 a |
 text = \lyricmode {
 \set stanza = "1."
 Vzhů -- ru k~slun -- ci zve -- dá hla -- vu ka -- ždi -- čký květ,
-ja -- rní lou -- ku vi -- tr když mě -- kce ro -- zvl -- ní.
+ja -- rní lou -- ku ví -- tr když mě -- kce ro -- zvl -- ní.
 do tan -- ce mu zní: Ho -- la
 hej, vpřed, dě -- ti má -- je! Ho -- la hej, ať pra -- por vla -- je,
 pod kte -- rým svo -- rně jdem pí -- sni -- čkou, ú -- smě -- vem bu -- do --

@@ -31,7 +31,7 @@ bez rukou a bez nohou
 co víc mám říct
 
 Parta hloupých mladíků  
-bezohlededných cyniků  
+bezohledných cyniků  
 láme lípu voňavou  
 co víc mám říct  
 

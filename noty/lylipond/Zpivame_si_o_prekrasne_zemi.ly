@@ -25,8 +25,8 @@ text = \lyricmode {
 Zved -- ně -- me z~pra -- chu zmá -- me -- ná če -- la
 a na -- ber -- me si slun -- ce do zra -- ku.
 Ať na -- še pí -- seň se roz -- le -- tí
-v~dál po stří -- br -- ném o -- bla -- ku,
-v~dál po stří -- br -- ném o -- bla -- ku.
+v~dál po stří -- br -- ném o -- blá -- ku,
+v~dál po stří -- br -- ném o -- blá -- ku.
 Zpí -- vej pís -- ně o hu -- čí -- cí vo -- dě,
 jak se s~ja -- rem va -- lí po kra -- ji.
 Zpí -- vej pís -- ně, zpí -- vej o svo -- bo -- dě,

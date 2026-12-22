@@ -10,7 +10,7 @@ dokud pták v srdci tvém jaře zpívá,
 den co den, rok co rok naše řady  
 rychle rostou jak tkáň věčně živá.  
 Kdo jde sám, spadne dřív nežli vzletí,  
-jednotni dojdem dřív mnohem dál,  
+jednotní dojdem dřív mnohem dál,  
 odpadne jako smetí,  
 kdo sám stranou stál,  
 kdo se štětí jak páv,  

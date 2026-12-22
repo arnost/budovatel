@@ -33,7 +33,7 @@ zná -- most na -- še zá -- klad pev -- ný má;
 ú -- to -- kem a zte -- čí za -- čí -- ná,
 v~dý -- mu fron -- ty v~tý -- dnech be -- ze spán -- ku.
 Vas -- ja ru -- du ko -- pal pod U -- ra -- lem,
-já zas čer -- ný dé -- mant v~Kar -- vin -- né,
+já zas čer -- ný dé -- mant v~Kar -- vi -- né,
 do -- ly, to by -- lo to je -- di -- né,
 o čem spo -- lu sní -- va -- li jsme stá -- le.
 Vas -- jo, Vas -- jo, my už na -- vždy bra -- tři

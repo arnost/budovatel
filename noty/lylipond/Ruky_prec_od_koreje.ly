@@ -56,7 +56,7 @@ Kým sln -- ko pre -- šlo do ze -- ni -- tu, zho -- re -- la vies -- ka roz -- 
 nad de -- vu ma -- lú nad u -- bi -- tú sta -- la si mat -- ka smut -- ná že -- na.
 To bo -- lo v~ma -- lej roz -- tra -- te -- nej vies -- ke trid -- sia -- tej ôs -- mej rov -- no -- bež -- ke.
 Ej, __ ej, ej! __ Ej, __ ej, ej! __
-V~jej ti -- chom bôľ -- nom plá -- či __ pres -- tal znieť já -- sot vtá -- či.
+V~jej ti -- chom bôľ -- nom plá -- či __ pres -- tal znieť ja -- sot vtá -- čí.
 Kým však jej u -- schly od slz lí -- ca, __ tak sa z~nej sta -- la bo -- jov -- ni -- ca!
 Ej, __ ej, ej! __ Ej, __ ej, ej! __
 S~mu -- žom šla že -- na v~jed -- nom ši -- ku ľu -- do -- vú brá -- niť re -- pub -- li -- ku!

@@ -15,7 +15,7 @@ ještě nám to obilí
 takhle nezakvetlo.
 
 sbor:  
-Svíti nám to slunéčko,  
+Svítí nám to slunéčko,  
 svítí nám teď jinak.  
 Hned je vidět:  
 pobylo v Kremlu u Stalina.
@@ -32,7 +32,7 @@ moudrosti a síly.
 sbor:  
 Není tolik hvězdíček  
 na tom nebi celém,  
-co má stalin myšlenek  
+co má Stalin myšlenek  
 pod svým jasným čelem.
 
 Jako kolem dubiska  
@@ -41,7 +41,7 @@ je nás kolem Stalina
 dětí kolem otce.  
 Jako plátna plachetní,  
 vítr napíná se,  
-ze stalina taky nám  
+ze Stalina taky nám  
 plyne síla naše.
 
 sbor:  

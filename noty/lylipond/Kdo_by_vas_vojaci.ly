@@ -22,13 +22,13 @@ Kdo by vás vo -- já -- ci ne -- měl rád,
 když vás u ka -- sá -- ren vi -- dí bdě -- le stát
 rá -- no, ve -- čer, v~no -- ci na strá -- ži,
 a -- by ne -- pře -- kročil šků -- dce zá -- pra -- ží,
-a -- by ne -- pře -- kr -- čil škůd -- ce zá -- pra -- ží.
+a -- by ne -- pře -- kro -- čil škůd -- ce zá -- pra -- ží.
 }
 
 
 refren = \lyricmode {
-A -- by du -- chu mí -- ru nad ná -- mi
-ne -- mo -- hl nám roz -- bít svý -- mi bob -- ba -- mi.
+A -- by du -- hu mí -- ru nad ná -- mi
+ne -- mo -- hl nám roz -- bít svý -- mi bom -- ba -- mi.
 Pro -- to vás, vo -- já -- ci vše -- chen lid
 mi -- lu -- je, vždyť vy jste je -- ho tvrz a štít,
 vždyť vy jste je -- ho tvrz a štít.

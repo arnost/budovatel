@@ -29,7 +29,7 @@ es'4. d8 c g fis g | bes2 as4 es8 f | g4 g es'8 d c b |
 
 text = \lyricmode {
 Chce -- me
-vě -- čný, za -- slú -- že -- ný mier, to je náš dá -- vny cieľ.
+ve -- čný, za -- slú -- že -- ný mier, to je náš dá -- vny cieľ.
 Kaž -- dý ná -- jde je -- di -- ný len smer, ce -- stou správ -- nou kto šiel.
 Pre -- to poď -- me krá -- snou ce -- stou všet -- kých nás,
 le -- bo ten kto zblú -- di, bu -- de smú -- tiť raz,

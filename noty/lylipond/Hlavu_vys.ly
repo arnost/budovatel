@@ -38,7 +38,7 @@ bi -- jem sta -- rý řád!
 
 textB = \lyricmode {
 Pí -- seň na -- še ví -- tě -- zí -- cí
-za -- zní -- vá už o -- de všad.
+za -- zní -- vá už o -- de -- všad.
 Vsta -- li no -- ví bo -- jo -- vní -- ci,
 do na -- šich se dru -- ží řad.
 }

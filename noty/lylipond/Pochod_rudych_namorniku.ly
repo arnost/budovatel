@@ -39,7 +39,7 @@ po -- vo -- deň děl -- nic -- kých mas, jen dál ru -- dí ná -- moř --
 ní -- ci,
 při -- lož -- te puš -- ky k~lí -- ci, ať za -- hřmí re -- vo -- lu --
 ce hlas. Ha -- li
-ho -- la, od lo -- di k~lo -- di od fa -- fri -- ky k~fa -- bri -- ce
+ho -- la, od lo -- di k~lo -- di od fa -- bri -- ky k~fa -- bri -- ce
 jdem, a s~o -- tro -- ky ru -- ku v~ru -- ce pra -- po -- ry re -- vo --
 lu -- ce po ce -- lé ze -- mi roz -- vi -- nem. Ha nem.
 }

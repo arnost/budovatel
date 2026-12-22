@@ -21,7 +21,7 @@ jednotou zocelit.
 nadešel čas lidovlády, 
 čas bojovat, čas žít. 
 Nadešel čas, teď pracující, 
-v jednotné fronťe jdem. 
+v jednotné frontě jdem. 
 Nadešel čas. Je třeba říci: 
 naše je tahle zem.
 

@@ -44,7 +44,7 @@ ná -- si -- lí spou -- tá -- vá nás. __
 textB = \lyricmode {
 \set stanza = "2."
 Pa -- ssio -- _ na -- ri -- a nám __
-k_bo -- ji po -- sí -- lu dá -- vá. __
+k_bo -- ji po -- si -- lu dá -- vá. __
 Lé -- pe je ve sto -- je mřít, __
 než -- _ li v_o -- troc -- tví žít, __
 lé -- pe je ve sto -- je mřít, __

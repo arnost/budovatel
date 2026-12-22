@@ -8,13 +8,13 @@ text:  El-Car
 *1. sloka:*  
 Nad šumot lesa, hukot řeky,  
 nad nebetyčných horstev hráz,  
-nad bouřek jek a živlůvády  
+nad bouřek jek a živlů vády  
 ať mocnější je písně hlas:  
 |:že chceme žít:|, a že jsme tady.
 
 *Refrén:*  
 Již útrap bylo dost,  
-chcem volni žít jak ptáci,  
+chcem volní žít jak ptáci,  
 dát lidem mír a práci  
 a lidskou důstojnost.
 
@@ -35,7 +35,7 @@ ať hněvu lidu bouří hlas:
 
 *3. sloka:*  
 Nad hukot tanků, hrozby války,  
-mozněji duní pochod mas,  
+mocněji duní pochod mas,  
 hroutí se sloupy hrůzovlády  
 a pracujících volá hlas:  
 |:že chceme žít:|, a že jsme tady.

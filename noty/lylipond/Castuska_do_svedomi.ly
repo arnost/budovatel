@@ -22,7 +22,7 @@ fis g a | e8 dis e fis g a | a gis a b cis d | a gis a b cis e |
 
 text = \lyricmode {
 
-Mi -- lí sou -- dru -- zi a roz -- mi lé sou -- druž -- ky,
+Mi -- lí sou -- dru -- zi a roz -- mi -- lé sou -- druž -- ky,
 je to dři --na, po -- řád vy -- mýš -- let Čas -- tuš -- ky!
 Ko -- mu snad ješ -- tě sta -- čí 
 svůj ži -- vot pro -- laj -- da -- čit,

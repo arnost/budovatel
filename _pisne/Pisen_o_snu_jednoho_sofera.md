@@ -26,7 +26,7 @@ z auta zbylo jedno kolo, druhé žerou raci,
 kulhá šofér ke kasárnům, pěšky se teď vrací.  
 
 *Sbor:*  
-Probudil se, šel se napít vody prameníté,  
+Probudil se, šel se napít vody pramenité,  
 přísahu pak sobě složil, jakou asi víte:  
 *Sólo:*  
 Řek si, že jak chladič v autě vodu bude lokat,  

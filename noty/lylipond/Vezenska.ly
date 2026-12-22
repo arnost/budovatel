@@ -19,7 +19,7 @@ melody =  \relative c' {
 text = \lyricmode {
 \set stanza = "1."
 Za -- pěj -- me si pí -- seň, bra -- tři, jak to vol -- ným mu -- žům pa -- tří,
-tře -- ba v~ža -- lá -- ři by -- li (spou -- ta -- ný).
+tře -- ba v~ža -- lá -- ři by -- li (spou -- ta -- ní).
 V~muž -- né pís -- ni, v~muž -- ném slo -- vě ne -- má ža -- lář va -- dit to -- bě,
 i kdy -- by tě trá -- pi -- li!
 }

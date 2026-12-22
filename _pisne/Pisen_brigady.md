@@ -28,7 +28,7 @@ do nových dní.
 
 Vše v závodě chápe se prací   
 je v tváři všech zřít veselí,   
-i práce svoutíži teď ztrácí,    
+i práce svou tíži teď ztrácí,    
 když plán všecky z nás podělí.   
 A každý z nás se obává    
 být poslední,    

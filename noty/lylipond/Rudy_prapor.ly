@@ -29,7 +29,7 @@ Dá -- le jen, dá -- le jen vzne -- sme zpěv,
 náš pra -- por na -- de trů -- ny vla -- je,
 ne -- se on pom -- sty hrom, li -- du hněv,
 vol -- no -- sti ne -- se zjev
-a ru -- dě do kr -- va -- va pla -- je:
+a ru -- dě do kr -- va -- va vla -- je:
 je na něm pra -- cov -- ní -- ků krev,
 je na něm pra -- cov -- ní -- ků krev!
 }

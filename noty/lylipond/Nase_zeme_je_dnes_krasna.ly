@@ -23,7 +23,7 @@ d2. r4
 }
 
 text = \lyricmode {
-Dnes v~zem -- mi mé na -- vždy zna -- me -- ná,
+Dnes v~ze -- mi mé na -- vždy zna -- me -- ná,
 že zít -- ra je už vče -- ra. Zní v~prá -- ci nám pí -- seň 
 ví -- tě -- zná mlá -- dne o -- pět ze -- mě má!
 Na -- še ze -- mě je dnes krá -- sná, a -- le zí -- tra bu -- de ješ -- tě

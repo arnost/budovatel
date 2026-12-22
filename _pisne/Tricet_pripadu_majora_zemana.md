@@ -7,7 +7,7 @@ youtube: fAjxA3uwxYQ
 ---
 
 Zde najdete pouze úvodní znělku a seznam realizovaných i
-nerealizovaných dílů. Mnohem hlouběji si mužete slavného majora nastudovat [zde](https://majorzeman.eu/)
+nerealizovaných dílů. Mnohem hlouběji si můžete slavného majora nastudovat [zde](https://majorzeman.eu/)
 
 Smrt u jezera (1945)  
 Vyznavači ohně (1946)  

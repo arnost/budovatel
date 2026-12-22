@@ -5,7 +5,7 @@ rok: "1949"
 
 <a href="/img/state/my_vsichni.jpg"><img src="/img/state/my_vsichni_nahled.jpg" width="300" height="407" alt="Obálka zpěvníku My všichni (Orbis, 1949)" align="right" hspace="10"></a>
 
-*My všichni. 50 budovatelských písní pro 1–4hlasý sbor s doprovodem kytary neb harmoniky* vyšel v roce 1949 jako čtvrtý svazek edice »Zpěvem k srdci« Národního hudebního vydavatelství Orbis. Vybral a uspořádal ho Karel Fiala a věnován byl II. všeodborovému sjezdu (duben 1949). Na obálce je fotografie průvodu mladých lidí v bílých košilích s velkými prapory.
+*My všichni. 50 budovatelských písní pro 1–4hlasý sbor s doprovodem kytary neb harmoniky* vyšel v roce 1949 jako čtvrtý svazek edice »Zpěvem k srdci« Národního hudebního vydavatelství Orbis. Vybral a uspořádal ho Karel Fiala a věnován byl II. všeodborovému sjezdu (duben 1949).
 
 Písně jsou upravené pro jeden až čtyři hlasy a seřazené tak, aby se při zpěvu nemuselo obracet; melodie je tištěná tučně, nad osnovou jsou harmonické značky pro kytaru nebo harmoniku. Vedle starších dělnických písní (Internacionála, Píseň práce) a už známých budovatelských písní Dobiáše, Seidla nebo Pauera přinesl hlavně písně do té doby nevydané. Devět z nich vzešlo ze soutěže ROH na budovatelskou píseň; u Přátel [Václava Dobiáše](/state.phtml/vaclav_dobias) zpěvník uvádí první cenu na Světovém festivalu mládeže v Praze 1947, Píseň mladých brigádníků je „darem k IX. sjezdu KSČ“ a Přišel čas je věnován ČSM. Pro budovatel.cz jsme přepsali melodie s akordy a všechny sloky; písně, které už na webu byly, jsme podle zpěvníku opravili nebo doplnili.
 

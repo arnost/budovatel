@@ -2,6 +2,7 @@
 title: Přátelé
 obdobi: budovatelske
 music: Václav Dobiáš
+text: Václav Dobiáš
 ---
 
 Přátelé, naše píseň zní,  
@@ -15,6 +16,6 @@ la la la la la la, la la la,
 la la la la la la, la la la.  
 Halou! Halou! Halou! Halou!
 
-*Podle zpěvníku My všichni (1949) byla píseň, kterou složil [Václav Dobiáš](/state.phtml/vaclav_dobias), odměněna I. cenou na světovém festivalu mládeže v Praze roku 1947.*
+*[Václav Dobiáš](/state.phtml/vaclav_dobias) ji napsal na vlastní slova; na Světovém festivalu mládeže v Praze roku 1947 dostala první cenu (zpěvník My všichni, 1949; J. Štilec, Václav Dobiáš, 1985).*
 
 *Noty a text podle [Zpěvníku pro 1. až 5. postupný ročník všeobecně vzdělávacích škol](/state.phtml/uvod_zpevnik_pro_1_az_5_rocnik) (1955).*

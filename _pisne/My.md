@@ -37,6 +37,6 @@ když nás zítřky volají!
 
 *Refrén* (dvakrát)
 
-*Jedna z písní, které [Václav Dobiáš](/state.phtml/vaclav_dobias) po válce složil na slova Františka Halase (1901–1949), tehdy předsedy Syndikátu českých spisovatelů.*
+*Patří k pěti písním, které [Václav Dobiáš](/state.phtml/vaclav_dobias) složil v červnu 1945 na slova Františka Halase (1901–1949), tehdy předsedy Syndikátu českých spisovatelů; kromě Budujeme byly všechny určené pro pochodový zpěv v armádě. Štilec v ní slyší i stopy trampské písně třicátých let (J. Štilec, Václav Dobiáš, 1985).*
 
 *Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949).*

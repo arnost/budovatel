@@ -35,4 +35,6 @@ s mládím lidstva pluje naše rodná zem.
 
 *Refrén*
 
+*Podle Dobiášova životopisce Jiřího Štilce vznikla už v roce 1944 a nese stopy trampské písně třicátých let. Více o skladateli: [Václav Dobiáš](/state.phtml/vaclav_dobias).*
+
 *Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949).*

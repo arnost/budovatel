@@ -47,4 +47,6 @@ Sláva! Sláva! Sláva!
 
 *Sborovou píseň napsali Vítězslav Nezval a [Václav Dobiáš](/state.phtml/vaclav_dobias) k třicátému výročí založení Komunistické strany Československa (1951). Básník Vítězslav Nezval (1900–1958), spoluzakladatel poetismu a vůdčí osobnost českého surrealismu, byl členem KSČ a národním umělcem.*
 
+*[Václav Dobiáš](/state.phtml/vaclav_dobias) ji složil v roce 1951 na slova Vítězslava Nezvala, s nímž se znal z ministerstva informací.*
+
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

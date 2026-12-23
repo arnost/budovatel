@@ -1,8 +1,10 @@
 # Generuje noty/napevy.py: písně, které se zpívají na stejný nápěv (podle MIDI).
 at_tyran_ma_sve_pochopy: [rudy_prapor_jsme_vztycili]
 brigadnicky_pochod_bulharsky: [elate_chiljadi_mladezi]
+capajev_capajev_slavny_bohatyr: [jde_dal_po_uralu_capajeva_voj]
 elate_chiljadi_mladezi: [brigadnicky_pochod_bulharsky]
 hej_cesi_srbove_slovaci: [ve_jarmu_co_tak_dlouho_hyne]
+jde_dal_po_uralu_capajeva_voj: [capajev_capajev_slavny_bohatyr]
 krajem_leti_nase_delnicka_pisen: [pochod_veselych_deti]
 nad_okeany_prapor_vlaje: [rudy_prapor]
 nase_zeme_je_dnes_krasna: [pisen_uderniku]

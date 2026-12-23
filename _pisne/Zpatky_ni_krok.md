@@ -2,7 +2,9 @@
 title: Zpátky ni krok!
 obdobi: budovatelske
 music: Josef Stanislav
-text: Rambousková-Nejedlý
+text:
+  - O. Rambousková
+  - Ladislav Nejedlý
 youtube: xqffU_XwrDg
 ---
 
@@ -16,7 +18,7 @@ mu stůj po boku bok.
 Již vzhůru, vzhůru, soudruzi, a zpátky ni krok.
 
 *2. sloka:*  
-Teď národe, dělný národe,  
+Pojď, národe, dělný národe,  
 k slavné budoucnosti jdem  
 za svým presidentem dál a dál,  
 svého cíle dosáhnem.  
@@ -35,4 +37,4 @@ Již vzhůru, vzhůru, soudruzi, a zpátky ni krok.
 
 *Píseň vyšla už v roce 1949 ve zpěvníku My všichni. Její název připomíná výzvu Kupředu, zpátky ni krok!, vydanou 25. února 1948 na podporu komunistického převratu, kterou Josef Stanislav (1897–1971) také podepsal.*
 
-*Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949), který nemá 3. sloku; noty porovnány i s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*
+*Noty a text podle zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949), který nemá 3. sloku; noty porovnány i s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953) a se [Zpěvníkem naší tělovýchovy](/state.phtml/zpevnik_nasi_telovychovy) (Orbis, 1953), kde 3. sloka také chybí.*

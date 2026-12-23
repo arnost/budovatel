@@ -7,7 +7,7 @@ youtube: 6XhYRi8WFp4
 
 
 Zapějme si píseň bratři  
-jako volným mužům patří,  
+jak to volným mužům patří,  
 třeba v žaláři byli spoutaní!  
 |: V mužné písni, v mužném slově  
 nemá žalář vadit tobě  
@@ -46,5 +46,7 @@ Ve svém blogu upozornil Jiří Buzický, že  hudba  k této vlastenecké písn
 Uvádí se, že píseň zkomponoval Andreas Leonhardt, další verzi upravil v roce 1865  Josef Strauss (op.186)
 
 zdroj [Sv. Sidonie](https://drobnostisv-sidonie.webnode.cz/news/budovatelske-pisne-meho-mladi/)
+
+*Zpěvník naší tělovýchovy (1953) ji uvádí s podtitulem Vstanou noví bojovníci jako českou dělnickou píseň z 90. let 19. století a Zoulu jmenuje jako autora hudby; má jen tři sloky (bez sloky „Pohleď, jak lid hladem kvílí“), bez opakování druhé poloviny a bez dovětků „spoutaní“, „nikdy ne“ a „pomsty den“.*
 
 *Noty a 2. sloka podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953), podle něhož píseň složil Norbert Zoula koncem roku 1881 ve vězení pro povzbuzení spoluvězňů, na nápěv lidové vojenské písně „Alou, páni muzikanti“. Norbert Zoula (1854–1886) byl sociálně demokratický novinář, příznivec anarchismu; po propuštění z vězení odešel v roce 1883 do USA, v Chicagu vydával list Budoucnost a zemřel v Kalifornii na tuberkulózu, kterou se nakazil ve vězení. Píseň proslavil zvláště román Antonína Zápotockého Vstanou noví bojovníci (zfilmovaný roku 1950), jehož název cituje její verš.*

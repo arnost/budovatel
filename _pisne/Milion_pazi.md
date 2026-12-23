@@ -64,7 +64,7 @@ volnosti, právu navždy vzplát!
 A třeba lid až dosud dřímá,  
 však tambor náš ho probudí!  
 Hle povstalec již prapor třímá  
-a píseň jeho bouře zní:
+a píseň jeho bouřně zní:
 
   
 
@@ -105,4 +105,69 @@ Za Sovdepii!
 
 *Píseň vychází z Šrámkovy básně Velká Stávka, kterou bez podpisu otiskl anarchistický list Práce 24. listopadu 1905 s poznámkou „k nápěvu internacionální anarchistické hymny“. Šrámkův text měl dvě sloky a refrén končící „nuž v boj za Anarchii!“; dělnické hnutí ho po roce 1917 přizpůsobilo – „Velkou Stávku“ nahradila „Revoluce“, „Anarchii“ „Sovdepie“ (sovětská republika) a přibyly další sloky. Původní znění otiskl sborník Fráňa Šrámek: V boj (1953).*
 
-*Noty porovnány s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*
+*Jiná podoba textu (Zpěvník naší tělovýchovy, 1953):*
+
+Milion paží v tmách se spjalo,  
+červený kohout v střechy vlít.  
+Oč tisíc let nás okrádalo,  
+to my si jdeme nazpět vzít.  
+A v cestu sviť, krvavé nebe!  
+Kdo trpíš, k nám se dej a hoj!  
+A ohřát pojď se, koho zebe,  
+svět hoří v tmách! Nuž v boj!  
+Nuž v boj!  
+
+*Refrén:*  
+Hoj, druzi v kraji, v městě,  
+svou bídu v plamen vneste!  
+Čím kdos byl, rab, všecko spal!  
+Pryč s kapitálem, buržoasií,  
+pryč s otroctvím a tyranií!  
+Nuž v boj se dejme v ráz!  
+Za Sovětský svaz!  
+Nuž v boj se dejme v ráz!  
+Za Sovětský svaz!  
+
+Nechť všecka kola stanou v děse,  
+proletář v ulici se zjev!  
+Do strojů pán ať zapřáhne se,  
+jenž tobě pil tak dlouho krev!  
+A práce stůj, stůj po tu dobu,  
+než s rukou spadnou řetězy!  
+Je revoluce na pochodu a revoluce zvítězí!  
+
+*Refrén*  
+
+My nechcem bohů ani pánů,  
+nechceme pouta států znát!  
+My chceme dáti v slunka žáru volnosti,  
+právu navždy vzplát!  
+A třeba lid až dosud dřímá,  
+však tambor náš ho probudí!  
+Hle, povstalec již prapor třímá  
+a píseň jeho bouřně zní:  
+
+*Refrén:*  
+Hoj, druzi, kamarádi!  
+Přes hranice a řády ruce si podejme zas!  
+My zničili jsme tyranii,  
+my zničíme i buržoasii!  
+Nuž v boj se dejme v ráz  
+za Sovětský svaz!  
+A v boj, a v boj, a v boj!  
+Za Sovětský svaz!  
+
+Tož do ulic, rebelů voje!  
+Tož do ulic, kdos proletář!  
+Dělníče, sbírej síly svoje a  
+vítej rudou ruskou zář!  
+A třeba netečné jsou davy,  
+to neodstraší rebela!  
+Teď proudy jisker žhavé lávy  
+již rozsévejme dokola!  
+
+Hoj, druzi, kamarádi…  
+
+*Zpěvník naší tělovýchovy (1953) ji uvádí bez autora jako novější znění staré revoluční písně, s refrénem končícím „Za Sovětský svaz!“ místo „Za Sovdepii!“.*
+
+*Noty porovnány s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953) a se [Zpěvníkem naší tělovýchovy](/state.phtml/zpevnik_nasi_telovychovy) (Orbis, 1953).*

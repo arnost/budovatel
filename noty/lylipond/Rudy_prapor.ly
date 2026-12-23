@@ -2,7 +2,7 @@
 \header {
         title = "Rudý prapor"
         composer = "polský revoluční nápěv"
-        poet = "Boleslav Czerwieński, překlad Běla Krapková"
+        poet = "Boleslav Czerwieński, překlad Běla Raichlová"
 }
 
 melody =  \relative c' {
@@ -62,5 +62,5 @@ g2 d2 | d1:7 | g2. d4:7 | g2.
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=100 }
+        \midi { }
 }

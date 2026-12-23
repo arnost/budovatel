@@ -2,7 +2,7 @@
 title: Pochod kosmonautů
 obdobi: sedesata
 music: S. Zaslavskij
-text:  J. Aplt
+text: Jiří Aplt
 ---
 
 Vzhůru teď a vpřed  

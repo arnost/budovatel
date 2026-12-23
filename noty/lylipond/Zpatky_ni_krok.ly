@@ -2,7 +2,7 @@
 \header {
         title = "Zpátky ni krok!"
         composer = "Josef Stanislav"
-        poet = "O. Rambousková-Nejedlý"
+        poet = "Olga Rambousková, Ladislav Nejedlý"
 }
 
 melody = \relative c'' {
@@ -25,7 +25,7 @@ text = \lyricmode {
 Pojď, ná -- ro -- de, věr -- ný ná -- ro -- de, s~pre -- si -- den -- tem Gott -- wal -- dem,
 on nás ve -- de stá -- le výš a výš, sku -- teč -- nost už ne -- ní snem.
 Kdos ví -- těz -- ně s~ním bo -- jo -- val, mu stůj po bo -- ku bok.
-Již vzhů -- ru, vzhů -- ru, sou -- dru -- zi, a zpát -- ky ni krok. "2. Teď"
+Již vzhů -- ru, vzhů -- ru, sou -- dru -- zi, a zpát -- ky ni krok. "2. Pojď"
 }
 
 textB = \lyricmode {

@@ -7,6 +7,7 @@
 
 melody =  \relative c' {
         \time 4/4\key g \major
+        \tag #'midi { \tempo 4=104 }
 	\partial 4
 d4 | g4. fis8 a g d b | e2 c4 r8 e |
 a4. g8 fis e d c | b2. d4 | g4. fis8 a g d b |
@@ -38,30 +39,25 @@ ná -- la je zí -- třka li -- dský rod.
 }
 
 accompaniment =\chordmode {
-r4 g2 g2 c2 c2
-d2:7 d2:7 g2 g2 g2 g2
-c2 c2 d2 d2 g2 g2 
-d2 a2 d2 d2 a2 a2 
-fis2 fis2 d2 d2 g2 g2 
-d2 a2 d2 r2 g2 g2
-c2 c2 d2 d2 g2 g2 
-g2 g2 e2:m b2:m c2 a2:m
-d2 d2 g2 g2 c2 a2:m 
-d2:7 d2:7 g2 g2 e2:7 e2:7 
+r4 g2 g2 c2 a2:m
+d2 d2 g2 g2 g2 g2
+c2 a2:m d2 d2 g2 g2
+d2 a2 d2 d2 a2 a2
+d2 d2 d2 d2 g2 g2
+d2 a2 d1 g2 g2
+c2 a2:m d2 d2 g2 g2
+g2 d2 e2:m b2:m c2 a2:m
+d2 d2 g2 g2 c2 a2:m
+d2:7 d2:7 g2 g2 e2:7 e2:7
 a2:m a2:m g2 d2 g2.
 		}
 
 \score {
         <<
           \new ChordNames \with { noChordSymbol = "" } \accompaniment
-          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
+          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \removeWithTag #'midi \melody }
           \new Lyrics \lyricsto "one" \text
         >>
-        
-  \midi {
-    \tempo 4 = 120
-    }
-
 
         \layout {
           line-width = 18.0\cm
@@ -70,3 +66,10 @@ a2:m a2:m g2 d2 g2.
         }
 }
 
+\score {
+        <<
+          \new ChordNames \accompaniment
+          \new Voice { \melody }
+        >>
+        \midi { }
+}

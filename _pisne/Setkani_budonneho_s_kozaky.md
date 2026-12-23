@@ -3,7 +3,9 @@ title: Setkání Buďonného s kozáky
 obdobi: mezivalecne
 music: Vasilij Solovjov-Sedoj
 text: A. Čurkin
-preklad: L. Kubišta
+preklad:
+  - L. Kubišta
+  - Pavel Kohout
 youtube: hzxwjYDbYj0
 ---
 
@@ -56,6 +58,20 @@ v útok poženem!“
 rodnou vesnici svoji,  
 najdou smrt pod kopyty,  
 padnou pod mečem.“  
+
+Jiná podoba textu (Zpěvník naší tělovýchovy, 1953), český text Pavel Kohout:
+
+Jel jednou soudruh Buďonný  
+krajem řek a luk,  
+potkal na louce zelené  
+jízdní donský pluk.  
+
+„Buďte zdrávi, kozáci,  
+přeudatní vojáci,“  
+„vítán buď, táto Buďonný,  
+zdráv buď, soudruhu!“  
+
+*(Další sloky Kohoutova překladu jsou ve zpěvníku na str. 58, která nám chybí.)*
 
 Rusky:
 

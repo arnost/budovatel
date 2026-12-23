@@ -1,48 +1,57 @@
-\version "2.20.0"
+\version "2.24.0"
 \header {
-        title = "Brigádnický pochod" 
-        composer = "E. Székely" 
-	poet = "I. Raics" 
+        title = "Brigádnický pochod"
+        composer = "Endre Székely"
+        poet = "István Raics, český text Josef Urban"
 }
 
-melody =  \relative c' {        
-\time 4/4 \key e \major
-b4 b b'b | fis8 gis a b gis e4. | fis8 gis a gis fis e4. |
-b2 b4 r | b4 b b' b | fis8 gis a b gis e4. | fis8 gis a b gis fis4.
-e2 e4 r 
+melody =  \relative c' {
+        \clef treble
+        \time 4/4 \key f \major \tempo "Pochodem" 4=116
+c4 c c' c | g8 a bes c a f4. | g8 a bes a g f4. | c2 c4 r |
+c4 c c' c | g8 a bes c a f4. | g8 a bes c a g4. | f2 f4 r |
 \repeat volta 2 {
-<e' cis>2 <cis a>4 q | << {gis4 a gis2} {b4. cis8 b2 } >> |
-b4 gis8 a b4 gis8 fis | e4. cis8 b4 r | b b b' b |
-fis8 gis a b gis e4. | 
-<e' cis>4 <cis a> <b gis> <gis e> | <b b>8 <cis a> <dis fis,> <e e,>2 
+  f'2 d4 d | c4. d8 c2 | c4 a8 bes c4 a8 g | f4. d8 c4 r |
+  c4 c c' c | g8 a bes c a f4. | f'4 d c a | c8 c d e f2 |
 }
-        \bar "|." 
 }
 
 text = \lyricmode {
-Le -- tí pí -- seň s~kří -- dly vě -- tru le -- tí,
-s~kří -- dly vě -- tru le -- tí,
-pá -- dí. Je -- de, je -- de, je -- de do vsi na -- ší na bri -- gá --
-du svě -- ží mlá -- dí. Slyš, pi -- la pí -- seň hrá, stroj hu -- čí, zpěv
-na -- ší prá -- ce zní.
-Pil -- né ru -- ce bu -- du -- jí a zdo -- bí ži -- vot no -- vý pra -- cí li -- du hřmí.
+Le -- tí pí -- seň, s~kří -- dly vě -- tru le -- tí,
+s~kří -- dly vě -- tru le -- tí, pá -- dí.
+Je -- de, je -- de, je -- de do vsi na -- ší
+na bri -- gá -- du svě -- ží mlá -- dí.
+Slyš, pi -- la pí -- seň hrá,
+stroj hu -- čí, zpěv na -- ší prá -- ce zní.
+Pil -- né ru -- ce bu -- du -- jí a zdo -- bí,
+ži -- vot no -- vý pra -- cí li -- du hřmí.
 }
 
-accompaniment =\chordmode {
-e1 b2:7	e b:7 e b1:7 e b2:7 e b1:7 e
-a e e fis2:7 b:7 e1 b2:7 e a e b:7 e
+accompaniment = \chordmode {
+f1 | c2:7 f | c:7 f | c1:7 |
+f1 | c2:7 f | c1:7 | f1 |
+\repeat volta 2 {
+  bes1 | f | f | bes2:6 c:7 |
+  f1 | c2:7 f | bes f | c:7 f |
+}
 }
 
 \score {
-  <<
-         \new ChordNames {
+        <<
+          \new ChordNames {
              \set chordChanges = ##t
               \accompaniment
             }
-
-          \new Voice = "one" { \autoBeamOn \melody }
+          \new Staff = "mel" \new Voice = "one" { \autoBeamOff \melody }
           \new Lyrics \lyricsto "one" \text
-       >>
-        \midi  { \tempo 4 =150 }
-        \layout { linewidth = 18.0\cm  }
+        >>
+        \layout { line-width = 18.0\cm }
+}
+
+\score {
+        \unfoldRepeats <<
+          \new ChordNames \accompaniment
+          \new Voice { \melody }
+        >>
+        \midi { }
 }

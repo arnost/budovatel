@@ -52,6 +52,28 @@ jasní se den,
 naše je heslo:  
 „Vždy buď připraven!“  
 
-*Je to český text sovětské pionýrské hymny Vzvějtes kostrami, sinije noči, kterou roku 1922 napsal básník Alexandr Žarov (1904–1984), tehdy funkcionář komsomolu, a hudbu upravil mladý pianista Sergej Děškin (1901–1972), později známý jako Kajdan-Děškin. Podle Žarovových vzpomínek vznikla na podnět N. K. Krupské a za východisko posloužil sbor vojáků z Gounodovy opery Faust, který Děškin přizpůsobil pro pionýrskou trubku. Děškin byl roku 1932 odsouzen jako kontrarevolucionář na deset let a rehabilitován až roku 1956.*
+Rusky (Zpěvník naší tělovýchovy, 1953):
+
+Взвейтесь кострами, синие ночи!  
+Мы пионеры, дети рабочих.  
+Близится эра светлых годов,  
+клич пионера: „Всегда будь готов!“  
+
+Юны и смелы, дружной гурьбою  
+будем готовы к труду и к бою.  
+Будем примером борьбы и трудов.  
+Клич пионера: „Всегда будь готов!“  
+
+Радостным шагом, с песней весёлой  
+мы выступаем за комсомолом.  
+Близится эра светлых годов.  
+Клич пионеров: „Всегда будь готов!“  
+
+Мы поднимаем алое знамя:  
+дети рабочих, смело за нами!  
+Близится эра светлых годов.  
+Клич пионера: „Всегда будь готов!“  
+
+*Je to český text sovětské pionýrské hymny Vzvějtes kostrami, sinije noči, kterou roku 1922 napsal básník Alexandr Žarov (1904–1984), tehdy funkcionář komsomolu, a hudbu upravil mladý pianista Sergej Děškin (1901–1972), později známý jako Kajdan-Děškin. Podle Žarovových vzpomínek vznikla na podnět N. K. Krupské a za východisko posloužil sbor vojáků z Gounodovy opery Faust, který Děškin přizpůsobil pro pionýrskou trubku. Děškin byl roku 1932 odsouzen jako kontrarevolucionář na deset let a rehabilitován až roku 1956. Zpěvník naší tělovýchovy (1953) ji otiskl pod názvem Pochod mladých pionýrů (Марш юных пионеров) s Urbanovým textem jen ve čtyřech slokách (bez sloky „Zahřměme družně“) a s drobnými odchylkami, jména skladatele a autora ruského textu neuvádí.*
 
 *Noty a text podle [Zpěvníku pro 1. až 5. postupný ročník všeobecně vzdělávacích škol](/state.phtml/uvod_zpevnik_pro_1_az_5_rocnik) (1955).*

@@ -32,12 +32,12 @@ slávu zazvoní!
 Pán Boh šlechetnosti  
 nebe vystavil,  
 večné on pre podlosť  
-peklo podpálilo;  
+peklo podpálil;  
 kto ctí pravdy božskej  
 božské zákony:  
 tomu moja pieseň  
 slávu zazvoní!
 
-*Píseň Karola Kuzmányho na slovenský nápěv přijalo za svou dělnické hnutí; zpívávala se hlavně na pohřbech padlých soudruhů. Báseň vyšla poprvé 4. dubna 1848 v příloze Slovenských národních novin Orol tatranský pod názvem „Sláva šlechetným“; vlastní slovenský nápěv k ní později složil Štefan Fajnor. Na Slovensku patřila vedle „Hej, Slováci“ a „Nad Tatrou sa blýska“ k neoficiálním národním hymnám, v Čechách se v 90. letech 19. století stala hymnou omladinářského hnutí.*
+*Píseň Karola Kuzmányho na slovenský nápěv přijalo za svou dělnické hnutí; zpívávala se hlavně na pohřbech padlých soudruhů. Báseň vyšla poprvé 4. dubna 1848 v příloze Slovenských národních novin Orol tatranský pod názvem „Sláva šlechetným“; Zpěvník naší tělovýchovy (1953) uvádí, že vznikla v Banské Bystrici v době před slovenským povstáním 1848–1849; vlastní slovenský nápěv k ní později složil Štefan Fajnor. Na Slovensku patřila vedle „Hej, Slováci“ a „Nad Tatrou sa blýska“ k neoficiálním národním hymnám, v Čechách se v 90. letech 19. století stala hymnou omladinářského hnutí.*
 
 *Noty a text podle [Českého revolučního zpěvníku](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

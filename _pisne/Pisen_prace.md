@@ -9,13 +9,13 @@ youtube: 5B5aPLvCAg8
 ---
 
 *1. sloka:*  
-Ó, zazni písni vznešená,  
-o práci která vrozena  
+Ó zazni, písni vznešená,  
+o práci, která vrozena  
 přírodou lidstvu jest.  
 Vše, čeho člověk užívá,  
 z šlechetné práce vyplývá.  
 Buď práci čest,  
-buď práci čest. (Ta čest.)
+buď práci čest!
 
 *Ve zpěvníku [My všichni](/state.phtml/zpevnik_my_vsichni) (Orbis, 1949) následují dvě sloky, pozdější podoby sloky desáté a deváté:*
 
@@ -25,7 +25,7 @@ jde hájit svoji čest
 Zásada naše na světě  
 po šťastném boji rozkvete.  
 Buď práci čest,  
-buď práci čest. (Ta čest.)
+buď práci čest!
 
 Jen muži práce, nelkejte  
 a k zápasu se chystejte,  
@@ -109,6 +109,6 @@ Níž všech tyranů ve světě
 vládu a trůny rozmete.  
 |: Buď práci čest :|
 
-*Píseň (německy Lied der Arbeit) složil v roce 1867 vídeňský sbormistr Josef Scheu (1841–1904) na slova dělnického básníka Josefa Zapfa (1847–1902) pro dělnický vzdělávací spolek Gumpendorf; poprvé zazněla 29. srpna 1868 a dodnes je hymnou rakouské sociální demokracie. Český text napsal ve vězení sociálně demokratický novinář a básník František Hlaváček (1853–1937), který zemřel v USA; jiný překlad vydal v roce 1902 Svatopluk Čech. Za první republiky se píseň zpívala ve školách a podle české Wikipedie byla nejoblíbenější písní Tomáše Bati; po roce 1948 byla po Internacionále druhou nejvýznamnější písní KSČ.*
+*Píseň (německy Lied der Arbeit) složil v roce 1867 vídeňský sbormistr Josef Scheu (1841–1904) na slova dělnického básníka Josefa Zapfa (1847–1902) pro dělnický vzdělávací spolek Gumpendorf; poprvé zazněla 29. srpna 1868 a dodnes je hymnou rakouské sociální demokracie. Český text napsal ve vězení sociálně demokratický novinář a básník František Hlaváček (1853–1937), který zemřel v USA; jiný překlad vydal v roce 1902 Svatopluk Čech. Zpěvník naší tělovýchovy (1953) uvádí, že text vyšel původně anonymně, že nápěv vznikl roku 1868 k založení pěvecké sekce dělnického vzdělávacího spolku a že Scheu byl bratrem vůdce rakouských dělníků Andrease Scheua; Hlaváčkův překlad podle něj vyšel v Nové době roku 1881. Za první republiky se píseň zpívala ve školách a podle české Wikipedie byla nejoblíbenější písní Tomáše Bati; po roce 1948 byla po Internacionále druhou nejvýznamnější písní KSČ.*
 
 *Noty porovnány s [Českým revolučním zpěvníkem](/state.phtml/predmluva_cesky_revolucni_zpevnik) (Karbusický, Vanický, 1953).*

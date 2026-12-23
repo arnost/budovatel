@@ -2,19 +2,19 @@
 title: Pochod Klementa Gottwalda
 obdobi: budovatelske
 music: Gracián
-text:  El-Car
+text: El-Car
 ---
 
 *1. sloka:*  
 Nad šumot lesa, hukot řeky,  
 nad nebetyčných horstev hráz,  
-nad bouřek jek a živlů vády  
+nad bouře jek a živlů vády  
 ať mocnější je písně hlas:  
 |:že chceme žít:|, a že jsme tady.
 
 *Refrén:*  
 Již útrap bylo dost,  
-chcem volní žít jak ptáci,  
+chcem volni žít jak ptáci,  
 dát lidem mír a práci  
 a lidskou důstojnost.
 
@@ -31,11 +31,17 @@ kde klíčilo vždy sémě zrady,
 ať hněvu lidu bouří hlas:  
 |:Že národ bdí:|, a že je tady.
 
-*Refrén:*
+*Refrén*
 
 *3. sloka:*  
 Nad hukot tanků, hrozby války,  
 mocněji duní pochod mas,  
-hroutí se sloupy hrůzovlády  
+a hroutí se sloupy hrůzovlády  
 a pracujících volá hlas:  
-|:že chceme žít:|, a že jsme tady.
+|:že chceme žít:|, a že jsme tady.  
+
+*Refrén*
+
+*Zpěvník naší tělovýchovy (1953) ji uvádí pod názvem Pochod soudruha Klementa Gottwalda.*
+
+*Noty a text podle [Zpěvníku naší tělovýchovy](/state.phtml/zpevnik_nasi_telovychovy) (Orbis, 1953).*

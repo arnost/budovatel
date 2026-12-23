@@ -19,7 +19,7 @@ c4. bes8 a4 f | d'2 d | c2 r4 f, | g2 c2 |
 }
 
 text = \lyricmode {
-Ó, za -- zni pí -- sni vzne -- še -- ná, o prá -- ci kte -- rá
+Ó za -- zni, pí -- sni vzne -- še -- ná, o prá -- ci, kte -- rá
 vro -- ze -- na pří -- ro -- dou lid -- stvu jest. Vše, če -- ho člo
 -- věk u -- ží -- vá, z~šle -- che -- tné prá -- ce vy -- plý --
 vá. Buď prá -- ci čest, buď prá -- ci čest. Ta čest.

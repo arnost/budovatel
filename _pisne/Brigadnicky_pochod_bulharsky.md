@@ -34,7 +34,7 @@ hlas mládeže kde zní: chléb všem,
 je naše zem.  
 Tu svítí stříbrem pláně vod jasných,  
 pnou se horské štíty skalnaté,  
-všechna krása patří nám,  
+všechny krásy patří nám,  
 jen nám, jen nám, jen nám!  
 
 Bulharsky:

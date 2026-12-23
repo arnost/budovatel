@@ -130,7 +130,7 @@ letecka_sommer: {takt: "4/4", tonina: "c moll", od: "b", do: "cis''", rozsah: "o
 lide_drazi_poslechnete: {takt: "2/4", tonina: "D dur", od: "d'", do: "h'", rozsah: "velká sexta", pultony: 9, prvni: 4}
 lidova_armada: {takt: "2/4", tonina: "G dur", od: "d'", do: "g''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 louceni: {takt: "4/4", tonina: "d moll", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -3}
-majova: {takt: "2/4", tonina: "D dur", od: "cis'", do: "d''", rozsah: "oktáva a malá sekunda", pultony: 13, prvni: 0}
+majova: {takt: "2/4", tonina: "D dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 0}
 majova_kadosa: {takt: "2/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 5}
 majova_smatek: {takt: "2/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 2}
 mam_chaloupku_rozbitou: {takt: "2/4", tonina: "G dur", od: "fis'", do: "e''", rozsah: "malá septima", pultony: 10, prvni: 0}
@@ -378,10 +378,12 @@ ti_racicti_pani: {takt: "2/4", tonina: "G dur", od: "e'", do: "d''", rozsah: "ma
 ti_sedlaci_ubozi: {takt: "2/4", tonina: "A dur", od: "e'", do: "fis''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 0}
 titovo_kolo: {takt: "2/4", tonina: "F dur", od: "f'", do: "d''", rozsah: "velká sexta", pultony: 9, prvni: 3}
 traktoristka: {takt: "2/4", tonina: "Es dur", od: "es'", do: "c''", rozsah: "velká sexta", pultony: 9, prvni: 0}
+traktoristka_reiner: {takt: "2/4", tonina: "F dur", od: "c'", do: "d''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: 4}
 tramvaj: {takt: "3/8", tonina: "D dur", od: "d'", do: "cis''", rozsah: "velká septima", pultony: 11, prvni: 4}
 tri_tankisti: {takt: "4/4", tonina: "D dur", od: "d'", do: "d''", rozsah: "oktáva", pultony: 12, prvni: 2}
 u_studanky: {takt: "4/4", tonina: "C dur", od: "a", do: "e''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 1}
 udernicka: {takt: "2/4", tonina: "C dur", od: "d'", do: "a''", rozsah: "oktáva a kvinta", pultony: 19, prvni: 0}
+udernicka_kardos: {takt: "2/4", tonina: "D dur", od: "d'", do: "e''", rozsah: "oktáva a velká sekunda", pultony: 14, prvni: -5}
 udernicka_seidel: {takt: "4/4", tonina: "C dur", od: "c'", do: "es''", rozsah: "oktáva a malá tercie", pultony: 15, prvni: 0}
 ukolebavka: {takt: "2/2", tonina: "D dur", od: "a", do: "d''", rozsah: "oktáva a kvarta", pultony: 17, prvni: -5}
 usmevava_zem: {takt: "4/4", tonina: "Es dur", od: "b", do: "es''", rozsah: "oktáva a kvarta", pultony: 17, prvni: 5}

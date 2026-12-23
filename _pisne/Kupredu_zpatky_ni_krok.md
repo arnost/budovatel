@@ -42,7 +42,7 @@ svobody píseň zpívá pták i květ,
 vpřed, soudruzi, k té zaslíbené zemi,  
 kterou nám svět celý bude závidět.  
 Dost dlouho už jsme ve tmě živořili  
-a našim chlebem byl jen sen a hlad,  
+a naším chlebem byl jen sen a hlad,  
 hoj! proč bychom se spolu netěšili,  
 pojďte s námi všichni zpívat, tancovat.
 

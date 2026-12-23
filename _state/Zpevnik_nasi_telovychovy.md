@@ -3,6 +3,8 @@ title: Zpěvník naší tělovýchovy
 rok: "1953"
 ---
 
+<a href="/img/state/zpevnik_nasi_telovychovy.jpg"><img src="/img/state/zpevnik_nasi_telovychovy_nahled.jpg" width="300" height="455" alt="Obálka Zpěvníku naší tělovýchovy: zpívající mladá sportovkyně, v pozadí stadion a továrna (kresba Josef Schlesinger, 1952)" align="right" hspace="10"></a>
+
 *Zpěvník naší tělovýchovy* vydal Orbis v roce 1953 v řadě Tělovýchovné publikace; sestaven byl ve spolupráci s hudební komisí Státního výboru pro tělesnou výchovu a sport (SVTVS), redigoval ho skladatel Jan Zdeněk Bartoš a obálku navrhl Josef Schlesinger. Sázet se začal v červnu 1952, vytištěn byl v březnu 1953 v nákladu 10 400 výtisků a stál 70 Kčs.
 
 **Úvodem**
@@ -31,7 +33,7 @@ rok: "1953"
 
 *Dr. Zdeněk Pěnkava*
 
-**Obsah zpěvníku** (bez odkazu jsou hymny, sokolské písně a písně, které se na webu najdou pod stejným názvem ve více verzích)
+**Obsah zpěvníku** (bez odkazu jsou hymny a sokolské písně)
 
 - s. 7: Znělka
 - s. 9: Československá státní hymna
@@ -75,7 +77,7 @@ rok: "1953"
 - s. 54: [Rudá armáda](/pisen.phtml/ruda_armada)
 - s. 56: [Čapajev, Čapajev slavný bohatýr](/pisen.phtml/capajev_capajev_slavny_bohatyr)
 - s. 57: [Setkání Buďonného s kozáky](/pisen.phtml/setkani_budonneho_s_kozaky)
-- s. 59: Komsomolská
+- s. 59: [Komsomolská](/pisen.phtml/komsomolska_solovjov_sedoj)
 - s. 62: [Vpřed směle, soudruzi, spějme](/pisen.phtml/vpred_smele_soudruzi_spejme)
 - s. 63: [Zelenými pláněmi](/pisen.phtml/ej_zelenymi_planemi)
 - s. 66: [Píseň brigády](/pisen.phtml/pisen_brigady)
@@ -130,14 +132,14 @@ rok: "1953"
 - s. 144: [Hej, Stalinovci](/pisen.phtml/hej_stalinovci)
 - s. 146: [Kluci úderníci](/pisen.phtml/kluci_udernici)
 - s. 151: [Kupředu, zpátky ni krok](/pisen.phtml/kupredu_zpatky_ni_krok)
-- s. 153: Májová
+- s. 153: [Májová](/pisen.phtml/majova)
 - s. 154: [Mladá píseň](/pisen.phtml/mlada_pisen)
 - s. 156: [Pieseň stroja](/pisen.phtml/piesen_stroja)
 - s. 157: [Poďme, chlapci aj dievčatá](/pisen.phtml/podme_chlapci_aj_dievcata)
 - s. 158: [Radost z práce](/pisen.phtml/radost_z_prace)
 - s. 160: [Pochod hornických učňů](/pisen.phtml/pochod_hornickych_ucnu)
 - s. 162: [Stavíme svět](/pisen.phtml/stavime_novy_svet_pauer)
-- s. 164: Traktoristka
-- s. 166: Údernická
+- s. 164: [Traktoristka](/pisen.phtml/traktoristka_reiner)
+- s. 166: [Údernická](/pisen.phtml/udernicka_kardos)
 - s. 168: [Všichni jsme mladí](/pisen.phtml/vsichni_jsme_mladi)
 - s. 170: [Zpátky ni krok](/pisen.phtml/zpatky_ni_krok)

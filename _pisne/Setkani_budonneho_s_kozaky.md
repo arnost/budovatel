@@ -71,7 +71,45 @@ přeudatní vojáci,“
 „vítán buď, táto Buďonný,  
 zdráv buď, soudruhu!“  
 
-*(Další sloky Kohoutova překladu jsou ve zpěvníku na str. 58, která nám chybí.)*
+„Jakpak se, soudruzi, máte,  
+jakpak žijete.  
+Zdalipak písně zpíváte,  
+vrahy bijete?“  
+
+Odpoví mu kozáci,  
+přeudatní vojáci:  
+„S Tebou jdem, táto Buďonný,  
+na vrahy prokleté.“  
+
+Aby už nikdy v rodném kraji  
+nemřel národ náš.  
+Na Němenu, na Dunaji  
+držet budem stráž.  
+
+Pomstíme my kolchozy  
+i ty prolité slzy,  
+když v naše ruce kozácké  
+ostrou šavli dáš.  
+
+Až jednou skončíme vojnu,  
+vrátíme se sít,  
+musíš nás, táto Buďonný,  
+jednou navštívit.  
+
+V úrodném donském kraji,  
+každý dobře se nají.  
+Banduři budou drnkat písně  
+a my vínko pít.  
+
+Vyřiďte díky, kozáci,  
+svému národu,  
+za mnou jak bouře, junáci,  
+leťte kupředu.  
+
+Směle budeme mstít se  
+za své rodné vesnice,  
+smrt v boji najde nepřítel  
+a my svobodu.  
 
 Rusky:
 

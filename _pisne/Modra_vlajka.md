@@ -2,7 +2,8 @@
 title: Modrá vlajka
 obdobi: budovatelske
 music: Hanns Eisler
-text: Miroslav Kroh
+text: Johannes R. Becher
+preklad: Miroslav Kroh
 youtube: 9hn_yftYMx8
 ---
 

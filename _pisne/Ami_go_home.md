@@ -68,7 +68,7 @@ Clay und Cloy aus USA sind für die Etappe da.
 „Soll'n die german boys verrecken in dem Sand“.  
 Noch sind hier die Waffen kalt.  
 Doch der Friede wird nicht alt  
-Hält nicht jeder schützend über ihm die Hand!  
+Hält nicht jeder schützend über ihn die Hand!  
 
 Go home…  
 
@@ -88,7 +88,7 @@ Ami, hör' auf guten Rat, bleib auf deinem Längengrad,
 denn dein Marshall bringt uns zuviel Kriegsgefahr.  
 Auch der Frieden fordert Kampf.  
 Setz die Kessel unter Dampf  
-Anker hoch! Daß Schiff ahoi! Der Kurs ist klar:  
+Anker hoch! das Schiff ahoi! Der Kurs ist klar:  
 
 Go home, Ami, Ami, go home!  
 Spalte für den Frieden dein Atom.  

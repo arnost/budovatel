@@ -148,28 +148,28 @@ rok: "1953"
 *Německá demokratická republika*
 
 - s. 225: Hymna
-- s. 227: J. K. Forest: Tiflis (Z „Kantáty o Stalinovi“)
-- s. 229: J. K. Forest: Sadaři šťastný (Z „Kantáty o Stalinovi“)
-- s. 231: H. Eisler: Píseň jednotné fronty
-- s. 233: K. Kreutzer: Ať žije svoboda
-- s. 234: H. Eisler: Píseň solidarity
-- s. 236: P. Dessau: Thälmannova kolona
-- s. 238: A. Asriel: Nové Německo
-- s. 239: H. Eisler: Píseň pracujících
-- s. 240: B. A. Dahmen: Paliči svobody
+- s. 227: [J. K. Forest: Tiflis (Z „Kantáty o Stalinovi“)](/pisen.phtml/tiflis)
+- s. 229: [J. K. Forest: Sadaři šťastný (Z „Kantáty o Stalinovi“)](/pisen.phtml/sadari_stastny)
+- s. 231: [H. Eisler: Píseň jednotné fronty](/pisen.phtml/pisen_jednotne_fronty)
+- s. 233: [K. Kreutzer: Ať žije svoboda](/pisen.phtml/at_zije_svoboda)
+- s. 234: [H. Eisler: Píseň solidarity](/pisen.phtml/pisen_solidarity)
+- s. 236: [P. Dessau: Thälmannova kolona](/pisen.phtml/thalmannova_kolona)
+- s. 238: [A. Asriel: Nové Německo](/pisen.phtml/nove_nemecko)
+- s. 239: [H. Eisler: Píseň pracujících](/pisen.phtml/pisen_pracujicich)
+- s. 240: [B. A. Dahmen: Paliči svobody](/pisen.phtml/palici_svobody)
 - s. 242: [H. Eisler: Ami, go home!](/pisen.phtml/ami_go_home)
-- s. 245: B. A. Dahmen: Nová vesnice
-- s. 247: K. Schwaen: Píseň výstavby
-- s. 251: B. A. Dahmen: Pětiletý plán
+- s. 245: [B. A. Dahmen: Nová vesnice](/pisen.phtml/nova_vesnice)
+- s. 247: [K. Schwaen: Píseň výstavby](/pisen.phtml/pisen_vystavby)
+- s. 251: [B. A. Dahmen: Pětiletý plán](/pisen.phtml/petilety_plan)
 - s. 252: [H. Eisler: Modrá vlajka](/pisen.phtml/modra_vlajka)
-- s. 254: P. Rahner: Plán nám dává sílu
-- s. 256: H. Rentmeister: Píseň mládeže
-- s. 257: S. Wolpe: Milujeme svou zem
-- s. 260: Vaše láska, vy matky a ženy
-- s. 262: A. Asriel: Mládež táhne na Berlín
-- s. 263: K. Gaebel: Jen vpřed
-- s. 264: H. Koch: Vpřed
-- s. 266: A. Asriel: Píseň jednoty
+- s. 254: [P. Rahner: Plán nám dává sílu](/pisen.phtml/plan_nam_dava_silu)
+- s. 256: [H. Rentmeister: Píseň mládeže](/pisen.phtml/pisen_mladeze_rentmeister)
+- s. 257: [S. Wolpe: Milujeme svou zem](/pisen.phtml/milujeme_svou_zem)
+- s. 260: [Vaše láska, vy matky a ženy](/pisen.phtml/vase_laska_vy_matky_a_zeny)
+- s. 262: [A. Asriel: Mládež táhne na Berlín](/pisen.phtml/mladez_tahne_na_berlin)
+- s. 263: [K. Gaebel: Jen vpřed](/pisen.phtml/jen_vpred)
+- s. 264: [H. Koch: Vpřed](/pisen.phtml/vpred)
+- s. 266: [A. Asriel: Píseň jednoty](/pisen.phtml/pisen_jednoty_asriel)
 
 *Rumunsko*
 

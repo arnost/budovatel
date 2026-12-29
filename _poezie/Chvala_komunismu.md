@@ -1,6 +1,6 @@
 ---
 title: Chvála komunismu
-autor: Bertold Brecht
+autor: Bertolt Brecht
 vydal: Havířská pravda, závodní noviny Dolu Čs. armády, nositele Řádu práce, Karviná 2
 rok: "1961"
 ---

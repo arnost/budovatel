@@ -59,7 +59,7 @@ melody = {
         \time 4/4 \key c \major \tempo "Pochodem" 4=116
         \autoBeamOff
         \refrainM
-        \tag #'layout { \bar "|." \textEndMark \markup \italic "Fine" }
+        \tag #'layout { \bar "|." \textEndMark \markup \italic "Fine (pořadí: refrén, ženský sbor, refrén, mužský sbor, refrén)" }
         \tag #'midi { \bar "||" }
         \womenM \bar "||"
         \tag #'midi { \refrainM }
@@ -121,7 +121,6 @@ menC = \chordmode {
         \layout { line-width = 18.0\cm }
 }
 
-\markup \small \italic "Zpívá se v pořadí: refrén, ženský sbor, refrén, mužský sbor, refrén."
 
 \score {
         \unfoldRepeats <<

@@ -22,7 +22,7 @@ b,4^"sbor" c' | b8 a g fis | g8 e~ e4~ | e2 |
 d4 e' | d8. c16 b8 a | b2~ | b2 |
 }
 \alternative {
-  { g8 a b c | b8 c d e | b4 g'~ | g2 | fis8 cis d e | g4 fis | g2 | fis2 }
+  { e8 fis g a | b8 c d e | b4 g'~ | g2 | fis8 cis d e | g4 fis | g2 | fis2 }
   { e8 a, b c | d8 e eis fis | b,4 g'~ | g2 | fis8 cis dis e | fis4 g | e2 | e4 r \bar "|." }
 }
 }
@@ -80,5 +80,5 @@ g2 | d2:7 | g2 | b2:7 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=104 }
+        \midi { }
 }

@@ -31,6 +31,8 @@ zničí a zdeptá minulost shnilou,
 náš rudý prapor na stráži stojí,  
 k hvězdám jej zvednem nezlomnou silou.  
 
+*Refrén*
+
 Polsky:
 
 Jedna jest droga, jeden jest sztandar,  

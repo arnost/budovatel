@@ -2,7 +2,7 @@
 title: Tankista Vasja
 obdobi: budovatelske
 music: T. Ratkowski
-text: R. Stiller
+text: Robert Stiller
 preklad: Erich Sojka
 ---
 

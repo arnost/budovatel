@@ -7,7 +7,7 @@ preklad: Erich Sojka
 youtube: f2RLQtZyfKM
 ---
 
-Ten jehož srdce se neulekne,  
+Ten, jehož srdce se neulekne,  
 kdo obětí nebojí se,  
 vše co je u nás mladé a pěkné,  
 pod prapor náš zařadí se.  
@@ -25,14 +25,14 @@ ve straně lidství jdou bránit.
 
 *Refrén*
 
-S bezprávím s křivdou, s útiskem třídy  
+S bezprávím, s křivdou, s útiskem třídy  
 bít učíme se už v mládí;  
 strana nás vede z nouze a z bídy,  
 boj s dobou přežilou svádí.  
 
 *Refrén*
 
-Z hutí a z dolů, z továren z dílen  
+Z hutí a z dolů, z továren, z dílen  
 proud jediný vpřed se valí,  
 zítřek je v jeho nesmírné síle,  
 ve jménech Lenin a Stalin.  
@@ -66,6 +66,6 @@ z fabryki, huty, warsztatu,
 pod sztandarami Marksa-Lenina  
 do szczęścia proletariatu.  
 
-*Leopold Lewin (1910–1995) byl polský básník a překladatel německé a ruské poezie. Andrzej Panufnik (1914–1991) byl po válce místopředsedou Svazu polských skladatelů; v roce 1954 emigroval do Velké Británie a zemřel v Londýně.*
+*Sjednocenými stranami jsou Polská dělnická strana (PPR) a Polská socialistická strana (PPS), které se 15. prosince 1948 spojily v Polskou sjednocenou dělnickou stranu (PZPR). Leopold Lewin (1910–1995) byl polský básník a překladatel německé a ruské poezie. Andrzej Panufnik (1914–1991) byl po válce místopředsedou Svazu polských skladatelů; v roce 1954 emigroval do Velké Británie a zemřel v Londýně.*
 
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

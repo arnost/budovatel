@@ -88,42 +88,42 @@ rok: "1953"
 *Bulharsko*
 
 - s. 119: Hymna
-- s. 121: F. Kutev: Živ buď soudruh Stalin
-- s. 123: A. Karastojanov: Píseň Stalinovi
-- s. 124: L. Pipkov: Hymna bulharských vzbouřenců
-- s. 126: A. Rajčev: Nejdražší jméno
-- s. 128: G. Zlatev-Čerkin: Naše strana
-- s. 130: P. Hadžijev: Šli na smrt
-- s. 131: L. Pipkov: Hymna 9. září
-- s. 133: Partyzánská
-- s. 134: A. Karastojanov: Dělnická třído, vpřed
-- s. 136: B. Ikonomov: Hymna prvního máje
-- s. 138: L. Pipkov: Radostná píseň republice
-- s. 140: P. Chadžijev: Armádě
-- s. 141: M. Goleminov: Hrdinové lidu
-- s. 144: G. Dimitrov: Vlaj, prapore prvních májů
-- s. 145: G. Dimitrov: Brigádníci
-- s. 148: Jaro
-- s. 150: F. Kutev: Táborové choro
-- s. 151: S. Obretenov: U ohně
-- s. 154: S. Obretenov: Vetřelcům nastav zbraň
-- s. 156: S. Obretenov: Na vojnu, můj milý, jeď
-- s. 160: T. Popov: Pochod kulometníka
-- s. 163: S. Obretenov: Do boje za mír
-- s. 166: A. Karastojanov: Stráž míru
-- s. 168: T. Popov: Na stráži
+- s. 121: [F. Kutev: Živ buď soudruh Stalin](/pisen.phtml/ziv_bud_soudruh_stalin)
+- s. 123: [A. Karastojanov: Píseň Stalinovi](/pisen.phtml/pisen_stalinovi)
+- s. 124: [L. Pipkov: Hymna bulharských vzbouřenců](/pisen.phtml/hymna_bulharskych_vzbourencu)
+- s. 126: [A. Rajčev: Nejdražší jméno](/pisen.phtml/nejdrazsi_jmeno)
+- s. 128: [G. Zlatev-Čerkin: Naše strana](/pisen.phtml/nase_strana)
+- s. 130: [P. Hadžijev: Šli na smrt](/pisen.phtml/sli_na_smrt)
+- s. 131: [L. Pipkov: Hymna 9. září](/pisen.phtml/hymna_9_zari)
+- s. 133: [Partyzánská](/pisen.phtml/partyzanska_bulharska)
+- s. 134: [A. Karastojanov: Dělnická třído, vpřed](/pisen.phtml/delnicka_trido_vpred)
+- s. 136: [B. Ikonomov: Hymna prvního máje](/pisen.phtml/hymna_prvniho_maje)
+- s. 138: [L. Pipkov: Radostná píseň republice](/pisen.phtml/radostna_pisen_republice)
+- s. 140: [P. Chadžijev: Armádě](/pisen.phtml/armade)
+- s. 141: [M. Goleminov: Hrdinové lidu](/pisen.phtml/hrdinove_lidu)
+- s. 144: [G. Dimitrov: Vlaj, prapore prvních májů](/pisen.phtml/vlaj_prapore_prvnich_maju)
+- s. 145: [G. Dimitrov: Brigádníci](/pisen.phtml/brigadnici_dimitrov)
+- s. 148: [Jaro](/pisen.phtml/jaro)
+- s. 150: [F. Kutev: Táborové choro](/pisen.phtml/taborove_choro)
+- s. 151: [S. Obretenov: U ohně](/pisen.phtml/u_ohne)
+- s. 154: [S. Obretenov: Vetřelcům nastav zbraň](/pisen.phtml/vetrelcum_nastav_zbran)
+- s. 156: [S. Obretenov: Na vojnu, můj milý, jeď](/pisen.phtml/na_vojnu_muj_mily_jed)
+- s. 160: [T. Popov: Pochod kulometníka](/pisen.phtml/pochod_kulometnika)
+- s. 163: [S. Obretenov: Do boje za mír](/pisen.phtml/do_boje_za_mir)
+- s. 166: [A. Karastojanov: Stráž míru](/pisen.phtml/straz_miru)
+- s. 168: [T. Popov: Na stráži](/pisen.phtml/na_strazi)
 
 *Polsko*
 
 - s. 175: Hymna
-- s. 176: Když ve zbrani zvedly se zástupy
-- s. 177: Na barikády
+- s. 176: [Když ve zbrani zvedly se zástupy](/pisen.phtml/kdyz_ve_zbrani_zvedly_se_zastupy)
+- s. 177: [Na barikády](/pisen.phtml/na_barykady)
 - s. 178: [Varšavjanka](/pisen.phtml/varsavjanka)
-- s. 180: H. Swolkien: Píseň o generálu Walterovi
-- s. 182: H. Swolkien: Srdce generála
-- s. 184: Pochod Dombrovského brigády
+- s. 180: [H. Swolkien: Píseň o generálu Walterovi](/pisen.phtml/pisen_o_generalu_walterovi)
+- s. 182: [H. Swolkien: Srdce generála](/pisen.phtml/srdce_generala)
+- s. 184: [Pochod Dombrovského brigády](/pisen.phtml/pochod_dombrovskeho_brigady)
 - s. 185: [Pochod lidové gardy](/pisen.phtml/pochod_lidove_gardy)
-- s. 186: Jdem
+- s. 186: [Jdem](/pisen.phtml/jdem)
 - s. 188: [T. Ratkowski: Tankista Vasja](/pisen.phtml/tankista_vasja)
 - s. 190: [A. Klon: Píseň o bratrství](/pisen.phtml/pisen_o_bratrstvi)
 - s. 192: Pochod I. polského armádního sboru
@@ -135,15 +135,15 @@ rok: "1953"
 - s. 200: E. Bekier: Píseň o Světové federaci demokratické mládeže
 - s. 202: A. Gradstein: Písnička o Varšavě
 - s. 206: L. Rogowski: Hymna polských družstevníků
-- s. 207: K. Stroinski: Píseň práce
-- s. 208: E. Olearczyk: Písnička o samopalu
-- s. 210: A. Gradstein: Dva chlapci
-- s. 212: Wysocki: Letecký kujavjak
-- s. 214: Veselí námořníci
-- s. 215: E. Olearczyk: Pochod letců
-- s. 216: E. Olearczyk: Písnička o Iljušinu
-- s. 218: E. Olearczyk: Vojáci - svazáci
-- s. 220: Píseň polských námořníků (Moře, naše moře)
+- s. 207: [K. Stroinski: Píseň práce](/pisen.phtml/pisen_prace_stroinski)
+- s. 208: [E. Olearczyk: Písnička o samopalu](/pisen.phtml/pisnicka_o_samopalu)
+- s. 210: [A. Gradstein: Dva chlapci](/pisen.phtml/dva_chlapci)
+- s. 212: [Wysocki: Letecký kujavjak](/pisen.phtml/letecky_kujavjak)
+- s. 214: [Veselí námořníci](/pisen.phtml/veseli_namornici)
+- s. 215: [E. Olearczyk: Pochod letců](/pisen.phtml/pochod_letcu_olearczyk)
+- s. 216: [E. Olearczyk: Písnička o Iljušinu](/pisen.phtml/pisnicka_o_iljusinu)
+- s. 218: [E. Olearczyk: Vojáci - svazáci](/pisen.phtml/vojaci_svazaci)
+- s. 220: [Píseň polských námořníků (Moře, naše moře)](/pisen.phtml/pisen_polskych_namorniku)
 
 *Německá demokratická republika*
 

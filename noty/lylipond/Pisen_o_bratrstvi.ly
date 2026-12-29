@@ -16,18 +16,18 @@ melody =  \fixed c' {
 \alternative {
   { b4 e8. e16 d'4 e'8. d'16 | c'8( b8) a4 r4 r8. a16 |
     a4 b8. c'16 b8( fis8) a8 g8 | fis4 fis4 r4 r8. e16 }
-  { b4 e8. e16 f'!4 e'8. c'16 | c'8( b8) a4 r4 r8. a16 |
+  { b4 e8. e16 f'!4 e'8. d'16 | c'8( b8) a4 r4 r8. a16 |
     a4 b8. c'16 b8( fis8) a8 f!8 | e4 e4 r2 \bar "||" }
 }
 \mark \markup \small \italic "Refrén"
 d4 e8. fis16 g8 g16 a16 g4 | a4 fis8.( d16) g4 r4 |
 e4 fis8. gis16 a8 a16 b16 a4 | b4 gis8. e16 a4 r8 a8 |
 c'8 b8 a8( g8) fis8 a8 g8( e8) | d'4 e'4 b4 r8 b8 |
-c'8( a8) a8( g8) fis8 a8 g8 e8 | d'2 r2 |
+c'8( b8) a8( g8) fis8 a8 g8 e8 | d'2 r2 |
 d4 fis4 g4 r4 | a8 g8 fis4 g4 r4 |
 e4 gis4 a4 r4 | b8 a8 gis4 a4 r4 |
-d'4 c'8. a16 d'8 d'16 e'16 d'4 | d'4 c'8.( a16) d'4 r8 c'8 |
-c'8 b8 a8 g8 g8 a8 g8 e8 | <d d'>2. r4 \bar "|."
+d'4 c'8. a16 d'8 d'16 e'16 d'4 | d'4 c'8.( a16) d'4 r8 d'8 |
+c'8 b8 a8 g8 fis8 a8 g8 e8 | <d d'>2. r4 \bar "|."
 }
 
 slokaA = \lyricmode {
@@ -87,5 +87,5 @@ d2:7 bes2 | d2:7 bes2 | d2.:7 a4:7 | d1 |
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=100 }
+        \midi { }
 }

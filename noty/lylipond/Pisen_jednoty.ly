@@ -35,7 +35,7 @@ jed -- no -- ta sí -- la pro __ _ le -- ta -- riá -- tu!
 }
 
 accompaniment = \chordmode {
-a2:m a2:7 d2:m f2
+d2:m a2:7 d2:m f2
 a2:m d2:m b2:7 e2
 a2:m d2:m g2.:7 c4
 a2:m d2:m b2:7 e2:7
@@ -64,5 +64,5 @@ a2 fis2:7 b2:m e2:7 a2
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

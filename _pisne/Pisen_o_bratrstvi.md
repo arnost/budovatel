@@ -38,7 +38,7 @@ Dej ruku a vykročme: Levá!
 Polsky:
 
 O Wołdze śpiewali „radnaja,“  
-o Wisle „kochana“ śpiewali,  
+o Wiśle „kochana“ śpiewali,  
 i pili „czaj“ z jednej manierki,  
 i naprzód szli murem ze stali.  
 Piosenki nucili dalekie,  

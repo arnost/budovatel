@@ -16,7 +16,7 @@ e4 e8. e16 b'8[( a]) g fis | e2 e4 r |
 gis4 fis8. e16 a4 gis8. fis16 | gis2 e4 r |
 b'4 a8. gis16 cis4 a | b2 r8 b gis e |
 e'4 e r8 e dis8. cis16 | b2 r8 b gis e |
-fis4 fis r8 gis fis8. e16 | e2~ e8 r4 \bar "|."
+fis4 fis r8 gis fis8. e16 | e2~ e4 r4 \bar "|."
 }
 
 text = \lyricmode {
@@ -32,9 +32,9 @@ K~so -- ci -- a -- lis -- mu po -- ve -- de nás!
 
 accompaniment = \chordmode {
 e2:m a2:m e2:m a4:m b4:7 e2:m d2:7 g2 b2:7
-e1:m e2:m a4:m b4:7 e2:m b2:7 e1:m
+e2:m a2:m e2:m a4:m b4:7 e2:m b2:7 e1:m
 e2 a2 e1 e2 a2 e1
-a1 e1 b1 e2.
+a1 e1 b1 e1
 }
 
 \score {
@@ -54,5 +54,5 @@ a1 e1 b1 e2.
           \new ChordNames \accompaniment
           \new Voice { \melody }
         >>
-        \midi { \tempo 4=112 }
+        \midi { }
 }

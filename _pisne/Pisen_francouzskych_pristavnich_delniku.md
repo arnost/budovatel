@@ -63,4 +63,6 @@ qui sert d’exemple à tous les prolétaires
 et dit à ceux du Viet-Nam:  
 Comptez sur nous, les Français sont vos frères.  
 
+*Zpěvník [Písně přátel](/state.phtml/pisne_pratel) (Naše vojsko, 1953) ji otiskl se stejným Kubrovým překladem pod názvem Píseň dokařů (v obsahu Píseň francouzských dokařů); v prvním refrénu tam místo „náš mocný hlas“ stojí „náš jasný hlas“.*
+
 *Noty a text podle [Zpěvníku naší tělovýchovy](/state.phtml/zpevnik_nasi_telovychovy) (Orbis, 1953).*

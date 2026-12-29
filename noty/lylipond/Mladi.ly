@@ -1,7 +1,7 @@
-\version "2.20.0"
+\version "2.24.0"
 \header {
         title = "Mládí" 
-        composer = "A. Honneger" 
+        composer = "A. Honegger" 
 	poet = "P. V. Couturier" 
 }
 
@@ -14,7 +14,7 @@ a4. b4 c8 | e,4. g4 (  f8 ) | e4. d4. | c2.
 }
 
 melody =  \relative c'' {        
-\time 6/8 \key c \major
+\time 6/8 \key c \major \tempo "Con anima" 4.=72
 r4 g8 e4 d8 | c4 d8 e4 d8 | g4 g8 e4 d8|
 c4 d8 e4 e8 | c2. | r4 g'8 e4 d8 | c4 d8 e4 d8 |
 g4 e8 g4 a8 | b4 b8 fis4 g8 | e4. (  e4. ) | a8 a a g4 g8 |
@@ -58,6 +58,6 @@ f c g:7 c
           \new Voice = "one" { \autoBeamOn \melody }
           \new Lyrics \lyricsto "one" \text
        >>
-        \midi  { \tempo 4 =150 }
-        \layout { linewidth = 18.0\cm  }
+        \midi { }
+        \layout { line-width = 18.0\cm  }
 }

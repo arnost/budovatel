@@ -19,11 +19,11 @@ rok: "1953"
 
 *Nemáme u nás dosud tak rozsáhlý zpěvník celého pokrokového světa, který by v takovém počtu a v takové tematické šíři dal našim souborům bohatý výběr písní pro všechny příležitosti a potřeby – pro oslavy výročí, zájezdy do zahraničí, pro nejrůznější pořady a nejvíce pro každoroční kola soutěže tvořivosti; jedním slovem, bude potřebný všude tam, kde si hudbou a zpěvem chceme připomenout, jak obrovský a nepřemožitelný je tábor poctivých lidí, bojovníků za mír a šťastný život.*
 
-**Obsah zpěvníku** (skladatel před dvojtečkou; postupně doplňujeme)
+**Obsah zpěvníku** (skladatel před dvojtečkou; bez odkazu jsou státní hymny a černošské písně)
 
 *Sovětský svaz*
 
-- s. 9: Hymna
+- s. 9: [Hymna](/pisen.phtml/hymna_sovetskeho_svazu)
 - s. 11: [M. Blantěr: Píseň o Stalinovi](/pisen.phtml/pisen_o_stalinovi)
 - s. 13: [S. Tulikov: Jsme pro mír](/pisen.phtml/jsme_pro_mir)
 - s. 15: [V. Šainskij-Jordanskij: Píseň míru a družby](/pisen.phtml/pisen_miru_a_druzby)
@@ -260,20 +260,20 @@ rok: "1953"
 - s. 439: Nechci už do války jít, černošský spirituál
 - s. 440: Jim Crow, černošská lidová
 - s. 441: Hluboká řeko (Deep River), černošský spirituál
-- s. 442: Cong nhan Vietnam, vietnamská revoluční
-- s. 444: Šotantra bhárat, indická revoluční
+- s. 442: [Cong nhan Vietnam, vietnamská revoluční](/pisen.phtml/cong_nhan_vietnam)
+- s. 444: [Šotantra bhárat, indická revoluční](/pisen.phtml/sotantra_bharat)
 - s. 446: Lamento esclavo, černošská z Kuby
-- s. 447: Halo, Bandung, revoluční z ostrova Javy
-- s. 448: Patoka an, z východní Indonesie
-- s. 449: Jeuneusse, revoluční píseň francouzské mládeže
-- s. 450: Le chant des partisans, francouzská
-- s. 452: Píseň francouzských dokařů
-- s. 454: Vzhůru, Francie
-- s. 455: Do zbraně! řecká partyzánská
-- s. 455: Píseň Eponu, řecká partyzánská
-- s. 458: Dál vpřed, řecká revoluční
+- s. 447: [Halo, Bandung, revoluční z ostrova Javy](/pisen.phtml/halo_halo_bandung)
+- s. 448: [Patoka an, z východní Indonesie](/pisen.phtml/patoka_an)
+- s. 449: [Jeuneusse, revoluční píseň francouzské mládeže](/pisen.phtml/mladi)
+- s. 450: [Le chant des partisans, francouzská](/pisen.phtml/le_chant_des_partisans)
+- s. 452: [Píseň francouzských dokařů](/pisen.phtml/pisen_francouzskych_pristavnich_delniku)
+- s. 454: [Vzhůru, Francie](/pisen.phtml/vzhuru_francie)
+- s. 455: [Do zbraně! řecká partyzánská](/pisen.phtml/do_zbrane)
+- s. 455: [Píseň Eponu, řecká partyzánská](/pisen.phtml/pisen_eponu)
+- s. 458: [Dál vpřed, řecká revoluční](/pisen.phtml/dal_vpred)
 - s. 460: [Hymna Elas, řecká revoluční](/pisen.phtml/hymna_elas)
-- s. 462: Con la guerriglia, italská partyzánská
-- s. 463: Si me quieres escribir, španělská revoluční
+- s. 462: [Con la guerriglia, italská partyzánská](/pisen.phtml/con_la_guerriglia)
+- s. 463: [Si me quieres escribir, španělská revoluční](/pisen.phtml/si_me_quieres_escribir)
 - s. 464: [Píseň o pátém pluku, španělská revoluční](/pisen.phtml/pisen_o_patem_pluku)
-- s. 465: Ay, Carmela, píseň republikánské armády
+- s. 465: [Ay, Carmela, píseň republikánské armády](/pisen.phtml/ay_carmela)

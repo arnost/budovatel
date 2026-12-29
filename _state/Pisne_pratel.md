@@ -126,15 +126,15 @@ rok: "1953"
 - s. 186: [Jdem](/pisen.phtml/jdem)
 - s. 188: [T. Ratkowski: Tankista Vasja](/pisen.phtml/tankista_vasja)
 - s. 190: [A. Klon: Píseň o bratrství](/pisen.phtml/pisen_o_bratrstvi)
-- s. 192: Pochod I. polského armádního sboru
-- s. 193: Partyzánská
-- s. 194: A. Bachacz: Vzhůru do vlasti
+- s. 192: [Pochod I. polského armádního sboru](/pisen.phtml/pochod_i_polskeho_armadniho_sboru)
+- s. 193: [Partyzánská](/pisen.phtml/partyzanska_polska)
+- s. 194: [A. Bachacz: Vzhůru do vlasti](/pisen.phtml/vzhuru_do_vlasti)
 - s. 196: [A. Panufnik: Píseň sjednocených stran](/pisen.phtml/pisen_sjednocenych_stran)
 - s. 197: [A. Gradstein: Píseň jednoty](/pisen.phtml/pisen_jednoty)
 - s. 198: [E. Olearczyk: Miliony rukou](/pisen.phtml/miliony_rukou)
-- s. 200: E. Bekier: Píseň o Světové federaci demokratické mládeže
-- s. 202: A. Gradstein: Písnička o Varšavě
-- s. 206: L. Rogowski: Hymna polských družstevníků
+- s. 200: [E. Bekier: Píseň o Světové federaci demokratické mládeže](/pisen.phtml/pisen_o_svetove_federaci_demokraticke_mladeze)
+- s. 202: [A. Gradstein: Písnička o Varšavě](/pisen.phtml/pisnicka_o_varsave)
+- s. 206: [L. Rogowski: Hymna polských družstevníků](/pisen.phtml/hymna_polskych_druzstevniku)
 - s. 207: [K. Stroinski: Píseň práce](/pisen.phtml/pisen_prace_stroinski)
 - s. 208: [E. Olearczyk: Písnička o samopalu](/pisen.phtml/pisnicka_o_samopalu)
 - s. 210: [A. Gradstein: Dva chlapci](/pisen.phtml/dva_chlapci)

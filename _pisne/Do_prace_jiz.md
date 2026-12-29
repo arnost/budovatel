@@ -38,7 +38,7 @@ Búg már a gép.
 Jön már a nép  
 s a jólét földünkre árad.  
 Az izzó vas sárga fénye  
-ma más színü égbolton ég.  
+ma más színű égbolton ég.  
 |: Mert munkából ébred  
 az új hazában élet,  
 hol úr lesz a boldog nép. :|
@@ -48,7 +48,7 @@ Termelni kell,
 Csak úgy lesz újfajta nép itt.  
 Ma millió,  
 Honfoglaló  
-E földön orzágot épit.  
+E földön országot épít.  
 Az embert nem sujtja lánc már  
 És lábunk a holnapba lép.  
 Mert munkából …

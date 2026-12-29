@@ -36,7 +36,7 @@ krásnou, novou budem zemi mít!
 Maďarsky (Falujáró induló):
 
 Száll a nóta, felkapják a szelek,  
-felkapja a szelek szárnyai.  
+felkapják a szelek szárnyai.  
 Megy már, megy már megy már a faluba,  
 falujárók karavánja.  
 Munkánknak énekét,  
@@ -48,7 +48,7 @@ Száll a nóta felkapják a szelek,
 felkapja a szelek szárnya.  
 Falujárók, falujárók nevét,  
 Viszi, viszi a határba.  
-Vidd hirünk szerteszét.  
+Vidd hírünk szerteszét.  
 Gyógyítja munkánk a mult sebét.  
 Zengő üllő kattogó kalapács,  
 Harsogd hát a munka énekét.  

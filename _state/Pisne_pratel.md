@@ -174,45 +174,46 @@ rok: "1953"
 *Rumunsko*
 
 - s. 271: Hymna
-- s. 274: M. Alexe: 23. srpen
-- s. 278: O. Varga: Píseň o Stalinovi
-- s. 286: A. Vieru: Píseň o Stalinovi
-- s. 288: G. Boldeanu: Píseň o volbách
-- s. 291: J. Dragomir: Píseň o straně
-- s. 294: M. Vescan: Pochod mladých
-- s. 297: M. Vescan: První máj
+- s. 274: [M. Alexe: 23. srpen](/pisen.phtml/23_srpen)
+- s. 278: [O. Varga: Píseň o Stalinovi](/pisen.phtml/pisen_o_stalinovi_varga)
+- s. 286: [A. Vieru: Píseň o Stalinovi](/pisen.phtml/pisen_o_stalinovi_vieru)
+- s. 288: [G. Boldeanu: Píseň o volbách](/pisen.phtml/pisen_o_volbach)
+- s. 291: [J. Dragomir: Píseň o straně](/pisen.phtml/pisen_o_strane)
+- s. 294: [M. Vescan: Pochod mladých](/pisen.phtml/pochod_mladych)
+- s. 297: [M. Vescan: První máj](/pisen.phtml/prvni_maj_vescan)
 - s. 300: [M. Vescan: Sbratření](/pisen.phtml/sbratreni)
-- s. 302: G. Boldeanu: Tanec národních výborů
-- s. 304: R. Oschanicky: Zpěv rolníků
-- s. 313: K. Palade: Písnička o traktoru
-- s. 316: N. Cassian: Mírová
-- s. 318: P. Filimon: O mír neprosíme, mír dobudem
-- s. 320: A. Manole: Jarní
-- s. 322: A. Manole: Zpěv svornosti
-- s. 325: V. Popovici: Píseň vojáka
-- s. 328: G. Boldeanu: Pochodová
-- s. 330: M. Alexe: Puška – dobrá družka
-- s. 332: A. Vieru: Píseň nováčka
-- s. 334: S. Georgescu: Já z tábora píšu ti, mámo
-- s. 336: M. Alexe: Stateční letci
-- s. 338: D. Chirescu: Píseň bojovníků za mír
-- s. 340: V. Schwarzmann: Hymna rumunských bojovníků za mír
+- s. 302: [G. Boldeanu: Tanec národních výborů](/pisen.phtml/tanec_narodnich_vyboru)
+- s. 304: [R. Oschanicky: Zpěv rolníků](/pisen.phtml/zpev_rolniku)
+- s. 313: [K. Palade: Písnička o traktoru](/pisen.phtml/pisnicka_o_traktoru)
+- s. 316: [N. Cassian: Mírová](/pisen.phtml/mirova_cassian)
+- s. 318: [P. Filimon: O mír neprosíme, mír dobudem](/pisen.phtml/o_mir_neprosime_mir_dobudem)
+- s. 320: [A. Manole: Jarní](/pisen.phtml/jarni)
+- s. 322: [A. Manole: Zpěv svornosti](/pisen.phtml/zpev_svornosti)
+- s. 325: [V. Popovici: Píseň vojáka](/pisen.phtml/pisen_vojaka)
+- s. 328: [G. Boldeanu: Pochodová](/pisen.phtml/pochodova_boldeanu)
+- s. 330: [M. Alexe: Puška – dobrá družka](/pisen.phtml/puska_dobra_druzka)
+- s. 332: [A. Vieru: Píseň nováčka](/pisen.phtml/pisen_novacka)
+- s. 334: [S. Georgescu: Já z tábora píšu ti, mámo](/pisen.phtml/ja_z_tabora_pisu_ti_mamo)
+- s. 336: [M. Alexe: Stateční letci](/pisen.phtml/statecni_letci)
+- s. 338: [D. Chirescu: Píseň bojovníků za mír](/pisen.phtml/pisen_bojovniku_za_mir_chirescu)
+- s. 340: [V. Schwarzmann: Hymna rumunských bojovníků za mír](/pisen.phtml/hymna_rumunskych_bojovniku_za_mir)
 
 *Maďarsko*
 
 - s. 345: Hymna
-- s. 348: Kurtág György: Zdravice Stalinovi
-- s. 350: Szábó Ferenz: Soudruh Rákosi
-- s. 352: Tardos Béla: Věrni rodné straně
-- s. 354: Sárközy István: Když strana zavolá
-- s. 356: Mihály András: Zpěv vítězství
-- s. 357: Dávid Gyula: Říjnová
-- s. 358: Székely Endre: Hvězda svobody
+- s. 348: [Kurtág György: Zdravice Stalinovi](/pisen.phtml/zdravice_stalinovi)
+- s. 350: [Szábó Ferenz: Soudruh Rákosi](/pisen.phtml/soudruh_rakosi)
+- s. 352: [Tardos Béla: Věrni rodné straně](/pisen.phtml/verni_rodne_strane)
+- s. 354: [Sárközy István: Když strana zavolá](/pisen.phtml/kdyz_strana_zavola)
+- s. 356: [Mihály András: Zpěv vítězství](/pisen.phtml/zpev_vitezstvi)
+- s. 357: [Dávid Gyula: Říjnová](/pisen.phtml/rijnova_david)
+- s. 358: [Székely Endre: Hvězda svobody](/pisen.phtml/hvezda_svobody)
 - s. 360: [Székely Endre: Brigádnický pochod](/pisen.phtml/brigadnicky_pochod)
 - s. 361: [Szervánsky Endre: Pochod brigády](/pisen.phtml/pochod_brigady)
 - s. 362: [Raics István: Do práce již](/pisen.phtml/do_prace_jiz)
-- s. 364: Kadosa Pál: Májová píseň maďarských pionýrů
-- s. 368: Patachich Iván: Veselá píseň
+- s. 364: [Kadosa Pál: Májová píseň maďarských pionýrů](/pisen.phtml/majova_kadosa)
+- s. 366: [Székely Endre: Píseň traktoru](/pisen.phtml/pisen_traktoru)
+- s. 368: [Patachich Iván: Veselá píseň](/pisen.phtml/vesela_pisen)
 - s. 370: Sárközy István: Žňová
 - s. 372: Maros Rudolf: Píseň o traktoru
 - s. 374: Maros Rudolf: Svou prací mírovou
@@ -221,10 +222,10 @@ rok: "1953"
 - s. 380: Maros Rudolf: Soustruh si písničku zpívá
 - s. 381: Tardos Béla: Letní cvičení
 - s. 382: Székely Endre: Pochod nováčků
-- s. 384: Tamássy Zdenkó: Vojákem jsem v armádě udatné
-- s. 386: Majláth Julia: Armáda míru
-- s. 388: Kadosa Pál: Míru je nám jako slunce třeba
-- s. 390: Szekély Endre: Hedvábný náš rudý prapor
+- s. 384: [Tamássy Zdenkó: Vojákem jsem v armádě udatné](/pisen.phtml/vojakem_jsem_v_armade_udatne)
+- s. 386: [Majláth Julia: Armáda míru](/pisen.phtml/armada_miru_majlath)
+- s. 388: [Kadosa Pál: Míru je nám jako slunce třeba](/pisen.phtml/miru_je_nam_jako_slunce_treba)
+- s. 390: [Szekély Endre: Hedvábný náš rudý prapor](/pisen.phtml/hedvabny_nas_rudy_prapor)
 
 *Albánie*
 
@@ -264,6 +265,7 @@ rok: "1953"
 - s. 446: Lamento esclavo, černošská z Kuby
 - s. 447: Halo, Bandung, revoluční z ostrova Javy
 - s. 448: Patoka an, z východní Indonesie
+- s. 449: Jeuneusse, revoluční píseň francouzské mládeže
 - s. 450: Le chant des partisans, francouzská
 - s. 452: Píseň francouzských dokařů
 - s. 454: Vzhůru, Francie

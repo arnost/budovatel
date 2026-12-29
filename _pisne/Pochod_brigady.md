@@ -22,7 +22,7 @@ Maďarsky:
 Fel brigád, fel munkabrigád,  
 fujja zászlód a gyárakon a szél.  
 Percekért küzdve ezredévre nézz.  
-Rajta munkádban uj nemzet él.  
+Rajta munkádban új nemzet él.  
 
 Fel brigád, fel munkabrigád,  
 Feszülő izmok most feszüljetek,  

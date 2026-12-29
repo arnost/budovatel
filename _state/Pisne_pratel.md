@@ -214,14 +214,14 @@ rok: "1953"
 - s. 364: [Kadosa Pál: Májová píseň maďarských pionýrů](/pisen.phtml/majova_kadosa)
 - s. 366: [Székely Endre: Píseň traktoru](/pisen.phtml/pisen_traktoru)
 - s. 368: [Patachich Iván: Veselá píseň](/pisen.phtml/vesela_pisen)
-- s. 370: Sárközy István: Žňová
-- s. 372: Maros Rudolf: Píseň o traktoru
-- s. 374: Maros Rudolf: Svou prací mírovou
-- s. 376: Tardos Béla: Armáda lidu
-- s. 378: Vass Lájos: Píseň nové armády
-- s. 380: Maros Rudolf: Soustruh si písničku zpívá
-- s. 381: Tardos Béla: Letní cvičení
-- s. 382: Székely Endre: Pochod nováčků
+- s. 370: [Sárközy István: Žňová](/pisen.phtml/znova_sarkozy)
+- s. 372: [Maros Rudolf: Píseň o traktoru](/pisen.phtml/pisen_o_traktoru)
+- s. 374: [Maros Rudolf: Svou prací mírovou](/pisen.phtml/svou_praci_mirovou)
+- s. 376: [Tardos Béla: Armáda lidu](/pisen.phtml/armada_lidu)
+- s. 378: [Vass Lájos: Píseň nové armády](/pisen.phtml/pisen_nove_armady)
+- s. 380: [Maros Rudolf: Soustruh si písničku zpívá](/pisen.phtml/soustruh_si_pisnicku_zpiva)
+- s. 381: [Tardos Béla: Letní cvičení](/pisen.phtml/letni_cviceni)
+- s. 382: [Székely Endre: Pochod nováčků](/pisen.phtml/pochod_novacku)
 - s. 384: [Tamássy Zdenkó: Vojákem jsem v armádě udatné](/pisen.phtml/vojakem_jsem_v_armade_udatne)
 - s. 386: [Majláth Julia: Armáda míru](/pisen.phtml/armada_miru_majlath)
 - s. 388: [Kadosa Pál: Míru je nám jako slunce třeba](/pisen.phtml/miru_je_nam_jako_slunce_treba)
@@ -242,12 +242,12 @@ rok: "1953"
 - s. 412: Dhora Leka: Alqi Kondi žije mezi námi
 - s. 414: Dhora Leka: Pomsta
 - s. 416: V cizí zemi
-- s. 417: Padlý partyzán
-- s. 418: Elegie na Qemala Stafu
-- s. 419: Sofokli Paparisto: Píseň o padlých z Pojsky
-- s. 420: Pochod I. úderné brigády
+- s. 417: [Padlý partyzán](/pisen.phtml/padly_partyzan)
+- s. 418: [Elegie na Qemala Stafu](/pisen.phtml/elegie_na_qemala_stafu)
+- s. 419: [Sofokli Paparisto: Píseň o padlých z Pojsky](/pisen.phtml/pisen_o_padlych_z_pojsky)
+- s. 420: [Pochod I. úderné brigády](/pisen.phtml/pochod_prvni_uderne_brigady)
 - s. 422: [Píseň svobody](/pisen.phtml/pisen_svobody_albanska)
-- s. 423: Odkud k nám přišli partyzáni
+- s. 423: [Odkud k nám přišli partyzáni](/pisen.phtml/odkud_k_nam_prisli_partyzani)
 - s. 424: [Dhora Leka: Píseň albánské armády](/pisen.phtml/pisen_albanske_armady)
 - s. 426: S. Gjoni: Tkalcovská údernice
 - s. 428: Kupředu, soudruzi dělníci

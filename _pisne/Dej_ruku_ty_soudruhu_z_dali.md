@@ -36,6 +36,6 @@ mír je lidu štěstí, čest!
 
 *Refrén*  
 
-*Český text písně Дай руку, товарищ далёкий z roku 1947. Německy ji pod názvem Die Hand reich mir, Freund in der Ferne nazpíval Ernst Busch.*
+*Český text písně Дай руку, товарищ далёкий z roku 1947. Německy ji pod názvem Die Hand reich mir, Freund in der Ferne nazpíval Ernst Busch. Zpěvník Písně přátel (1953) ji má s jiným českým textem Jeleny Holečkové: [Pojď, soudruhu, nám podej ruku](/pisen.phtml/pojd_soudruhu_nam_podej_ruku).*
 
 *Noty a text podle zpěvníku [Písně Armádního uměleckého souboru Víta Nejedlého 2](/state.phtml/pisne_aus_vn_2) (Naše vojsko, 1952).*

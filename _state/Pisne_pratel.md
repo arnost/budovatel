@@ -1,0 +1,277 @@
+---
+title: Zpěvník Písně přátel
+rok: "1953"
+---
+
+<a href="/img/state/pisne_pratel.jpg"><img src="/img/state/pisne_pratel_nahled.jpg" width="300" height="447" alt="Obálka zpěvníku Písně přátel: nad třemi hlavami mladých lidí – bělocha, asijské dívky a černocha – vlaje rudý prapor s nápisem" align="right" hspace="10"></a>
+
+*Písně přátel. Budovatelské, mírové, mládežnické a vojenské písně* vyšly v lednu 1953 v nakladatelství Naše vojsko jako 13. svazek edice Armádní soutěž tvořivosti. Vybral a sestavil je Milan Horák, harmonizovala a korigovala Elena Dušková, obálku navrhl Otakar Karlas. Kniha má 472 stran, vyšla v nákladu 5 400 výtisků a stála 207 Kčs brožovaná a 233 Kčs vázaná. Mottem je Stalinova věta z XIX. sjezdu KSSS o lidově demokratických zemích jako nových „úderných brigádách“, s nimiž se straně „snáze bojuje, i práce je veselejší“. Korejské písně byly do češtiny přeloženy z ruských textů.
+
+**Z přebalu**
+
+*Poslední kongres obránců míru ve Vídni na sklonku minulého roku i současné akce na zachování míru, které probíhají u nás i v cizině, stále jasněji ukazují, jak hluboce do lidových mas všech zemí pronikla myšlenka aktivní obrany míru.*
+
+*Tato myšlenka vede do boje a do stávek všechny pokrokové lidi v kapitalistických a koloniálních zemích, tato myšlenka prolíná celé obrovské budovatelské úsilí Sovětského svazu a všech lidových demokracií.*
+
+*Sborník „Písně přátel“, který předkládáme naší veřejnosti, je velkou písňovou anthologií právě oné pokrokové, bojovné a spravedlivé poloviny světa, která se Sovětským svazem v čele neúnavně maří všechny podlé záměry podněcovatelů války a nepřátel lidského, plného a důstojného života.*
+
+*Většina písní ve sborníku je ponechána v původních sborových úpravách (pro smíšený nebo mužský sbor), jak jsme je našli v cizojazyčných publikacích, jen těžká místa jsou zjednodušena, mnohé písně jsou posazeny do nižších, hlasově snadnějších stupnic. Všechny písně mají český text, jen u několika písní v jednotlivých oddílech je přidán původní cizojazyčný text s poznámkami o výslovnosti. Všechny písně jsou opatřeny harmonickými zkratkami pro doprovod.*
+
+*Nemáme u nás dosud tak rozsáhlý zpěvník celého pokrokového světa, který by v takovém počtu a v takové tematické šíři dal našim souborům bohatý výběr písní pro všechny příležitosti a potřeby – pro oslavy výročí, zájezdy do zahraničí, pro nejrůznější pořady a nejvíce pro každoroční kola soutěže tvořivosti; jedním slovem, bude potřebný všude tam, kde si hudbou a zpěvem chceme připomenout, jak obrovský a nepřemožitelný je tábor poctivých lidí, bojovníků za mír a šťastný život.*
+
+**Obsah zpěvníku** (skladatel před dvojtečkou; postupně doplňujeme)
+
+*Sovětský svaz*
+
+- s. 9: Hymna
+- s. 11: [M. Blantěr: Píseň o Stalinovi](/pisen.phtml/pisen_o_stalinovi)
+- s. 13: [S. Tulikov: Jsme pro mír](/pisen.phtml/jsme_pro_mir)
+- s. 15: [V. Šainskij-Jordanskij: Píseň míru a družby](/pisen.phtml/pisen_miru_a_druzby)
+- s. 18: [V. Zacharov: Sílu má, kdo hájí právo](/pisen.phtml/silu_ma_kdo_haji_pravo)
+- s. 21: [S. Kac: Pojď, soudruhu, nám podej ruku](/pisen.phtml/pojd_soudruhu_nam_podej_ruku)
+- s. 23: [I. Dunajevskij: Píseň o dalekém druhu](/pisen.phtml/pisen_o_dalekem_druhu)
+- s. 25: [A. Ostrovskij: Pozdrav Číně](/pisen.phtml/pozdrav_cine)
+- s. 27: [F. Maslov: Oj, vy hory, vy balkánské hory](/pisen.phtml/oj_vy_hory_vy_balkanske_hory)
+- s. 29: [V. Belyj: Na Stalinově třídě v Praze](/pisen.phtml/na_stalinove_tride_v_praze)
+- s. 31: [D. Šostakovič: Náš zpěv](/pisen.phtml/nas_zpev)
+- s. 34: [S. Tulikov: Armáda míru](/pisen.phtml/armada_miru_tulikov)
+- s. 36: [A. Chačaturjan: Valčík přátelství](/pisen.phtml/valcik_pratelstvi)
+- s. 38: [T. Chrennikov: Mírový valčík](/pisen.phtml/mirovy_valcik)
+- s. 40: [A. Chačaturjan: To jsi ty, vlasti má](/pisen.phtml/to_jsi_ty_vlasti_ma)
+- s. 42: [J. Miljutin: V širých polích rodné Rusi](/pisen.phtml/v_sirych_polich_rodne_rusi)
+- s. 44: [A. Ostrovskij: Komsomolci](/pisen.phtml/komsomolci)
+- s. 46: [L. Bakalov: Píseň mládí](/pisen.phtml/pisen_mladi)
+- s. 48: [V. Kručinin: Semkni se, mládeži](/pisen.phtml/semkni_se_mladezi)
+- s. 50: [A. Novikov: Festivalová](/pisen.phtml/festivalova_novikov)
+- s. 52: [S. Tulikov: Pochod sovětské mládeže](/pisen.phtml/pochod_sovetske_mladeze)
+- s. 54: [I. Dunajevskij: Píseň mládeže](/pisen.phtml/pisen_mladeze)
+- s. 58: [V. Makarov: Tam u Volhy, u řeky](/pisen.phtml/tam_u_volhy_u_reky)
+- s. 60: [A. Chačaturjan: Přísaha míru](/pisen.phtml/prisaha_miru_chacaturjan)
+
+*Čína*
+
+- s. 67: Hymna
+- s. 69: [Džan Dičan: Za jednotnou Čínu](/pisen.phtml/za_jednotnou_cinu)
+- s. 70: [Blahopřejeme k vítězství](/pisen.phtml/blahoprejeme_k_vitezstvi)
+- s. 72: [V jednotě je síla](/pisen.phtml/v_jednote_je_sila)
+- s. 74: [Protitanková děla](/pisen.phtml/protitankova_dela)
+- s. 77: [Protože máme komunistickou stranu](/pisen.phtml/protoze_mame_komunistickou_stranu)
+- s. 79: [Miluji novou Čínu](/pisen.phtml/miluji_novou_cinu)
+- s. 82: [Stalin a Mao Ce-tun](/pisen.phtml/stalin_a_mao_ce_tun)
+- s. 84: [Pochod čínských partyzánů](/pisen.phtml/pochod_cinskych_partyzanu)
+- s. 86: [Armáda a lid](/pisen.phtml/armada_a_lid)
+- s. 87: [Východ v rudé záři](/pisen.phtml/vychod_v_rude_zari)
+- s. 89: [Ša-Hang: Braňte mír](/pisen.phtml/brante_mir)
+- s. 90: [Zpěv o Mao Ce-tunovi](/pisen.phtml/zpev_o_mao_ce_tunovi)
+- s. 91: [Gü-Si-Sien: Orkán duje](/pisen.phtml/orkan_duje)
+- s. 94: [Li-Huan Či: Naše vlajka vlaje](/pisen.phtml/nase_vlajka_vlaje)
+- s. 96: [Ma-Ko: Silný je dělník](/pisen.phtml/silny_je_delnik)
+- s. 98: [Ma-Ko: Demokratická mládež](/pisen.phtml/demokraticka_mladez)
+
+*Korea*
+
+- s. 101: Hymna
+- s. 102: [Pak Chan Gu: Korejci, vpřed](/pisen.phtml/korejci_vpred)
+- s. 103: [Kim Ven Kjun: Píseň o Kim Ir-Senovi](/pisen.phtml/pisen_o_kim_ir_senovi)
+- s. 105: [Kim Sun Nam: Píseň o národním odboji](/pisen.phtml/pisen_o_narodnim_odboji)
+- s. 106: [Kim Sun Nam: Partyzánský pochod](/pisen.phtml/partyzansky_pochod)
+- s. 107: [Kim Sun Nam: Partyzáni z Ted'udo](/pisen.phtml/partyzani_z_tedudo)
+- s. 108: [Kim Sun Nam: Píseň demokratické vlastenecké mládeže](/pisen.phtml/pisen_demokraticke_vlastenecke_mladeze)
+- s. 109: [Li Ken U: Zvon svobody](/pisen.phtml/zvon_svobody)
+- s. 109: [Kim Sun Nam: Píseň gardistů](/pisen.phtml/pisen_gardistu)
+- s. 111: [Kim Sun Nam: Píseň osvobození](/pisen.phtml/pisen_osvobozeni)
+- s. 112: [Ten Ten Gil: Píseň rolníka](/pisen.phtml/pisen_rolnika)
+- s. 113: [Kim Sun Nam: Partyzánský tanec](/pisen.phtml/partyzansky_tanec)
+- s. 114: [Kim Sun Nam: Poslední slovo](/pisen.phtml/posledni_slovo)
+- s. 115: [Kim Sun Nam: Píseň strážného](/pisen.phtml/pisen_strazneho)
+
+*Bulharsko*
+
+- s. 119: Hymna
+- s. 121: F. Kutev: Živ buď soudruh Stalin
+- s. 123: A. Karastojanov: Píseň Stalinovi
+- s. 124: L. Pipkov: Hymna bulharských vzbouřenců
+- s. 126: A. Rajčev: Nejdražší jméno
+- s. 128: G. Zlatev-Čerkin: Naše strana
+- s. 130: P. Hadžijev: Šli na smrt
+- s. 131: L. Pipkov: Hymna 9. září
+- s. 133: Partyzánská
+- s. 134: A. Karastojanov: Dělnická třído, vpřed
+- s. 136: B. Ikonomov: Hymna prvního máje
+- s. 138: L. Pipkov: Radostná píseň republice
+- s. 140: P. Chadžijev: Armádě
+- s. 141: M. Goleminov: Hrdinové lidu
+- s. 144: G. Dimitrov: Vlaj, prapore prvních májů
+- s. 145: G. Dimitrov: Brigádníci
+- s. 148: Jaro
+- s. 150: F. Kutev: Táborové choro
+- s. 151: S. Obretenov: U ohně
+- s. 154: S. Obretenov: Vetřelcům nastav zbraň
+- s. 156: S. Obretenov: Na vojnu, můj milý, jeď
+- s. 160: T. Popov: Pochod kulometníka
+- s. 163: S. Obretenov: Do boje za mír
+- s. 166: A. Karastojanov: Stráž míru
+- s. 168: T. Popov: Na stráži
+
+*Polsko*
+
+- s. 175: Hymna
+- s. 176: Když ve zbrani zvedly se zástupy
+- s. 177: Na barikády
+- s. 178: [Varšavjanka](/pisen.phtml/varsavjanka)
+- s. 180: H. Swolkien: Píseň o generálu Walterovi
+- s. 182: H. Swolkien: Srdce generála
+- s. 184: Pochod Dombrovského brigády
+- s. 185: [Pochod lidové gardy](/pisen.phtml/pochod_lidove_gardy)
+- s. 186: Jdem
+- s. 188: [T. Ratkowski: Tankista Vasja](/pisen.phtml/tankista_vasja)
+- s. 190: [A. Klon: Píseň o bratrství](/pisen.phtml/pisen_o_bratrstvi)
+- s. 192: Pochod I. polského armádního sboru
+- s. 193: Partyzánská
+- s. 194: A. Bachacz: Vzhůru do vlasti
+- s. 196: [A. Panufnik: Píseň sjednocených stran](/pisen.phtml/pisen_sjednocenych_stran)
+- s. 197: [A. Gradstein: Píseň jednoty](/pisen.phtml/pisen_jednoty)
+- s. 198: [E. Olearczyk: Miliony rukou](/pisen.phtml/miliony_rukou)
+- s. 200: E. Bekier: Píseň o Světové federaci demokratické mládeže
+- s. 202: A. Gradstein: Písnička o Varšavě
+- s. 206: L. Rogowski: Hymna polských družstevníků
+- s. 207: K. Stroinski: Píseň práce
+- s. 208: E. Olearczyk: Písnička o samopalu
+- s. 210: A. Gradstein: Dva chlapci
+- s. 212: Wysocki: Letecký kujavjak
+- s. 214: Veselí námořníci
+- s. 215: E. Olearczyk: Pochod letců
+- s. 216: E. Olearczyk: Písnička o Iljušinu
+- s. 218: E. Olearczyk: Vojáci - svazáci
+- s. 220: Píseň polských námořníků (Moře, naše moře)
+
+*Německá demokratická republika*
+
+- s. 225: Hymna
+- s. 227: J. K. Forest: Tiflis (Z „Kantáty o Stalinovi“)
+- s. 229: J. K. Forest: Sadaři šťastný (Z „Kantáty o Stalinovi“)
+- s. 231: H. Eisler: Píseň jednotné fronty
+- s. 233: K. Kreutzer: Ať žije svoboda
+- s. 234: H. Eisler: Píseň solidarity
+- s. 236: P. Dessau: Thälmannova kolona
+- s. 238: A. Asriel: Nové Německo
+- s. 239: H. Eisler: Píseň pracujících
+- s. 240: B. A. Dahmen: Paliči svobody
+- s. 242: [H. Eisler: Ami, go home!](/pisen.phtml/ami_go_home)
+- s. 245: B. A. Dahmen: Nová vesnice
+- s. 247: K. Schwaen: Píseň výstavby
+- s. 251: B. A. Dahmen: Pětiletý plán
+- s. 252: [H. Eisler: Modrá vlajka](/pisen.phtml/modra_vlajka)
+- s. 254: P. Rahner: Plán nám dává sílu
+- s. 256: H. Rentmeister: Píseň mládeže
+- s. 257: S. Wolpe: Milujeme svou zem
+- s. 260: Vaše láska, vy matky a ženy
+- s. 262: A. Asriel: Mládež táhne na Berlín
+- s. 263: K. Gaebel: Jen vpřed
+- s. 264: H. Koch: Vpřed
+- s. 266: A. Asriel: Píseň jednoty
+
+*Rumunsko*
+
+- s. 271: Hymna
+- s. 274: M. Alexe: 23. srpen
+- s. 278: O. Varga: Píseň o Stalinovi
+- s. 286: A. Vieru: Píseň o Stalinovi
+- s. 288: G. Boldeanu: Píseň o volbách
+- s. 291: J. Dragomir: Píseň o straně
+- s. 294: M. Vescan: Pochod mladých
+- s. 297: M. Vescan: První máj
+- s. 300: [M. Vescan: Sbratření](/pisen.phtml/sbratreni)
+- s. 302: G. Boldeanu: Tanec národních výborů
+- s. 304: R. Oschanicky: Zpěv rolníků
+- s. 313: K. Palade: Písnička o traktoru
+- s. 316: N. Cassian: Mírová
+- s. 318: P. Filimon: O mír neprosíme, mír dobudem
+- s. 320: A. Manole: Jarní
+- s. 322: A. Manole: Zpěv svornosti
+- s. 325: V. Popovici: Píseň vojáka
+- s. 328: G. Boldeanu: Pochodová
+- s. 330: M. Alexe: Puška – dobrá družka
+- s. 332: A. Vieru: Píseň nováčka
+- s. 334: S. Georgescu: Já z tábora píšu ti, mámo
+- s. 336: M. Alexe: Stateční letci
+- s. 338: D. Chirescu: Píseň bojovníků za mír
+- s. 340: V. Schwarzmann: Hymna rumunských bojovníků za mír
+
+*Maďarsko*
+
+- s. 345: Hymna
+- s. 348: Kurtág György: Zdravice Stalinovi
+- s. 350: Szábó Ferenz: Soudruh Rákosi
+- s. 352: Tardos Béla: Věrni rodné straně
+- s. 354: Sárközy István: Když strana zavolá
+- s. 356: Mihály András: Zpěv vítězství
+- s. 357: Dávid Gyula: Říjnová
+- s. 358: Székely Endre: Hvězda svobody
+- s. 360: [Székely Endre: Brigádnický pochod](/pisen.phtml/brigadnicky_pochod)
+- s. 361: [Szervánsky Endre: Pochod brigády](/pisen.phtml/pochod_brigady)
+- s. 362: [Raics István: Do práce již](/pisen.phtml/do_prace_jiz)
+- s. 364: Kadosa Pál: Májová píseň maďarských pionýrů
+- s. 368: Patachich Iván: Veselá píseň
+- s. 370: Sárközy István: Žňová
+- s. 372: Maros Rudolf: Píseň o traktoru
+- s. 374: Maros Rudolf: Svou prací mírovou
+- s. 376: Tardos Béla: Armáda lidu
+- s. 378: Vass Lájos: Píseň nové armády
+- s. 380: Maros Rudolf: Soustruh si písničku zpívá
+- s. 381: Tardos Béla: Letní cvičení
+- s. 382: Székely Endre: Pochod nováčků
+- s. 384: Tamássy Zdenkó: Vojákem jsem v armádě udatné
+- s. 386: Majláth Julia: Armáda míru
+- s. 388: Kadosa Pál: Míru je nám jako slunce třeba
+- s. 390: Szekély Endre: Hedvábný náš rudý prapor
+
+*Albánie*
+
+- s. 395: Hymna
+- s. 396: K. Trako: Blahopřání Stalinovi
+- s. 398: K. Trako: Kantáta straně a Enverovi
+- s. 400: K. Trako: Píseň o ústavě
+- s. 402: Hymna I. armádního sboru
+- s. 404: Dhora Leka: Pochod I. úderné divise
+- s. 406: Dhora Leka: Mučedníkům národa
+- s. 407: Píseň o Mine Peze
+- s. 408: Dhora Leka: Mučedníkům bratrství
+- s. 410: Hysen Pelingu: Boj za svobodu
+- s. 412: Dhora Leka: Alqi Kondi žije mezi námi
+- s. 414: Dhora Leka: Pomsta
+- s. 416: V cizí zemi
+- s. 417: Padlý partyzán
+- s. 418: Elegie na Qemala Stafu
+- s. 419: Sofokli Paparisto: Píseň o padlých z Pojsky
+- s. 420: Pochod I. úderné brigády
+- s. 422: [Píseň svobody](/pisen.phtml/pisen_svobody_albanska)
+- s. 423: Odkud k nám přišli partyzáni
+- s. 424: [Dhora Leka: Píseň albánské armády](/pisen.phtml/pisen_albanske_armady)
+- s. 426: S. Gjoni: Tkalcovská údernice
+- s. 428: Kupředu, soudruzi dělníci
+- s. 429: K. Kono: Soustružnická
+- s. 430: K. Kono: Kanál v Myzeqi
+- s. 433: P. Dungu: Hájíme mír
+
+*Písně koloniálních národů a revoluční písně kapitalistických zemí*
+
+- s. 439: Nechci už do války jít, černošský spirituál
+- s. 440: Jim Crow, černošská lidová
+- s. 441: Hluboká řeko (Deep River), černošský spirituál
+- s. 442: Cong nhan Vietnam, vietnamská revoluční
+- s. 444: Šotantra bhárat, indická revoluční
+- s. 446: Lamento esclavo, černošská z Kuby
+- s. 447: Halo, Bandung, revoluční z ostrova Javy
+- s. 448: Patoka an, z východní Indonesie
+- s. 450: Le chant des partisans, francouzská
+- s. 452: Píseň francouzských dokařů
+- s. 454: Vzhůru, Francie
+- s. 455: Do zbraně! řecká partyzánská
+- s. 455: Píseň Eponu, řecká partyzánská
+- s. 458: Dál vpřed, řecká revoluční
+- s. 460: [Hymna Elas, řecká revoluční](/pisen.phtml/hymna_elas)
+- s. 462: Con la guerriglia, italská partyzánská
+- s. 463: Si me quieres escribir, španělská revoluční
+- s. 464: [Píseň o pátém pluku, španělská revoluční](/pisen.phtml/pisen_o_patem_pluku)
+- s. 465: Ay, Carmela, píseň republikánské armády

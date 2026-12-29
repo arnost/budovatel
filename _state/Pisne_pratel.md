@@ -230,18 +230,18 @@ rok: "1953"
 *Albánie*
 
 - s. 395: Hymna
-- s. 396: K. Trako: Blahopřání Stalinovi
-- s. 398: K. Trako: Kantáta straně a Enverovi
-- s. 400: K. Trako: Píseň o ústavě
-- s. 402: Hymna I. armádního sboru
-- s. 404: Dhora Leka: Pochod I. úderné divise
-- s. 406: Dhora Leka: Mučedníkům národa
-- s. 407: Píseň o Mine Peze
-- s. 408: Dhora Leka: Mučedníkům bratrství
-- s. 410: Hysen Pelingu: Boj za svobodu
-- s. 412: Dhora Leka: Alqi Kondi žije mezi námi
-- s. 414: Dhora Leka: Pomsta
-- s. 416: V cizí zemi
+- s. 396: [K. Trako: Blahopřání Stalinovi](/pisen.phtml/blahoprani_stalinovi)
+- s. 398: [K. Trako: Kantáta straně a Enverovi](/pisen.phtml/kantata_strane_a_enverovi)
+- s. 400: [K. Trako: Píseň o ústavě](/pisen.phtml/pisen_o_ustave)
+- s. 402: [Hymna I. armádního sboru](/pisen.phtml/hymna_i_armadniho_sboru)
+- s. 404: [Dhora Leka: Pochod I. úderné divise](/pisen.phtml/pochod_i_uderne_divise)
+- s. 406: [Dhora Leka: Mučedníkům národa](/pisen.phtml/mucednikum_naroda)
+- s. 407: [Píseň o Mine Peze](/pisen.phtml/pisen_o_mine_peze)
+- s. 408: [Dhora Leka: Mučedníkům bratrství](/pisen.phtml/mucednikum_bratrstvi)
+- s. 410: [Hysen Pelingu: Boj za svobodu](/pisen.phtml/boj_za_svobodu)
+- s. 412: [Dhora Leka: Alqi Kondi žije mezi námi](/pisen.phtml/alqi_kondi_zije_mezi_nami)
+- s. 414: [Dhora Leka: Pomsta](/pisen.phtml/pomsta)
+- s. 416: [V cizí zemi](/pisen.phtml/v_cizi_zemi)
 - s. 417: [Padlý partyzán](/pisen.phtml/padly_partyzan)
 - s. 418: [Elegie na Qemala Stafu](/pisen.phtml/elegie_na_qemala_stafu)
 - s. 419: [Sofokli Paparisto: Píseň o padlých z Pojsky](/pisen.phtml/pisen_o_padlych_z_pojsky)
@@ -249,11 +249,11 @@ rok: "1953"
 - s. 422: [Píseň svobody](/pisen.phtml/pisen_svobody_albanska)
 - s. 423: [Odkud k nám přišli partyzáni](/pisen.phtml/odkud_k_nam_prisli_partyzani)
 - s. 424: [Dhora Leka: Píseň albánské armády](/pisen.phtml/pisen_albanske_armady)
-- s. 426: S. Gjoni: Tkalcovská údernice
-- s. 428: Kupředu, soudruzi dělníci
-- s. 429: K. Kono: Soustružnická
-- s. 430: K. Kono: Kanál v Myzeqi
-- s. 433: P. Dungu: Hájíme mír
+- s. 426: [S. Gjoni: Tkalcovská údernice](/pisen.phtml/tkalcovska_udernice)
+- s. 428: [Kupředu, soudruzi dělníci](/pisen.phtml/kupredu_soudruzi_delnici)
+- s. 429: [K. Kono: Soustružnická](/pisen.phtml/soustruznicka)
+- s. 430: [K. Kono: Kanál v Myzeqi](/pisen.phtml/kanal_v_myzeqi)
+- s. 433: [P. Dungu: Hájíme mír](/pisen.phtml/hajime_mir)
 
 *Písně koloniálních národů a revoluční písně kapitalistických zemí*
 

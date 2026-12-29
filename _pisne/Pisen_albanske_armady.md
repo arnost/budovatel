@@ -2,6 +2,7 @@
 title: Píseň albánské armády
 obdobi: mezivalecne
 music: Dhora Leka
+text: Andrea Varfi
 preklad: Josef Urban
 youtube: Xh3ZGrYX4ZE
 ---

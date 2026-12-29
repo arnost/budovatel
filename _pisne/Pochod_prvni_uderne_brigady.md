@@ -1,6 +1,7 @@
 ---
 title: Pochod první úderné brigády
 obdobi: mezivalecne
+text: Mehmet Shehu
 preklad: Erich Sojka
 ---
 
@@ -44,12 +45,14 @@ dhe armikun shkatron,
 ngreh flamurn-e liris në çdo an. :]  
 
 Për fshatar për puntor,  
-kemi armët ne dor,  
+kemi armët në dor,  
 Gjak do derdhet mbi dhé sa t' i çlirojm!  
 Të gjith tok marrim hakun,  
 Për liri derdhim gjakun,  
 Mbi kufomat e tradhtarëve do t' kalojm.  
 
 *Refrén*
+
+*Albánský text (Marshi i brigadës së I-rë S.) napsal Mehmet Shehu, od srpna 1943 velitel 1. úderné brigády albánské národně osvobozenecké armády a později albánský předseda vlády.*
 
 *Noty a text podle zpěvníku [Armáda zpívá](/state.phtml/predmluva_armada_zpiva) (Naše vojsko, 1951).*

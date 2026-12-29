@@ -2,7 +2,7 @@
 \header {
         title = "Pochod první úderné brigády"
         subtitle = "albánská partyzánská"
-        poet = "český text Erich Sojka"
+        poet = "Mehmet Shehu, český text Erich Sojka"
 }
 
 melody =  \relative c' {

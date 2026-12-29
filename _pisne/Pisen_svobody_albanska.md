@@ -41,7 +41,7 @@ për fashizmin gjakatar.
 *Refrén:*  
 Zër' i pushkës me furi  
 po buçet sot anë e mbanë.  
-Se lëftojnë për liri  
+Se luftojnë për liri  
 shokët trima partizanë.
 
 Që nga gjokset punëtore  

@@ -2,6 +2,12 @@
 title: Pochod jednotné dělnické fronty
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prace, prumysl, solidarita, mladez, obet, radost, budoucnost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Dělníci všech kontinentů se řadí do jedné fronty práce pod praporem nových řádů."
 music: Vít Nejedlý
 text: František Kubr
 youtube: vauvUs7eY_8

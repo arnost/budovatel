@@ -2,6 +2,12 @@
 title: Jednou nebudeme malí
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, budoucnost, solidarita]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Děti slibují, že až vyrostou, dokážou zázraky a vzájemně si pomohou."
 music: Svatopluk Havelka
 text: Josef Brukner
 youtube: kataXaJRDRA

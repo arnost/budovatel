@@ -2,6 +2,12 @@
 title: Avanti o popolo
 obdobi: delnicke
 zeme: italie
+motivy: [revoluce, boj, budoucnost]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid je vyzýván k povstání pod rudým praporem za komunismus."
 wikipedie: "Bandiera rossa"
 youtube: hAXoGxLx6yk
 ---

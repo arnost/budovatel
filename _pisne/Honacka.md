@@ -2,6 +2,13 @@
 title: Honácká
 obdobi: selske
 zeme: cesko
+motivy: [boj, bida, priroda]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost]
+nepritel: [kapitaliste]
+obraz: "Valaši se v lesích chystají udeřit na pány a nešetřit nikoho."
 youtube: pSDUvZFvHRM
 ---
 

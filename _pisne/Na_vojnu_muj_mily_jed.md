@@ -2,6 +2,13 @@
 title: Na vojnu, můj milý, jeď
 obdobi: mezivalecne
 zeme: bulharsko
+motivy: [boj, armada, vlast, nepritel, laska]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste, okupanti]
+obraz: "Žena posílá milého do boje proti fašistům, aby byl synovi vzorem."
 music: S. Obretenov
 text: Mladen Isajev
 preklad: Kamil Bednář

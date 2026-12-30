@@ -2,6 +2,13 @@
 title: Ještě nikdy nebylo
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, vesnice, priroda, radost, sssr]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Vesnice kvete jako nikdy, protože slunce svítí od Stalina."
 music:  Pavel Štěpán
 text: Erik Adolf Saudek
 ---

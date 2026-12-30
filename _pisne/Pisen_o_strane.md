@@ -2,6 +2,13 @@
 title: Píseň o straně
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [strana, prumysl, prace, vesnice, mir, vlast, budoucnost, bida, radost, nepritel]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Strana vede dělníky i rolníky z temnoty k šťastné mírové práci."
 music: Ion Dragomir
 text: C. Ghiban
 preklad: M. Kubr

@@ -2,6 +2,14 @@
 title: Radostná píseň republice
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [vlast, vudce, prace, priroda, radost, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+vzory: [Dimitrov]
+obraz: "Balkán, řeky a moře zpívají díky lidové republice, v níž už není cara."
 music: Ljubomir Pipkov
 text: Mladen Isajev
 preklad: Kamil Bednář

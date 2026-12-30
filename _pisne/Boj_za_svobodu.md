@@ -2,6 +2,12 @@
 title: Boj za svobodu
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, obet, revoluce]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: false
+cas: [minulost]
+obraz: "Partyzán padá v útoku na Tiranu a z jeho krve vzcházejí rudé symboly."
 music: Hysen Pelingu
 text: Hysen Pelingu
 preklad: Kamil Bednář

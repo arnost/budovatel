@@ -2,6 +2,14 @@
 title: Hymna sovětského svazu
 obdobi: mezivalecne
 zeme: sssr
+motivy: [sssr, vlast, vudce, armada, solidarita, revoluce, strana, budoucnost]
+hlavni_motiv: sssr
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: [Lenin, Stalin]
+obraz: "Oslava nerozborného Sovětského svazu vedeného Leninem a Stalinem."
 wikipedie: "Hymna Sovětského svazu"
 music:  A. V. Alexandrov
 text:

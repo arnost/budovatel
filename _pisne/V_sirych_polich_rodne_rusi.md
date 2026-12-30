@@ -2,6 +2,12 @@
 title: V širých polích rodné Rusi
 obdobi: budovatelske
 zeme: sssr
+motivy: [vesnice, sssr, svatek, vlast, solidarita]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Do kolchozní vsi se na dožínky sjíždějí slavní rodáci jménem Petrov."
 music: Jurij Miljutin
 text: Jevgenij Dolmatovskij
 preklad: M. Kubr

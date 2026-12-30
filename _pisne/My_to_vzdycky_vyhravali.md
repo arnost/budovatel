@@ -2,6 +2,14 @@
 title: My to vždycky vyhrávali
 obdobi: mezivalecne
 zeme: cesko
+motivy: [revoluce, nepritel, boj]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Lenin]
+obraz: "Rudí bolševici se vysmívají vládě a hrozí svým nepřátelům šibenicí."
 youtube: tqJDe8PdLFw
 ---
 

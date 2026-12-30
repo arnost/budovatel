@@ -2,6 +2,13 @@
 title: Rodná země
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, armada, sssr, mir, nepritel, prace]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Děti republiky jsou věrnou stráží rodné země, chráněné pěstí širé Rusi."
 music: Jan Hanuš
 text: Kamil Bednář
 ---

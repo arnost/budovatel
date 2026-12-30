@@ -2,6 +2,14 @@
 title: 23. srpen
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [sssr, boj, strana, solidarita, prumysl, vesnice, prace, vlast, radost, revoluce, armada]
+hlavni_motiv: sssr
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+vzory: [Stalin]
+obraz: "Sovětská vojska osvobodila zemi a lid nyní pod vedením strany buduje."
 music: Mircea Alexe
 text: T. Uba
 preklad: L. Kubišta

@@ -2,6 +2,12 @@
 title: Proletářský pochod
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, obet, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Miliony proletářů pochodují pod rudými prapory a nikdy neustoupí."
 preklad:
   - Ilja Bart
   - V. Zavázalová

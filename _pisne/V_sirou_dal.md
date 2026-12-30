@@ -2,6 +2,13 @@
 title: V širou dál
 obdobi: mezivalecne
 zeme: sssr
+motivy: [sssr, vlast, prace, deti, mladez, solidarita, radost, laska, priroda, nepritel]
+hlavni_motiv: sssr
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [valecni_stvaci]
+obraz: "Šťastná sovětská země od Moskvy po Sachalin, vlast bratrství ras."
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: J. Černý

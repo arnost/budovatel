@@ -2,6 +2,13 @@
 title: Píseň jednotné fronty
 obdobi: mezivalecne
 zeme: nemecko
+motivy: [solidarita, bida, nepritel, boj]
+hlavni_motiv: solidarita
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Hladový a pošlapaný dělník je zván do jednotné fronty proletářů."
 music: Hanns Eisler
 text: Bertolt Brecht
 preklad: Erich Sojka

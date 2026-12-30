@@ -2,6 +2,14 @@
 title: Kde je Jan Žižka...
 obdobi: selske
 zeme: cesko
+motivy: [revoluce, boj, vudce]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+vzory: [Žižka]
+obraz: "Lid volá Žižku a vyzývá k vyhnání vracejících se mnichů."
 ---
 
 Kde je Jan Žižka na ty jezouce,  

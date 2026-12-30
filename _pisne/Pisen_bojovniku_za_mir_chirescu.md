@@ -2,6 +2,13 @@
 title: Píseň bojovníků za mír
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [solidarita, vesnice, prace, vudce, bida, radost, budoucnost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Svorní dělníci a rolníci jsou pány na svých lánech a budují lepší řád."
 music: I. D. Chirescu
 text: Gonciu D. Emil
 preklad: L. Kubišta

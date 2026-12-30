@@ -2,6 +2,13 @@
 title: Pochod průkopníků
 obdobi: mezivalecne
 zeme: sssr
+motivy: [mladez, prace, prumysl, vesnice, sssr, bida, vudce, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Lenin]
+obraz: "Komsomol buduje v závodech a na polích cestu k socialismu v republice sovětů."
 ---
 
 Soustruh, traktor, ponk i pluh  

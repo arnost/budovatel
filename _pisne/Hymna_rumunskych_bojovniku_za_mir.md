@@ -2,6 +2,14 @@
 title: Hymna rumunských bojovníků za mír
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [mir, boj, vlast, deti, vesnice, vudce, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Signatář výzvy míru je vyzýván bdít a chránit zem proti paličům války."
 music: Schwartzmann
 text: Eugen Frunză
 preklad: L. Kubišta

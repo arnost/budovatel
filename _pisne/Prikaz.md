@@ -2,6 +2,13 @@
 title: Příkaz
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, deti, nepritel, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Příkaz doby velí každému sokolovi stát se úderníkem pro lepší život dětí."
 music: Jan Zdeněk Bartoš
 text: Jan Zdeněk Bartoš
 ---

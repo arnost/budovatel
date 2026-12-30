@@ -2,6 +2,13 @@
 title: Píseň o Stalinovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, mir, sssr, solidarita, radost, boj]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Moskva, Praha i Varšava posílají Stalinovi písně díků za mír a vítězství."
 music: Václav Dobiáš
 text: K. Galczynski
 preklad: Jan Pilař

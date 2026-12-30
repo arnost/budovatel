@@ -2,6 +2,12 @@
 title: Budu čekat milého zpátky z letu
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, zena, vlast]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Dívka vyhlíží milého pilota, který odletěl nad ruskou zemi."
 music: Vano Muradeli
 text: A. Salnikov
 preklad: M. Kubr

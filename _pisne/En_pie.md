@@ -2,6 +2,13 @@
 title: En pie
 obdobi: mezivalecne
 zeme: spanelsko
+motivy: [boj, bida]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Ibárruri]
+obraz: "Vězni ve žaláři čerpají sílu od Pasionarie a raději zemřou vstoje."
 preklad: Miroslav Kroh
 ---
 

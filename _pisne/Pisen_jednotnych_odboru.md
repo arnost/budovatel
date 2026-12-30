@@ -2,6 +2,13 @@
 title: Píseň jednotných odborů
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, budoucnost, solidarita, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Pracující pochodují pod prapory jednotných odborů k lepšímu životu."
 music: Josef Stanislav
 text: J. Pelc
 ---

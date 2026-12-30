@@ -2,6 +2,12 @@
 title: Váhavý sedlák
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, prace, bida, zena]
+hlavni_motiv: vesnice
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Soukromý sedlák se lopotí na políčku, závidí družstvu a nakonec do něj vstoupí."
 music: Jiří Válek
 text: Antonín Lacina
 ---

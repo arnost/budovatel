@@ -2,6 +2,13 @@
 title: Elate chiljadi mladeži
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [mladez, prace, prumysl, vudce, vlast, svatek]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Dimitrov]
+obraz: "Bulharská mládež je volána na brigády do továren a dolů pro vlast a Dimitrova."
 youtube: Q56quVfQ6VQ
 ---
 

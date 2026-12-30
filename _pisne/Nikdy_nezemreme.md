@@ -2,6 +2,13 @@
 title: Nikdy nezemřeme
 obdobi: mezivalecne
 zeme: cesko
+motivy: [obet, priroda, boj]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+vzory: [Sallai, Fürst]
+obraz: "Popravení komunisté naposled vidí slunce, jejich myšlenky však kat nezabil."
 music: Karel Reiner
 text: Jan Noha
 ---

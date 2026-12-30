@@ -2,6 +2,13 @@
 title: Miluji novou Čínu
 obdobi: budovatelske
 zeme: cina
+motivy: [vlast, prace, vudce, strana, budoucnost]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+vzory: [Mao]
+obraz: "Vyznání lásky k nové Číně, kterou silný lid buduje pod vedením Maa."
 preklad: Václav Sýkora
 ---
 

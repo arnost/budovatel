@@ -2,6 +2,12 @@
 title: Táborové choro
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [radost, priroda]
+hlavni_motiv: radost
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Veselý tanec choro u táboráku v horách přeruší výkřik o medvědovi."
 music: F. Kutev
 text: C. Angelov
 preklad: Kamil Bednář

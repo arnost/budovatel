@@ -2,6 +2,12 @@
 title: Usměvavá zem
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, budoucnost, radost, vlast]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež slibuje, že prací postaví usměvavou zem."
 music: Harry Macourek
 text: Václav Sýkora
 ---

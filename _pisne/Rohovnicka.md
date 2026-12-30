@@ -2,6 +2,12 @@
 title: Rohovnická
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Boxeři zápasí v ringu a připravují se tak na obranu vlasti."
 music: Jan Zdeněk Bartoš
 text: Jan Zdeněk Bartoš
 ---

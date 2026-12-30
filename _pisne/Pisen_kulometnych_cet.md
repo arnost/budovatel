@@ -2,6 +2,14 @@
 title: Píseň kulometných čet
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, revoluce, vlast, mir, prace, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste, okupanti]
+vzory: [Čapajev]
+obraz: "Kulometčíci podle Čapajeva cvičí střelbu, aby chránili šťastnou zemi."
 music: Radim Drejsl
 text: Pavel Kohout
 ---

@@ -2,6 +2,12 @@
 title: Srdce přátel blízká jsou
 obdobi: budovatelske
 zeme: cesko
+motivy: [solidarita, priroda, mir, radost]
+hlavni_motiv: solidarita
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Píseň z daleké Číny nese přátelský pozdrav a srdce přátel jsou blízko."
 music: Radim Drejsl
 text: Erich Sojka
 ---

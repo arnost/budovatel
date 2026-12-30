@@ -2,6 +2,13 @@
 title: Pieseň päťročnice
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prace, prumysl, vesnice, vlast, bida, solidarita, armada, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+obraz: "Občané jsou voláni do práce pro pětiletku s pluhem, strojem i zbraní."
 music: Ján Pöschl
 text: Jar. Lacina
 ---

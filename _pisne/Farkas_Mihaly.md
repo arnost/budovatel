@@ -2,6 +2,12 @@
 title: Farkas Mihály
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, laska, vesnice, budoucnost]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+obraz: "Dělostřelci se loučí s milými, pak traktor orá pole pro chléb a svobodu."
 ---
 
 Farkas Mihál rézágyúja fel van virágozva,  

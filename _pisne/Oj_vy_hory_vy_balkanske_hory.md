@@ -2,6 +2,13 @@
 title: Oj, vy hory, vy balkánské hory
 obdobi: budovatelske
 zeme: sssr
+motivy: [vudce, obet, priroda, sssr, solidarita, prace]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Dimitrov]
+obraz: "Balkánské hory truchlí nad Dimitrovem, který věčně žije v srdcích lidu."
 music: F. Maslov
 text: J. Belinskij
 preklad: L. Kubišta

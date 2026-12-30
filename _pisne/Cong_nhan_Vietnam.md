@@ -2,6 +2,13 @@
 title: Công nhân Việt Nam
 obdobi: budovatelske
 zeme: vietnam
+motivy: [boj, bida, deti, budoucnost, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kolonialiste]
+obraz: "Sen o svobodné zemi zničili cizí vetřelci, nyní boj vrací svobodu."
 music: Văn Cao
 preklad: M. Kubr
 ---

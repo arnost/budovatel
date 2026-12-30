@@ -2,6 +2,13 @@
 title: Sláva Stalinu
 obdobi: budovatelske
 zeme: sssr
+motivy: [vudce, strana, boj, budoucnost, sssr, revoluce]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin, Lenin]
+obraz: "Oslava Stalina, který vedl lid k vítězství v Berlíně a vede ke komunismu."
 music: Dmitrij Šostakovič
 text: Jevgenij Dolmatovskij
 preklad: Pavel Kohout

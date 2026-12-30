@@ -2,6 +2,12 @@
 title: Hedvábný náš rudý prapor
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, prace, mir, vlast, budoucnost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Pod rudým praporem lid buduje zem a voják ji střeží."
 music: Endre Székely
 text: István Raics
 preklad: L. Kubišta

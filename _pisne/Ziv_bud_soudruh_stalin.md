@@ -2,6 +2,13 @@
 title: Živ buď soudruh Stalin
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [vudce, budoucnost, mir]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin, Dimitrov]
+obraz: "Přání dlouhého života Stalinovi, který vede svět ke komunismu."
 music: F. Kutev
 text: Asen Bosev
 preklad: Kamil Bednář

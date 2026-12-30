@@ -2,6 +2,13 @@
 title: Zdvihni se, zdvihni
 obdobi: obrozeni
 zeme: cesko
+motivy: [vlast, boj, revoluce, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Český lev a blaničtí rytíři vedou Čechy, Moravany a Slováky na vraha."
 text: Karel Havlíček Borovský
 ---
 

@@ -2,6 +2,12 @@
 title: Píseň Eponu
 obdobi: mezivalecne
 zeme: recko
+motivy: [mladez, boj, vlast, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Řecká mládež odvážně vyráží do boje za svobodu a štěstí národa."
 ---
 
 My mládež zlatou zbraní svého mládí  

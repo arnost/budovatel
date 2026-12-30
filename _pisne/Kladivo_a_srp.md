@@ -2,6 +2,12 @@
 title: Kladivo a srp
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, laska, bida, budoucnost]
+hlavni_motiv: prace
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lyrický subjekt odkládá růže a lásku, teď je čas práce pro šťastnější zítřek."
 music: Alois Hába
 text: Ladislav Urban
 ---

@@ -2,6 +2,13 @@
 title: Píseň míru
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, obet, priroda, solidarita, budoucnost, prace, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Země, která vybojovala jaro, střeží mír a jde ke komunismu."
 music: Dmitrij Šostakovič
 text:  Jevgenij Dolmatovskij
 preklad: Ilja Bart

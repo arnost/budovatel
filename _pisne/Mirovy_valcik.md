@@ -2,6 +2,13 @@
 title: Mírový valčík
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, vesnice, vudce, priroda, budoucnost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Kolchozy na úrodné Kubáni tvoří pod Stalinem pevnou hráz míru."
 music: Tichon Chrennikov
 text: T. Jaščin
 preklad: Kamil Bednář

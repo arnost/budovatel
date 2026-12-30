@@ -2,6 +2,12 @@
 title: Pochod armády
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir, prace, vlast, bida]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Vojáci se zbraní stojí jako ocelová hráz a chrání pracující zemi před válkou."
 music: Josef Stanislav
 text: Jan Dolina
 ---

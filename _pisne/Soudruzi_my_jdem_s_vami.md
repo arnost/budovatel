@@ -2,6 +2,13 @@
 title: Soudruzi, my jdem' s Vámi
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, prace, boj, bida, nepritel, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [zradci, kapitaliste]
+obraz: "Lidová armáda slibuje dělníkům chránit jejich práci a hranice před záškodníky."
 music: V. Novotný
 text: E. Prkno
 ---

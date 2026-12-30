@@ -2,6 +2,12 @@
 title: Přísaha míru
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, armada, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Pracující a vojáci pochodují jako lidová armáda a přísahají ubránit mír."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: H51ajeOrZ3U

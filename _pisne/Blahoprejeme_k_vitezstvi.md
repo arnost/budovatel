@@ -2,6 +2,12 @@
 title: Blahopřejeme k vítězství
 obdobi: budovatelske
 zeme: cina
+motivy: [armada, boj, svatek, radost, vesnice]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Osvobozený lid vítá vítěznou armádu a oslavuje vítězství."
 preklad: Václav Sýkora
 ---
 

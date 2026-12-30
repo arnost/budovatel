@@ -2,6 +2,13 @@
 title: My s Leninem a Stalinem
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, vudce, sssr, strana, boj, vlast]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Lenin, Stalin]
+obraz: "Sovětští vojáci-straníci přísahají jít s Leninem a Stalinem vždy vpřed."
 music: Valentin Kručinin
 text: Vasilij Lebeděv-Kumač
 preklad: Jelena Holečková

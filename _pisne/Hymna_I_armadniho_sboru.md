@@ -2,6 +2,12 @@
 title: Hymna I. armádního sboru
 obdobi: mezivalecne
 zeme: albanie
+motivy: [armada, boj, obet, vlast, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Armádní sbor útočí, drtí nepřítele a rodí novou Albánii."
 text: Shevqet Musaraj
 preklad: Kamil Bednář
 ---

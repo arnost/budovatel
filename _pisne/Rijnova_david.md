@@ -2,6 +2,13 @@
 title: Říjnová
 obdobi: budovatelske
 zeme: madarsko
+motivy: [revoluce, nepritel, bida, radost]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+obraz: "Červánky Října svítí světu a píseň smetá starý řád bankéřů a žhářů."
 music: Gyula Dávid
 text: Sándor Tóth
 preklad: L. Kubišta

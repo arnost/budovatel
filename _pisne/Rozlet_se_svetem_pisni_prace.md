@@ -2,6 +2,12 @@
 title: Rozleť se světem, písni práce!
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, bida, radost, boj, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Soustruhy, bagry a jeřáby burácejí a píseň práce boří starý svět bídy."
 music: Arnošt Košťál
 text: Miloslav Zachata
 ---

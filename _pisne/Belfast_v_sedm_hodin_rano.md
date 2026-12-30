@@ -2,6 +2,12 @@
 title: Belfast v sedm hodin ráno
 obdobi: normalizacni
 zeme: cesko
+motivy: [boj, obet, deti, zena, prumysl]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Ranní Belfast v rozvalinách, kde lidé žijí ve strachu ze střelby."
 music: P. Hannig
 text: J. Krůta
 youtube: aVCvaOCJ01w

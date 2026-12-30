@@ -2,6 +2,13 @@
 title: Oj, vy závoje mlh
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vlast, priroda, nepritel, bida]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Partyzáni táhnou ze Smolenska a nedají vetřelci na rodné zemi pokoj."
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Josef Urban

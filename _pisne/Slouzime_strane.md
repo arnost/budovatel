@@ -2,6 +2,12 @@
 title: Sloužíme straně
 obdobi: budovatelske
 zeme: cesko
+motivy: [strana, revoluce, prace, deti, budoucnost, boj]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Na frontě práce sloužíme straně a střežíme odkaz Února."
 youtube: vgKAVLIfdrs
 ---
 

@@ -2,6 +2,12 @@
 title: Pevně, soudruzi, dál v budování
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [prace, prumysl, vesnice, vlast, obet, boj]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Svobodný lid buduje fabriky a lány a pamatuje na oběti války."
 music: Asen Karastojanov
 text: Ivan Burin
 preklad: Josef Urban

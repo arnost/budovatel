@@ -2,6 +2,12 @@
 title: Já z tábora píšu ti, mámo
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, vesnice, laska, zena, vlast, priroda]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Voják píše z tábora matce, vyptává se na žně a vzpomíná na milou."
 music: St. Georgescu
 text: C. Ghiban
 preklad: M. Kubr

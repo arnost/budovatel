@@ -2,6 +2,13 @@
 title: Na obranu míru
 obdobi: budovatelske
 zeme: cina
+motivy: [mir, vlast, prumysl, prace, bida, nepritel, radost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+obraz: "Čína zpívá o míru, pracuje v ocelárnách a hrozí těm, kdo by vrátili bídu."
 text: Miroslav Kroh
 ---
 

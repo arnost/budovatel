@@ -2,6 +2,12 @@
 title: Armáda a lid
 obdobi: budovatelske
 zeme: cina
+motivy: [armada, mir, vlast]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Lid a armáda kráčejí v bratrském spojenectví a chrání mír."
 preklad: Václav Sýkora
 ---
 

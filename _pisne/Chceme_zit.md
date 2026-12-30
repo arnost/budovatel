@@ -2,6 +2,13 @@
 title: Chceme žít!
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, mladez, prace, solidarita, laska, prumysl, vesnice, budoucnost, bida]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Mládež všech ras chce žít, milovat a budovat svět bez strachu a válek."
 music: Jiří Pauer
 text: O. Lavata
 ---

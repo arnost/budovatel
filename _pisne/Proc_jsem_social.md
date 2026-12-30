@@ -2,6 +2,13 @@
 title: Proč jsem sociál
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, nepritel, prace, budoucnost]
+hlavni_motiv: bida
+mluvci: dialog
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Dělník příteli vysvětluje, že se stal socialistou kvůli bídě a vykořisťování."
 text: Leopold Kochmann
 ---
 

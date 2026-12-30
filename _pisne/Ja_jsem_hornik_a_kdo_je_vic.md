@@ -2,6 +2,12 @@
 title: Já jsem horník a kdo je víc
 obdobi: budovatelske
 zeme: cesko
+motivy: [prumysl, prace, budoucnost]
+hlavni_motiv: prumysl
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Hrdý horník rubá uhlí pro nový řád a vítězství."
 music: Rudolf Kubín
 text: Bedřich Bičiště
 ---

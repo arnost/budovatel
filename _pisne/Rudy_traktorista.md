@@ -2,6 +2,12 @@
 title: Rudý traktorista
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, prace, priroda, laska, radost]
+hlavni_motiv: vesnice
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Traktorista celý den rozorává lány a večer jede za svou dívkou."
 music: E. F. Burian
 text: E. F. Burian
 youtube: fuACZ-nLBkY

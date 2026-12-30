@@ -2,6 +2,13 @@
 title: Čapajev, Čapajev slavný bohatýr
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vudce, revoluce]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost]
+vzory: [Čapajev]
+obraz: "Čapajevci hrdinně táhnou přes Ural a zahánějí nepřítele."
 preklad: Michal Sedloň
 ---
 

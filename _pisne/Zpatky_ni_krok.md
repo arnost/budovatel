@@ -2,6 +2,13 @@
 title: Zpátky ni krok!
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, strana, budoucnost, prace, vlast]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Národ je vyzýván jít za presidentem Gottwaldem a neustoupit ani o krok."
 music: Josef Stanislav
 text:
   - O. Rambousková

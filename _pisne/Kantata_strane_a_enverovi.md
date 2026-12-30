@@ -2,6 +2,14 @@
 title: Kantáta straně a Enverovi
 obdobi: budovatelske
 zeme: albanie
+motivy: [strana, vudce, revoluce, boj, obet, sssr, bida, budoucnost]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+vzory: [Hodža]
+obraz: "Lid se se stranou znovuzrodil v listopadovém povstání a je věrný Enverovi."
 music: Kostandin Trako
 text: Andrea Varfi
 preklad: Kamil Bednář

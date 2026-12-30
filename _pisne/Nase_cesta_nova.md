@@ -2,6 +2,13 @@
 title: Naše cesta nová
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mir, vlast, budoucnost, radost, priroda, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Lid soutěží v práci a sportu a staví nový šťastný život v míru."
 music: Jiří Srnka
 text: Jan Noha
 ---

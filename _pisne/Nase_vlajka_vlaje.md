@@ -2,6 +2,13 @@
 title: Naše vlajka vlaje
 obdobi: budovatelske
 zeme: cina
+motivy: [vlast, strana, vudce, prace, prumysl, bida, radost]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+vzory: [Mao]
+obraz: "Vlajka nové Číny vlaje nad lidem, který setřásl okovy a staví závody."
 music: Li Huanči
 text: Ho Činči
 preklad: Kamil Bednář

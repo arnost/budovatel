@@ -2,6 +2,12 @@
 title: Padlý partyzán
 obdobi: mezivalecne
 zeme: albanie
+motivy: [obet, boj, zena, priroda]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: true
+cas: [minulost]
+obraz: "Mladý partyzán leží mrtvý v horách a matka marně čeká na syna."
 preklad: Kamil Bednář
 ---
 

@@ -2,6 +2,12 @@
 title: Pochod mladých
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [mladez, solidarita, prace, prumysl, vesnice, priroda, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Mládež z dílen, lánů a škol pochoduje se zpěvem a slibuje přátelství národům."
 music: M. Vescan
 text: N. Nasta
 preklad: L. Kubišta

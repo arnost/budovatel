@@ -2,6 +2,13 @@
 title: No passaran
 obdobi: budovatelske
 zeme: cesko
+motivy: [boj, sssr, solidarita, bida, obet, revoluce, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Padlý Madrid pomstí Stalingrad a proletáři všech zemí se spojí k poslední bitvě."
 music: E. F. Burian
 text: E. F. Burian
 ---

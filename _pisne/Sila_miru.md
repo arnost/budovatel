@@ -2,6 +2,12 @@
 title: Síla míru
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, solidarita, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Spojené dělnické ruce celého světa jsou odpovědí síly míru."
 music: Jan Kapr
 text: Eduard Petiška
 ---

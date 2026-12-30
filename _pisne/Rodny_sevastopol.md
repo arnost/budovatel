@@ -2,6 +2,12 @@
 title: Rodný Sevastopol
 obdobi: budovatelske
 zeme: sssr
+motivy: [vlast, armada, obet, boj, priroda]
+hlavni_motiv: vlast
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Hrdinný Sevastopol nad Černým mořem, kde námořníci padli za vlast a dál stojí na stráži."
 music: Valentin Makarov
 text: Sergej Alymov
 preklad: Kamil Bednář

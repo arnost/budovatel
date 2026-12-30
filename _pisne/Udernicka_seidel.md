@@ -2,6 +2,13 @@
 title: Údernická
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, vudce, budoucnost, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Úderníci překonávají normy a učí nevěřící, jak splnit pětiletku."
 music: Jan Seidel
 text: Jarmil Sekera
 ---

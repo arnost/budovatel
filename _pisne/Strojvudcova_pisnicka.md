@@ -2,6 +2,12 @@
 title: Strojvůdcova písnička
 obdobi: budovatelske
 zeme: sssr
+motivy: [prace, deti]
+hlavni_motiv: prace
+mluvci: dialog
+vyzva: false
+cas: [pritomnost]
+obraz: "Celý svět i děti spí, jen strojvůdce s lokomotivou bdí v noci."
 music: Michail Starokadomskij
 text: A. Vvedenskij
 preklad: O. Bárta

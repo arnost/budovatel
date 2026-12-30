@@ -2,6 +2,13 @@
 title: Hymna demokratické mládeže
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, solidarita, mir, obet, budoucnost, boj, radost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Mládež všech národů zpívá píseň přátelství a bojuje za mír."
 music: Anatolij Novikov
 text: Lev Ošanin
 preklad: Josef Urban

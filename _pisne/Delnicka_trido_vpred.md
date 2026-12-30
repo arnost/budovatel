@@ -2,6 +2,13 @@
 title: Dělnická třído, vpřed
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [strana, prace, prumysl, vesnice, vudce, sssr, solidarita, vlast]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Dimitrov]
+obraz: "Dělná třída vedená stranou buduje nový řád v družbě s Ruskem."
 music: Asen Karastojanov
 text: K. Maslarski
 preklad: Kamil Bednář

@@ -2,6 +2,12 @@
 title: Sovětští vojáci
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, sssr, deti, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Děti obdivují usměvavé sovětské vojáky s hvězdou a chtějí být jako oni."
 music: Michail Krasev
 text:
   - Michail Krasev

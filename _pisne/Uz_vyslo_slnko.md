@@ -2,6 +2,12 @@
 title: Už vyšlo slnko
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prace, prumysl, radost, budoucnost, priroda]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Vycházející slunce volá do fabrik a píseň práce zní se stroji."
 music: Ján Pöschl
 text:
   - Pavol Štefánik

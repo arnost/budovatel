@@ -2,6 +2,12 @@
 title: Rekrutská
 obdobi: delnicke
 zeme: madarsko
+motivy: [laska, armada, priroda]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Rekrut se na jaře loučí s milou a prosí ji, aby počkala na jeho návrat."
 preklad: Miroslav Kroh
 ---
 

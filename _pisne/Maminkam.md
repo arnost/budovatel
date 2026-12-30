@@ -2,6 +2,12 @@
 title: Maminkám
 obdobi: budovatelske
 zeme: cesko
+motivy: [zena, prace, mir, deti]
+hlavni_motiv: zena
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Děti děkují maminkám za jejich práci a boj za mír."
 music: Alois Šebestík
 text: Z. Horal
 ---

@@ -2,6 +2,13 @@
 title: Píseň výstavby
 obdobi: budovatelske
 zeme: nemecko
+motivy: [bida, prace, prumysl, budoucnost, mir, nepritel]
+hlavni_motiv: bida
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Po dnech hanby a teroru přichází nový čas, kdy lid sám vlastní továrny a pole."
 music: Kurt Schwaen
 text: Walther Victor
 preklad: Erich Sojka

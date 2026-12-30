@@ -2,6 +2,13 @@
 title: Dva sokoli
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, obet, vlast]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+vzory: [Lenin, Stalin]
+obraz: "Umírající Lenin odkazuje dílo Stalinovi, který slib splní."
 music: E. Jurevič
 preklad: Jelena Holečková
 youtube: hMF5C1xL1JM

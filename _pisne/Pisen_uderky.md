@@ -2,6 +2,12 @@
 title: Píseň úderky
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, mir]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Hornická úderka se odvážně pere s prací a dává republice víc uhlí."
 music: Bedřich Bičiště
 text:
   - M. Šmíd

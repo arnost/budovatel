@@ -2,6 +2,12 @@
 title: Tkalcovská údernice
 obdobi: budovatelske
 zeme: albanie
+motivy: [zena, prace, strana, bida, priroda, budoucnost]
+hlavni_motiv: zena
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Albánská dívka strhne závoj, vyjde z domu a stává se úderníci."
 music: Simon Gjoni
 text: Dhimitër Shuteriqi
 preklad: Kamil Bednář

@@ -2,6 +2,13 @@
 title: Píseň o pátém pluku
 obdobi: mezivalecne
 zeme: spanelsko
+motivy: [strana, boj, armada]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Líster, Galán, Tagueña, Modesto]
+obraz: "Komunistický Pátý pluk se svými veliteli brání Madrid před vrahy."
 preklad: Josef Urban
 youtube: KzoGrAEg-94
 ---

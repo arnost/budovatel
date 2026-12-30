@@ -2,6 +2,12 @@
 title: Vzpomínka z fronty
 obdobi: mezivalecne
 zeme: sssr
+motivy: [laska, armada, boj]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Voják na frontě posílá pozdrav milé, jejíž obrázek nosí u sebe."
 music: Matvej Blantěr
 text: Jevgenij Dolmatovskij
 preklad: Josef Urban

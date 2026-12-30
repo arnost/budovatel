@@ -2,6 +2,13 @@
 title: Píseň o Fučíkovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, obet, mir, sssr, priroda, boj, prace]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Jarní země vzdává dík zabitému hrdinovi, jehož odkaz vede k boji za mír."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: GvkaDNLA41U

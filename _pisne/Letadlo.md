@@ -2,6 +2,12 @@
 title: Letadlo
 obdobi: budovatelske
 zeme: sssr
+motivy: [radost]
+hlavni_motiv: radost
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Děti zpívají a mávají letadlu, které mizí v dáli."
 music: Michail Rauchverger
 text: Olga Vysotská
 preklad: O. Bárta

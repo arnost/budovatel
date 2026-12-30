@@ -2,6 +2,12 @@
 title: Stavíme domy
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, prace]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Děti stavějí ze stavebnice domy a sní, že budou úderníky."
 music: Felix Zrno
 text: V. Merhautová
 ---

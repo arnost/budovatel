@@ -2,6 +2,14 @@
 title: Vlaj, prapore prvních májů!
 obdobi: mezivalecne
 zeme: bulharsko
+motivy: [svatek, boj, vlast, mladez, obet, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste, okupanti]
+vzory: [Levski]
+obraz: "Pod prvomájovým praporem vyhání mládež fašistické vetřelce z vlasti."
 music: Georgi Dimitrov
 text: L. Pipkov
 preklad: Kamil Bednář

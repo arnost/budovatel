@@ -2,6 +2,12 @@
 title: Buď zdráva naše země!
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, mladez, prace, vesnice, armada, mir, sssr, budoucnost]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Sportovci zdraví rodnou zemi a slibují ji chránit a zvelebovat prací."
 music: Jiří Srnka
 text: Jiří Kafka
 ---

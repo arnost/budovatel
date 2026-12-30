@@ -2,6 +2,13 @@
 title: Hymna Mezinárodního svazu studentstva
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, mir, solidarita, boj, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Studenti světa si podávají ruce a slibují bránit mír proti atomové válce."
 music:  Vano Muradeli
 preklad: V. Šárovec
 youtube: te8dl5PN35w

@@ -2,6 +2,12 @@
 title: K 1. máji
 obdobi: budovatelske
 zeme: cesko
+motivy: [svatek, mir, deti, priroda, radost]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Rodiny s dětmi jdou v průvodu vítat máj a slunce se usměje."
 music: Alois Šebestík
 text: Z. Horal
 ---

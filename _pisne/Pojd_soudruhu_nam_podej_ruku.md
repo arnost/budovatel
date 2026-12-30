@@ -2,6 +2,13 @@
 title: Pojď, soudruhu, nám podej ruku
 obdobi: budovatelske
 zeme: sssr
+motivy: [solidarita, mir, mladez, nepritel, prace, radost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste, valecni_stvaci]
+obraz: "Soudružský šik zve vzdáleného druha do pevného svazu na obranu míru."
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: Jelena Holečková

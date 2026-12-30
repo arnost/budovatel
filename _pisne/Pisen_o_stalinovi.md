@@ -2,6 +2,13 @@
 title: Píseň o Stalinovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, vlast, vesnice, mladez, radost, boj]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Národ zpívá o Stalinovi jako otci, pod nímž kvetou kolchozní pole a mládež."
 music: Matvej Blantěr
 text:  A. Surkov
 preklad: Josef Urban

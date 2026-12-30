@@ -2,6 +2,13 @@
 title: Kanál v Myzeqi
 obdobi: budovatelske
 zeme: albanie
+motivy: [prace, vesnice, sssr, vudce, strana, solidarita, mir, budoucnost]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Stalin, Hodža]
+obraz: "Nový kanál zavlažuje pole, ruský traktor pomáhá a Albánie děkuje straně."
 music: Kristo Kono
 text: Aleks Çaçi
 preklad: Kamil Bednář

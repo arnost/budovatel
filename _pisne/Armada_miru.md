@@ -2,6 +2,14 @@
 title: Armáda míru
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir, revoluce, prace, sssr, vudce, deti, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [valecni_stvaci]
+vzory: [Gottwald, Stalin]
+obraz: "Lidová armáda v husitské tradici brání dělnickou zem a mír."
 music: Harry Macourek
 text: M. Staněk
 ---

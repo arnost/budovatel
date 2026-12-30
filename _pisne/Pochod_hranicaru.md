@@ -2,6 +2,12 @@
 title: Pochod pohraniční stráže
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, mladez]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mladí hraničáři střeží rodnou zem zděděnou po otcích a cvičí se v boji."
 ---
 
 Po dědech a našich otcích, máme svou vlast na starosti

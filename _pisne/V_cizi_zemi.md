@@ -2,6 +2,13 @@
 title: V cizí zemi
 obdobi: mezivalecne
 zeme: albanie
+motivy: [vlast, bida, budoucnost, nepritel]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti]
+obraz: "Albánec v italském vězení touží po porobené vlasti a věří v její osvobození."
 preklad: Kamil Bednář
 ---
 

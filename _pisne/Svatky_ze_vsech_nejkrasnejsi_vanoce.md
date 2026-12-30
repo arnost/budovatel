@@ -2,6 +2,13 @@
 title: Svátky ze všech nejkrásnější Vánoce
 obdobi: budovatelske
 zeme: cesko
+motivy: [svatek, mir, deti, vudce, solidarita, priroda]
+hlavni_motiv: svatek
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "O Vánocích se přeje mír korejským dětem pod hvězdou Stalina."
 text: Neznámý
 ---
 

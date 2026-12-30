@@ -2,6 +2,13 @@
 title: My!
 obdobi: budovatelske
 zeme: cesko
+motivy: [boj, nepritel, revoluce, budoucnost]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Odhodlaný lid slibuje po husitsku vymést rozvratníky a zrádce."
 music: Václav Dobiáš
 text:  František Halas
 ---

@@ -2,6 +2,13 @@
 title: Co hájíme, co střežíme
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, mir, vudce, budoucnost, deti, prace, vesnice, sssr]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Lenin, Stalin]
+obraz: "Sovětský voják střeží práci, mír, stavby komunismu a odkaz vůdců."
 music: P. Akulenko
 text: Jakov Švedov
 preklad: L. Kubišta

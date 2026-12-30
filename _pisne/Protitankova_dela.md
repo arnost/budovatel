@@ -2,6 +2,12 @@
 title: Protitanková děla
 obdobi: budovatelske
 zeme: cina
+motivy: [boj, obet]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Vojáci odrážejí tankový útok a obracejí ukořistěná děla proti nepříteli."
 preklad: Václav Sýkora
 ---
 

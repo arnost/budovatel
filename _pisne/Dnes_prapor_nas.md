@@ -2,6 +2,13 @@
 title: Dnes prapor náš
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, prace, bida, budoucnost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [zradci]
+obraz: "Vojáci radostně brání svobodnou zem a socialismus, který dělníci budují."
 music: Jindřich Juřina
 text: Jindřich Juřina
 ---

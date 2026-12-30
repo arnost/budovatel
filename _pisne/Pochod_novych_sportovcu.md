@@ -2,6 +2,13 @@
 title: Pochod nových sportovců
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, prace, vlast, nepritel, armada]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Vlast je jako včelín a sport dává sílu k práci i obraně proti škůdcům."
 music: Jaroslav Hurt
 text: Michal Sedloň
 ---

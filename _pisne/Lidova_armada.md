@@ -2,6 +2,13 @@
 title: Lidová armáda
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, vlast, sssr, bida, solidarita, prace, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Rumunská lidová armáda přísahá věrnost pracujícímu lidu a stráží hranice."
 music: Const. Costoli
 text: Valeriu Cămpeanu
 preklad: Erich Sojka

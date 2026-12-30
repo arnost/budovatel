@@ -2,6 +2,13 @@
 title: Hymna 9. září
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [svatek, revoluce, boj, prace, budoucnost]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Oslava 9. září, dne povstání, který vede lid k vítězství v boji i práci."
 music: Ljubomir Pipkov
 text: Božidar Božilov
 preklad: Kamil Bednář

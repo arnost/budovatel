@@ -2,6 +2,13 @@
 title: Pochod 1. máje
 obdobi: mezivalecne
 zeme: cesko
+motivy: [svatek, boj, nepritel, sssr, revoluce, budoucnost, solidarita]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Prvomájový pochod celého světa za chléb a svobodu proti fašismu a starému řádu."
 music: E. F. Burian
 text: E. F. Burian
 youtube: ltZQlvC1dFs

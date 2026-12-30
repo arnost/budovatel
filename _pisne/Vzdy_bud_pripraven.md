@@ -2,6 +2,12 @@
 title: Vždy buď připraven
 obdobi: mezivalecne
 zeme: sssr
+motivy: [deti, mladez, prace, boj, budoucnost, radost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Děti dělníků vstávají s rudou vlajkou a heslem Vždy buď připraven."
 music: Děškin
 text: Alexandr Žarov
 preklad: Josef Urban

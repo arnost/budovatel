@@ -2,6 +2,13 @@
 title: V jednotě je síla
 obdobi: mezivalecne
 zeme: cina
+motivy: [solidarita, boj, budoucnost, nepritel, vlast]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Jednota tvrdá jako kov zdrtí fašisty a povede Čínu k novému životu."
 music: Lu Su
 text: Mu Chung
 preklad: Václav Sýkora

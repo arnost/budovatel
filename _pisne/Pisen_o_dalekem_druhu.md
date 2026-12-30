@@ -2,6 +2,12 @@
 title: Píseň o dalekém druhu
 obdobi: budovatelske
 zeme: sssr
+motivy: [solidarita, mir, boj, mladez, armada, budoucnost, radost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Mládež posílá pozdrav neznámým bratrům bojujícím v Řecku a Číně za mír a svobodu."
 music: Isaak Dunajevskij
 text: Jevgenij Dolmatovskij
 preklad: Jelena Holečková

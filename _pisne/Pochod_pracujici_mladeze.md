@@ -2,6 +2,12 @@
 title: Pochod pracující mládeže
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, mir, budoucnost, radost, boj]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež s písní míru pochoduje do boje za šťastnou budoucnost lidstva."
 music: Jan Kapr
 text: Miroslav Kroh
 youtube: Rcty7sihM-g

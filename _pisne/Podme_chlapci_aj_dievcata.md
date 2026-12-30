@@ -2,6 +2,12 @@
 title: Poďme, chlapci aj dievčatá!
 obdobi: budovatelske
 zeme: slovensko
+motivy: [mladez, prace, budoucnost, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež s pochodněmi a úsměvem jde na pole i ke strojům tvořit lepší svět."
 music: Karol Elbert
 text:
   - Otto Kaušitz

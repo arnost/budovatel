@@ -2,6 +2,13 @@
 title: Nová směna
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, budoucnost, prace, vlast, revoluce, vudce, armada]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Tyrš, Gottwald]
+obraz: "Nová směna mládeže je připravena s kladivem i zbraní chránit zítřek."
 music: Miloš Smatek
 text: Karel Michal Walló
 ---

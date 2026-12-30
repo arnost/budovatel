@@ -2,6 +2,13 @@
 title: Píseň míru a družby
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, solidarita, mladez, deti, nepritel, priroda]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Mládež světa v družbě jde jako mocná řeka vpřed bránit mír."
 music:
   - V. Šainskij
   - Michail Jordanskij

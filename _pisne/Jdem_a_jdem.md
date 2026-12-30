@@ -2,6 +2,13 @@
 title: Jdem a jdem
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, boj, budoucnost, vesnice, solidarita]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Lid nezastavitelně pochoduje za sluncem a mírem a účtuje se starým životem."
 music: Radim Drejsl
 text: Miloslav Zachata
 ---

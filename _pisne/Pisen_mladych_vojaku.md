@@ -2,6 +2,12 @@
 title: Píseň mladých vojáků
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, vlast, mir, sssr, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Mladí vojáci se učí od válečných hrdinů a střeží mír sovětské země."
 music: P. Akulenko
 text: Jakov Švedov
 preklad: Kamil Bednář

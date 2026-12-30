@@ -2,6 +2,13 @@
 title: Píseň z fronty o Stalinovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, boj, armada, sssr]
+hlavni_motiv: vudce
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: [Stalin]
+obraz: "Vojáci vzpomínají, jak se jich osvobození lidé ptali na Stalinovo zdraví."
 music: V. Kočetov
 text: Vladimir Lugovskoj
 preklad: Jelena Holečková

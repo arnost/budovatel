@@ -2,6 +2,13 @@
 title: Zpěv o Mao Ce-tunovi
 obdobi: budovatelske
 zeme: cina
+motivy: [vudce, bida, budoucnost, prace, radost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Mao]
+obraz: "Kam vkročí Mao Ce-tun, rozkvetou květy a končí bída."
 preklad: Václav Sýkora
 ---
 

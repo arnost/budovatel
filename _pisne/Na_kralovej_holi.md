@@ -2,6 +2,12 @@
 title: Na Královej holi
 obdobi: selske
 zeme: slovensko
+motivy: [boj, bida, vlast, priroda]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Zbojníci u vatry na Kráľově holi se chystají zastat utlačovaný národ."
 ---
 
 Na Kráľovej holi jasná vatra svieti,  

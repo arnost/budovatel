@@ -2,6 +2,12 @@
 title: Otwarte okna
 obdobi: budovatelske
 zeme: polsko
+motivy: [mladez, solidarita, radost, prumysl, vesnice]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Mladí skauti s otevřenými srdci nesou světu radost a svobodu."
 youtube: gyz-PhYjohU
 ---
 

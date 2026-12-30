@@ -2,6 +2,12 @@
 title: Metro, dobrý den
 obdobi: normalizacni
 zeme: anglie
+motivy: [prace, prumysl, radost]
+hlavni_motiv: prace
+mluvci: ja
+vyzva: true
+cas: [pritomnost]
+obraz: "Nadšený cestující oslavuje nové metro, které vozí město do práce."
 music: Black Sabbath
 text: František Ringo Čech
 youtube: xXgNmmVzLBI

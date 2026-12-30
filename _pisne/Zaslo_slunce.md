@@ -2,6 +2,14 @@
 title: Zašlo slunce
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, boj, obet, vlast, vudce, priroda, nepritel]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: [Stalin]
+obraz: "Rudoarmějci se po vítězství vracejí stepí domů, připraveni znovu bránit vlast."
 music: Matvej Blantěr
 text: Alexandr Kovalenkov
 preklad: L. Kubišta

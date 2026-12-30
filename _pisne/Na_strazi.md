@@ -2,6 +2,14 @@
 title: Na stráži
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [armada, vlast, vesnice, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [imperialiste]
+vzory: [Dimitrov]
+obraz: "Bulharští vojáci z oceli stojí na stráži vlasti proti hrozbám Západu."
 music: T. Popov
 text: Krum Penev
 preklad: Kamil Bednář

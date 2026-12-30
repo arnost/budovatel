@@ -2,6 +2,13 @@
 title: Mi smo mladi skojevci
 obdobi: budovatelske
 zeme: jugoslavie
+motivy: [mladez, prace, strana, vudce, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Mladí svazáci pochodují na stavbu železnice Šamac–Sarajevo."
 ---
 
 My smo mladi skojevci,  

@@ -2,6 +2,13 @@
 title: Manuš vojvoda
 obdobi: delnicke
 zeme: bulharsko
+motivy: [boj, zena]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Manuš]
+obraz: "Hajduci po hostině vyzývají vojvodu, aby rozvinul prapor, zatímco matky truchlí."
 youtube: f8M9tdnL1a0
 ---
 

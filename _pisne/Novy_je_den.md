@@ -2,6 +2,12 @@
 title: Nový je den
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, budoucnost, radost, priroda]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Česká mládež s písní vykračuje do nového dne a nového světa."
 music: Jiří Pauer
 text: Jiří Pauer
 ---

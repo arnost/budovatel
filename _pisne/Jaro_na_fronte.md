@@ -2,6 +2,12 @@
 title: Jaro na frontě
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, priroda, laska, armada, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Na frontě slavík nedá vojákům spát a připomíná jim domov a milé."
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: Josef Urban

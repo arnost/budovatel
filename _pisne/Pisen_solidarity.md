@@ -2,6 +2,13 @@
 title: Píseň solidarity
 obdobi: mezivalecne
 zeme: nemecko
+motivy: [solidarita, bida, nepritel, boj, budoucnost]
+hlavni_motiv: solidarita
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Proletáři všech ras a zemí se mají spojit, protože rozdělené je vždy porazí pán."
 music: Hanns Eisler
 text: Bertolt Brecht
 preklad: F. Petřík

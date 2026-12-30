@@ -2,6 +2,12 @@
 title: Zítra
 obdobi: budovatelske
 zeme: cesko
+motivy: [budoucnost, radost, mir, deti]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Píseň o zítřku dodává odvahu přestavět svět, aby děti žily líp."
 music: Z. Petr
 text: V. Dvořák
 ---

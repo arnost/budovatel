@@ -2,6 +2,12 @@
 title: Partyzánská
 obdobi: budovatelske
 zeme: cesko
+motivy: [boj, vlast, solidarita]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Slovenský partyzánský oddíl sestupuje z Tater v noci bít vrahy."
 music: Jan Hanuš
 ---
 

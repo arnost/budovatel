@@ -2,6 +2,13 @@
 title: Zpěv národa
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, mir, prace, radost, armada, nepritel]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Mírumilovný a zpěvný národ buduje zem, ale umí se bít jako bohatýr."
 music: Karel K. Chvalovský
 text: E. Prkno
 ---

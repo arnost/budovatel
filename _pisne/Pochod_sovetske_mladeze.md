@@ -2,6 +2,13 @@
 title: Pochod sovětské mládeže
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, mir, vlast, vudce, budoucnost, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Zocelená mládež přísahá mír a za Stalinem kráčí ke komunismu."
 music: Serafim Tulikov
 text: Jevgenij Dolmatovskij
 preklad: Kamil Bednář

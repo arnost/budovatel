@@ -2,6 +2,12 @@
 title: Traktoristka
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, zena, prace]
+hlavni_motiv: vesnice
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Dívka na traktoru předjede pyšného chasníka s koňmi, který skončí v příkopu."
 music: Karel Reiner
 text: Michal Sedloň
 ---

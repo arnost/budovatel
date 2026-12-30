@@ -2,6 +2,13 @@
 title: Pocta astronautovi
 obdobi: sedesata
 zeme: cesko
+motivy: [vudce, budoucnost]
+hlavni_motiv: vudce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gagarin]
+obraz: "Celý svět u rozhlasu zdraví Gagarina a vzkazuje hvězdám, že brzy přijde za ním."
 music: Jaromír Hnilička
 text: Pavel Pácl
 youtube: eF5HZUFUdKA

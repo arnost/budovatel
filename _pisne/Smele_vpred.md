@@ -2,6 +2,12 @@
 title: Směle vpřed!
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prace, solidarita, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Osvobozený lid se spojuje k tvůrčí práci, jejíž píseň zní světem."
 music: Fr. J. Mach
 text: H. Sedláček
 ---

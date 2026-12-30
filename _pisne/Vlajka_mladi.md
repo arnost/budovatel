@@ -2,6 +2,12 @@
 title: Vlajka mládí
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, priroda, deti, prace, solidarita, vlast, vesnice]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mládež vztyčuje svou vlajku od Sokolova po Šanghaj a přísahá věrnost zemi."
 music: M. Hroněk
 text: Kupka
 ---

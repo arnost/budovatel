@@ -2,6 +2,12 @@
 title: Píseň rolníka
 obdobi: budovatelske
 zeme: korea
+motivy: [priroda, vlast, prace, radost, budoucnost]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Zelenající se kraj pod rudými prapory zve přátele k veselé práci."
 music: Ten Ten-Gil
 text: Pak Sek-Ten
 preklad: Josef Urban

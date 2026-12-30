@@ -2,6 +2,12 @@
 title: Kandidát
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, deti]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Ulejvák z roty se po dopise od pionýrů stane vzorným vojákem."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: pMU1JB4RZnI

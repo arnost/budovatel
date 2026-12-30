@@ -2,6 +2,12 @@
 title: Přišel čas
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mir, vlast, budoucnost, radost, revoluce, boj]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Všichni dobré vůle jsou zváni stavět barikády práce za mír a lepší zítřek."
 music: Dalibor C. Vačkář
 text: Dalibor C. Vačkář
 ---

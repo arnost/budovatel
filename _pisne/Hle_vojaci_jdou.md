@@ -2,6 +2,12 @@
 title: Hle, vojáci jdou
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, boj, obet, vlast, priroda]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Vojáci táhnou nepřátelskou zemí a zpívají o rodných hájích a návratu."
 music: Kirill Molčanov
 text: Michail Lvovskij
 preklad: J. Milde

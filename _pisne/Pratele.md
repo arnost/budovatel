@@ -2,6 +2,12 @@
 title: Přátelé
 obdobi: budovatelske
 zeme: cesko
+motivy: [solidarita, mir, radost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Píseň přátel zvěstuje šťastný den a bratrství práce všech národů."
 music: Václav Dobiáš
 text: Václav Dobiáš
 ---

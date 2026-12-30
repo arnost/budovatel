@@ -2,6 +2,14 @@
 title: Píseň o generálu Walterovi
 obdobi: budovatelske
 zeme: polsko
+motivy: [vudce, boj, obet, solidarita, prumysl, bida, nepritel]
+hlavni_motiv: vudce
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste, zradci]
+vzory: [Walter]
+obraz: "Životní cesta generála od železáren přes Jaramu k Drážďanům a jeho zrádná smrt."
 music: Henryk Swolkień
 text: Robert Stiller
 preklad: Erich Sojka

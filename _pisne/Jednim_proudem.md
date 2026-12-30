@@ -2,6 +2,13 @@
 title: Jedním proudem
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, revoluce, bida, boj]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Žižka]
+obraz: "Vlast po bouřích volně dýchá a Žižkovi následovníci ji jednotně chrání."
 music: F. A. Tichý
 text: Jan Korda
 ---

@@ -2,6 +2,13 @@
 title: Píseň traktoru
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vesnice, prace, nepritel, mir, radost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kulaci, valecni_stvaci]
+obraz: "Traktor ore rozorané meze, kulak truchlí a rolníci mají dát víc chleba."
 music: Endre Székely
 text: László Horváth
 preklad: L. Kubišta

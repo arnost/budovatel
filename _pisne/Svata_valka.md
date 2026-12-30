@@ -2,6 +2,13 @@
 title: Svatá válka
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vlast, sssr, nepritel, mir]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [fasiste, okupanti]
+obraz: "Ohromná země povstává ke svaté válce proti fašistické hordě vrahů."
 wikipedie: "Svatá válka (píseň)"
 music: A. V. Alexandrov
 text: Vasilij Lebeděv-Kumač

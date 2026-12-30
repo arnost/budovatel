@@ -2,6 +2,13 @@
 title: Nejlepší zbraň
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir, vudce, nepritel]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Vojáci vychvalují své zbraně, nejlepší zbraní míru je však Stalinovo vedení."
 music: Karel Reiner
 text: Michal Sedloň
 ---

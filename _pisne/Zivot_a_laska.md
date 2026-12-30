@@ -2,6 +2,12 @@
 title: Život a láska
 obdobi: mezivalecne
 zeme: cesko
+motivy: [laska, boj, solidarita]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Revolucionář uvažuje, jak se láska k jedné ženě snoubí s láskou ke všem soudruhům."
 music: Josef Stanislav
 text: Franta Němec
 ---

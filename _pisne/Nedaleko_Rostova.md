@@ -2,6 +2,13 @@
 title: Nedaleko Rostova
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, obet, strana, zena, deti, nepritel]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+nepritel: [zradci]
+obraz: "Umírající partyzán u Rostova posílá ženě rudý šátek a odkaz pro syna."
 preklad: Miroslav Kroh
 ---
 

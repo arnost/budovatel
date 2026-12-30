@@ -2,6 +2,13 @@
 title: Žádný člověk neuvěří
 obdobi: selske
 zeme: cesko
+motivy: [bida, vesnice, nepritel]
+hlavni_motiv: bida
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [cari_a_slechta]
+obraz: "Sedlák dře na robotě, kněz mu hrozí peklem a fojt ho dává do klády."
 ---
 
 Žádný člověk neuvěří,  

@@ -2,6 +2,12 @@
 title: Přísaha míru
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, boj, solidarita, obet]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Soudruzi skládají slib bojovat za mír a vzkazují oporu bojujícím v Koreji."
 music: Aram Chačaturjan
 text: G. Rublov
 preklad: Kamil Bednář

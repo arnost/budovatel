@@ -2,6 +2,12 @@
 title: Pětiletý plán
 obdobi: budovatelske
 zeme: nemecko
+motivy: [prace, prumysl, vesnice]
+hlavni_motiv: prace
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Havíř, rolník i dělník u strojů pracují pro pětiletý plán."
 music: Bert Augustin Dahmen
 text: Sigrid Brockhause
 preklad: Erich Sojka

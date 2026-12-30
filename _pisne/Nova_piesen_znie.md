@@ -2,6 +2,12 @@
 title: Nová pieseň znie
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prace, mir, prumysl, vesnice, radost, priroda]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Píseň práce milionů roztáčí kola a z fabrik, polí a dolů proudí bohatství."
 music: Fedor Ilnickij
 text: A. T. Izotuško
 ---

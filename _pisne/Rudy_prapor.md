@@ -2,6 +2,13 @@
 title: Rudý prapor
 obdobi: delnicke
 zeme: polsko
+motivy: [boj, revoluce, bida, obet, solidarita, budoucnost, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta, zradci]
+obraz: "Rudý prapor zbarvený krví dělníků vlaje nad trůny a ohlašuje den odplaty."
 wikipedie: "Rudý prapor"
 text: Boleslav Czerwienski
 preklad: Běla Raichlová

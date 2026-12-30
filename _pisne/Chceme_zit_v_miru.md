@@ -2,6 +2,12 @@
 title: Chceme žít v míru!
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, prace, deti, armada, sssr, solidarita, vlast, budoucnost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Lid chce v míru budovat, věrný slovanským bratřím, připravený bránit zem s Rudou armádou."
 music: Jaroslav Hurt
 text: Milan Vlček
 ---

@@ -2,6 +2,12 @@
 title: Směr Praha
 obdobi: mezivalecne
 zeme: cesko
+motivy: [boj, armada, sssr, mir, revoluce, obet, budoucnost, vlast, solidarita]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Českoslovenští vojáci táhnou bok po boku se Sověty přes spáleniště k Praze."
 music: E. Toman
 text: J. Mareš
 youtube: 0GlK-xk6d7E

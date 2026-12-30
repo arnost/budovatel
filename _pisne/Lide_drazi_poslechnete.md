@@ -2,6 +2,13 @@
 title: Lidé drazí, poslechněte
 obdobi: delnicke
 zeme: cesko
+motivy: [boj, bida, prumysl, nepritel, armada]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Na Kladně stojí horníci se zaťatými pěstmi proti pánům a vojsku."
 ---
 
 Lidé drazí, poslechněte,  

@@ -2,6 +2,12 @@
 title: Modrá vlajka
 obdobi: budovatelske
 zeme: nemecko
+motivy: [mladez, mir, budoucnost, prace, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mládež s modrými vlajkami táhne s mírem na Berlín budovat nový život."
 music: Hanns Eisler
 text: Johannes R. Becher
 preklad: Miroslav Kroh

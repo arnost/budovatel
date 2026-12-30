@@ -2,6 +2,12 @@
 title: Kupředu, soudruzi dělníci
 obdobi: budovatelske
 zeme: albanie
+motivy: [prace, vlast, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Osvobození albánští dělníci se s láskou pouštějí do budování nové země."
 text: Kolë Jakova
 preklad: Kamil Bednář
 ---

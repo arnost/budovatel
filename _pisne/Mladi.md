@@ -2,6 +2,12 @@
 title: Mládí
 obdobi: mezivalecne
 zeme: francie
+motivy: [mladez, bida, budoucnost, prace, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež se bije za nový den, kdy zmizí bída a řetězy světa."
 music: Arthur Honegger
 text:  P. V. Couturier
 preklad: M. Kubr

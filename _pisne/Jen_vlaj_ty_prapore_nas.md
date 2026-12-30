@@ -2,6 +2,12 @@
 title: Jen vlaj, ty prapore náš!
 obdobi: budovatelske
 zeme: cesko
+motivy: [priroda, vlast, mladez, radost]
+hlavni_motiv: priroda
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Junáci rázně pochodují přírodou a slibují stráž praporu a vlasti."
 music: Oldřich Blecha
 text: Míla Kulišan
 ---

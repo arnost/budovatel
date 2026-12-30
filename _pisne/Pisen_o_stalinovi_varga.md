@@ -2,6 +2,13 @@
 title: Píseň o Stalinovi
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vudce, sssr, radost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Stalin, Lenin]
+obraz: "Republika v tanci a písni posílá díky Stalinovi do Moskvy jako svému otci."
 music: Ovidiu Varga
 text: Ovidiu Varga
 preklad: L. Kubišta

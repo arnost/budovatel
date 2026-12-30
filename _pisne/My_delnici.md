@@ -2,6 +2,13 @@
 title: My dělníci
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, nepritel, prumysl, vlast, armada, boj]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Vykořisťovaní proletáři si stěžují na pány a chtějí dobýt ukradenou vlast."
 youtube: t5XftvrRYAM
 ---
 

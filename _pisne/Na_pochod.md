@@ -2,6 +2,12 @@
 title: Na pochod!
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prace, vlast, priroda, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Pracující pochodují pod zástavou a vzdávají hold rodné zemi prací."
 music: Zdenek Cón
 text:
   - Pavol Štefánik

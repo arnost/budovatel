@@ -2,6 +2,13 @@
 title: Za hvězdou jitřní
 obdobi: delnicke
 zeme: nemecko
+motivy: [mladez, boj, bida, solidarita, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Mladá garda proletariátu, poznamenaná otroctvím, táhne vstříc jitřní hvězdě."
 music:  Leopold Knebelsberger
 text: Heinrich A. Eildermann
 preklad: Vilém Závada

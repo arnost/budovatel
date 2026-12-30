@@ -2,6 +2,13 @@
 title: Kupředu, zpátky ni krok!
 obdobi: budovatelske
 zeme: cesko
+motivy: [budoucnost, bida, revoluce, mir, prace, radost, nepritel, solidarita]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Soudruzi pochodují semknuti k zaslíbené zemi bez pánů a žebráků."
 wikipedie: "Kupředu, zpátky ni krok!"
 music: Jan Seidel
 text: Bedřich Bobek

@@ -2,6 +2,13 @@
 title: Hvězda svobody
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vlast, boj, prace, mladez, vudce, mir]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Rákosi]
+obraz: "Rudá hvězda svobody září nad Maďarskem a mládež ji brání."
 music: Endre Székely
 text: Zsuzsa Gál
 preklad: L. Kubišta

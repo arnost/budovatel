@@ -2,6 +2,12 @@
 title: Na brigádu
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, prace, priroda, radost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Děti chystají brigádu na zahradě a hřišti, aby pomohly dospělým."
 music: Alois Šebestík
 text: O. Bárta
 ---

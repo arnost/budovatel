@@ -2,6 +2,12 @@
 title: Brigádníci
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [prace, vlast, mladez, armada, mir, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Mladí brigádníci po bojích nadšeně budují svobodnou republiku."
 music: Georgi Dimitrov
 text: K. Bosev
 preklad: Kamil Bednář

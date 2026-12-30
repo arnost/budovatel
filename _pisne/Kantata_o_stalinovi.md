@@ -2,6 +2,13 @@
 title: Kantáta o Stalinovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, solidarita, boj]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Píseň o moudrém Stalinovi zní u všech národů světa i v Číně."
 music: A. V. Alexandrov
 text: M. Injuškin
 preklad: Josef Urban

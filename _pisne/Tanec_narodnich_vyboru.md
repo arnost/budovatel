@@ -2,6 +2,12 @@
 title: Tanec národních výborů
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [radost, prace, vlast, prumysl]
+hlavni_motiv: radost
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+obraz: "Celá země tančí kolo a oslavuje národní výbory pod rudým praporem."
 music: G. Boldeanu
 text: C. Ghiban
 preklad: M. Kubr

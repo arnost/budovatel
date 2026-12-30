@@ -2,6 +2,14 @@
 title: Tam, kde Orel rozpjal křídla
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, sssr, vudce, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [fasiste]
+vzory: [Stalin]
+obraz: "Orlovská divize dobývá Orel na fašistech a Stalin ji za to vyznamená."
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: L. Kubišta

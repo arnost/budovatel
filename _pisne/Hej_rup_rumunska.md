@@ -2,6 +2,12 @@
 title: Hej rup! (rumunská brigádnická)
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [prace, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Brigáda staví silnice ve skalách pro nové Rumunsko."
 music: M. Vescan
 text: M. Vescan
 preklad: Erich Sojka

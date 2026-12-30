@@ -2,6 +2,13 @@
 title: Píseň Juliu Fučíkovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, obet, vlast, prace, vesnice, strana, sssr, bida, budoucnost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Fučík]
+obraz: "Zpěváci líčí Fučíkovi, jak se změnila země bez pánů, za kterou zemřel."
 music: Alois Palouček
 text: Pavel Kohout
 ---

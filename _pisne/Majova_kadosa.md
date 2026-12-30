@@ -2,6 +2,12 @@
 title: Májová
 obdobi: budovatelske
 zeme: madarsko
+motivy: [svatek, radost, priroda, mir, vesnice, vlast, mladez]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid vítá První máj tancem a písní, v druhém textu slaví žně."
 music: Pál Kadosa
 text: István Raics
 preklad:

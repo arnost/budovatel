@@ -2,6 +2,12 @@
 title: Naše země je dnes krásná
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, budoucnost, mladez, bida, prace]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Mládež dává síly vlasti, která je krásná a zítra bude ještě krásnější."
 music: František Šauer
 text:  Jaromír Hořec
 ---

@@ -2,6 +2,13 @@
 title: Na stráži míru
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, nepritel, solidarita, vlast]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+obraz: "Milióny lidí staví armádu míru proti boháčům a atomové bombě."
 music: V. Bělyj
 text:  I. Frenkel
 preklad: Josef Urban

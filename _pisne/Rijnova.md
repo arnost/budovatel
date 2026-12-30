@@ -2,6 +2,12 @@
 title: Říjnová
 obdobi: budovatelske
 zeme: sssr
+motivy: [svatek, revoluce, radost]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "S vlaječkami a písní jde průvod vítat říjnovou slavnost."
 music: N. Fomenko
 text: N. Najďonová
 preklad: O. Bárta

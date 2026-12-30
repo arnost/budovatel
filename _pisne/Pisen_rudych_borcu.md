@@ -2,6 +2,12 @@
 title: Píseň rudých borců
 obdobi: mezivalecne
 zeme: cesko
+motivy: [boj, revoluce, prace, solidarita, budoucnost]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Železný proletářský šik pochoduje rozbít starý svět a obejmout zeměkouli."
 music: Jan Urban
 text: S. K. Neumann
 youtube: 2HOsu9NyJNQ

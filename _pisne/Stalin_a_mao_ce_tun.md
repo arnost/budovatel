@@ -2,6 +2,13 @@
 title: Stalin a Mao Ce-tun
 obdobi: budovatelske
 zeme: cina
+motivy: [vudce, mir, solidarita]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Stalin, Mao]
+obraz: "Stalin a Mao Ce-tun vedou lid pod rudým praporem za svobodu a mír."
 preklad: Václav Sýkora
 ---
 

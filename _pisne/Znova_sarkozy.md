@@ -2,6 +2,12 @@
 title: Žňová
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vesnice, prace, laska, priroda]
+hlavni_motiv: vesnice
+mluvci: ja
+vyzva: true
+cas: [pritomnost]
+obraz: "Ženci s milou kosí za úsvitu pšenici, staré rozmíšky jsou zapomenuty."
 music: István Sárközy
 text: Dezső Mészöly
 preklad: L. Kubišta

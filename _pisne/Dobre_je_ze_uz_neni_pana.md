@@ -2,6 +2,13 @@
 title: Dobre je, že už néni pána
 obdobi: budovatelske
 zeme: cesko
+motivy: [bida, vesnice, radost, budoucnost]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Vesničané se radují, že už nad nimi nevládne statkář, a sdružují se."
 music: O. Horký
 text: Anežka Gorlová
 ---

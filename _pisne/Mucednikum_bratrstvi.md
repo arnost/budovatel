@@ -2,6 +2,14 @@
 title: Mučedníkům bratrství
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, obet, solidarita, vudce, vlast, nepritel]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+nepritel: [okupanti]
+vzory: [Vukmirović, Ramiz]
+obraz: "Pocta padlým vůdcům dělníků, kteří zahynuli v boji za svobodu Balkánu."
 music: Dhora Leka
 text: Andrea Varfi
 preklad: Kamil Bednář

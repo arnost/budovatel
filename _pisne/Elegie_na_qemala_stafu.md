@@ -2,6 +2,14 @@
 title: Elegie na Qemala Stafu
 obdobi: mezivalecne
 zeme: albanie
+motivy: [obet, boj, mladez, nepritel, budoucnost]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste]
+vzory: [Stafa]
+obraz: "Soudruzi oplakávají Qemala zabitého fašisty a přísahají pomstu."
 preklad: Kamil Bednář
 ---
 

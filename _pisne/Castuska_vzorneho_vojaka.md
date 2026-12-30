@@ -2,6 +2,12 @@
 title: Častuška vzorného vojáka
 obdobi: budovatelske
 zeme: slovensko
+motivy: [armada, laska, mir, vesnice, prumysl]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Rady mladému vojákovi, jak dobře střílet a získat děvčata i odznak."
 music: Štefan Ladižinský
 text: Štefan Ladižinský
 ---

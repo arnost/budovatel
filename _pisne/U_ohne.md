@@ -2,6 +2,12 @@
 title: U ohně
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [laska, prace, budoucnost, priroda, bida]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Brigádník u ohně myslí na milou, s níž staví cesty a přehrady."
 music: S. Obretenov
 text: L. Ogňanov
 preklad: Kamil Bednář

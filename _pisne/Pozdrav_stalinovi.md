@@ -2,6 +2,13 @@
 title: Pozdrav Stalinovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, mir, budoucnost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Zpěváci zdraví Stalina jako otce, učitele a ztělesnění komunistických zítřků."
 music: Jan Kapr
 text: Karel Michal Walló
 ---

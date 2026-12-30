@@ -2,6 +2,12 @@
 title: Píseň úrody
 obdobi: budovatelske
 zeme: sssr
+motivy: [vesnice, sssr, priroda, radost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Kolchozníci na Kubáni sklízejí bohatou úrodu pro Sovětský svaz."
 music: Isaak Dunajevskij
 preklad: Pavel Kohout
 youtube: h9AYYPdqeg0

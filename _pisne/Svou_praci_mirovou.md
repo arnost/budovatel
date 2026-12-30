@@ -2,6 +2,12 @@
 title: Svou prací mírovou
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prace, prumysl, vesnice, mir, budoucnost, mladez, boj, bida, svatek]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Dělníci a družstevníci mírovou prací budují nový život a zvou statečné."
 music: Rudolf Maros
 text: András Bajcza
 preklad: L. Kubišta

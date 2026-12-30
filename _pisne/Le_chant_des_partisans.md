@@ -2,6 +2,13 @@
 title: Le chant des partisans
 obdobi: mezivalecne
 zeme: francie
+motivy: [boj, vlast, obet, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Partyzáni vycházejí z lesních úkrytů, aby trestali vrahy porobené vlasti."
 music: Anna Marly
 text:
   - Joseph Kessel

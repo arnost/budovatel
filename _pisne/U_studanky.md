@@ -2,6 +2,13 @@
 title: U studánky
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, laska, radost, boj, nepritel]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Vousatý voják se u studánky oholí, zatančí si s dívkami a jde zas bojovat."
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: L. Kubišta

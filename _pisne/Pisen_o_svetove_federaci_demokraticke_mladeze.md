@@ -2,6 +2,12 @@
 title: Píseň o Světové federaci demokratické mládeže
 obdobi: budovatelske
 zeme: polsko
+motivy: [solidarita, mladez, mir, boj, radost]
+hlavni_motiv: solidarita
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Mladí z mnoha zemí jdou společně ulicí a spojuje je boj za mír."
 music: E. Bekier
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

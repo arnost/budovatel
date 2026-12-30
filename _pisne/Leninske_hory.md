@@ -2,6 +2,12 @@
 title: Leninské hory
 obdobi: budovatelske
 zeme: sssr
+motivy: [sssr, mir, laska, svatek, mladez, budoucnost, priroda, radost]
+hlavni_motiv: sssr
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Z Leninských hor se zamilovaný pár dívá na kvetoucí Moskvu."
 music: Jurij Miljutin
 text: Jevgenij Dolmatovskij
 preklad: Miroslav Kroh

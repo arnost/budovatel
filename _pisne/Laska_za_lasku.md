@@ -2,6 +2,14 @@
 title: Láska za lásku
 obdobi: budovatelske
 zeme: cesko
+motivy: [sssr, vudce, mir, prace, vesnice, prumysl, laska, vlast, boj, deti, priroda, svatek, nepritel]
+hlavni_motiv: sssr
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste, valecni_stvaci]
+vzory: [Stalin, Gottwald]
+obraz: "Země osvobozená rudým bohatýrem splácí věrností a buduje podle sovětského vzoru."
 music: Ludvík Podéšť
 text: Stanislav Zvoníček
 ---

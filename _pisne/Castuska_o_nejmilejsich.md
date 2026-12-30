@@ -2,6 +2,12 @@
 title: Častuška o nejmilejších
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, armada, zena, radost]
+hlavni_motiv: laska
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Dívky se chlubí svými milými z různých druhů vojsk."
 music: Radim Drejsl
 text: Pavel Kohout
 ---

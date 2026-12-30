@@ -2,6 +2,12 @@
 title: Milujeme svou zem
 obdobi: budovatelske
 zeme: nemecko
+motivy: [vlast, mir, prace, prumysl, vesnice, solidarita, budoucnost, radost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid milující svou zemi, kde továrny i pole patří všem, bojuje za mír."
 music: S. Wolpe
 text: D. Ussow
 preklad: J. Sládek

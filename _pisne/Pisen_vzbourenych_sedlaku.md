@@ -2,6 +2,13 @@
 title: Píseň vzbouřených sedláků
 obdobi: mezivalecne
 zeme: cesko
+motivy: [bida, revoluce, nepritel, vesnice, boj]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Sedláci vyjmenovávají, co všechno pánovi patří, a nakonec mu přisoudí cep a pěst."
 music: Míla Kraus
 text: Jaroslav Vrchlický
 ---

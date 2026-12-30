@@ -2,6 +2,13 @@
 title: Letecká
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir, prace, vesnice, prumysl, zena, deti, laska, budoucnost, nepritel]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Stíhač hlídá z nebe milou u stavu, bratra na družstevním lánu i pionýra."
 music: Vladimír Sommer
 text: Miroslav Kroh
 ---

@@ -2,6 +2,12 @@
 title: Píseň bitevních letců
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, prace, nepritel, laska]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Bitevní letci staví nad pracující zemí vzdušnou hráz proti útočníkům."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: pcqs9WyaBaQ

@@ -2,6 +2,13 @@
 title: Kdo by vás vojáci
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [zradci, valecni_stvaci]
+obraz: "Lid miluje vojáky, kteří bdí, aby škůdci nerozbili mír."
 music:  Alois Šebestík
 text: Jan Alda
 ---

@@ -2,6 +2,13 @@
 title: Korejci, vpřed
 obdobi: budovatelske
 zeme: korea
+motivy: [boj, vlast, armada, mir, nepritel, prumysl, obet]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [imperialiste, okupanti]
+obraz: "Rodná země volá Korejce z továren do boje proti cizím vetřelcům."
 music: Pak Chan Gu
 text: Li Čan
 preklad: L. Kubišta

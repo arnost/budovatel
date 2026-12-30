@@ -2,6 +2,14 @@
 title: Všichni jsme mladí
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, deti, mir, vudce, strana, radost, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+vzory: [Stalin]
+obraz: "Mladý je každý, kdo bojuje za mír, každý komunista i Stalin."
 music: Ludvík Podéšť
 text: Vítězslav Nezval
 youtube: r3nqeUOtgpM

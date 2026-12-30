@@ -2,6 +2,13 @@
 title: Píseň o arcibiskupu Zbyňkovi
 obdobi: nejstarsi
 zeme: cesko
+motivy: [revoluce, boj, nepritel, vlast]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+vzory: [Hus]
+obraz: "Posměšná výzva božím bojovníkům proti arcibiskupovi, který se protiví Husovu kázání."
 youtube: PuVDCJcfR4k
 ---
 

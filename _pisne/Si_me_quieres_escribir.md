@@ -2,6 +2,12 @@
 title: Si me quieres escribir
 obdobi: mezivalecne
 zeme: spanelsko
+motivy: [boj, laska]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Voják u Gandesy dostává dopis od milé a granáty jsou mu pohoštěním."
 preklad: M. Kubr
 ---
 

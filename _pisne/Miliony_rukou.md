@@ -2,6 +2,12 @@
 title: Miliony rukou
 obdobi: budovatelske
 zeme: polsko
+motivy: [prace, mladez, budoucnost, radost, priroda]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Milióny rukou s jedním srdcem kladou základy nového lidového státu."
 music: Edward Olearczyk
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

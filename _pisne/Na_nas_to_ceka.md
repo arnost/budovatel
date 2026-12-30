@@ -2,6 +2,12 @@
 title: Na nás to čeká
 obdobi: budovatelske
 zeme: cesko
+motivy: [budoucnost, vlast, deti]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Děti sní o letech na Měsíc a ke hvězdám, ale nejdřív chtějí poznat rodnou zemi."
 music: J. Boháč
 text:  Erich Sojka
 ---

@@ -2,6 +2,12 @@
 title: Milion
 obdobi: budovatelske
 zeme: cesko
+motivy: [radost, priroda]
+hlavni_motiv: radost
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Hmyzí orchestr ukazuje, že i milion hráčů zahraje spolu, když najdou správný tón."
 wikipedie: "Hudba z Marsu"
 music: Jiří Sternwald
 text:

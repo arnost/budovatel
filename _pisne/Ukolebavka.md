@@ -2,6 +2,13 @@
 title: Ukolébavka
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, armada, priroda, nepritel]
+hlavni_motiv: deti
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Matka uspává pionýrku, vojáci bdí a hrozí každému, kdo sáhne na děti."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: N4yzTAp4IvE

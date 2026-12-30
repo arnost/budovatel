@@ -2,6 +2,12 @@
 title: Vpřed
 obdobi: budovatelske
 zeme: nemecko
+motivy: [budoucnost, priroda]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Jdeme odhodlaně vpřed k zítřkům, noc a mlha ustoupí úsvitu."
 music: H. Koch
 text: W. Dehmel
 preklad: F. Petřík

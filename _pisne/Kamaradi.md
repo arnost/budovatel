@@ -2,6 +2,13 @@
 title: Kamarádi
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, bida, budoucnost, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste, kapitaliste]
+obraz: "Po pádu fašismu patří svět mládí, které spěchá k pokroku."
 youtube: EXnPkZk70ps
 ---
      

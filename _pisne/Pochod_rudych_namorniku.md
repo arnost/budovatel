@@ -2,6 +2,13 @@
 title: Pochod rudých námořníků
 obdobi: mezivalecne
 zeme: nemecko
+motivy: [revoluce, boj, solidarita, nepritel, bida]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Rudí námořníci nesou revoluci od lodi k lodi a čekají na tisíce Potěmkinů."
 youtube: gk6FybD2mVo
 ---
 

@@ -2,6 +2,12 @@
 title: Dobrý den
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, radost, zena, vesnice]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Vojáci z kasáren vesele zdraví maminky, dělníky, otce i milé."
 music: Ludvík Podéšť
 text:  Rudolf Franz
 youtube: uuaQJthbpx4

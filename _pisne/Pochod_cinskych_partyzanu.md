@@ -2,6 +2,12 @@
 title: Pochod čínských partyzánů
 obdobi: mezivalecne
 zeme: cina
+motivy: [boj, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Písně svobody zvedají lid celé země do partyzánského boje proti nepříteli."
 preklad: Václav Sýkora
 ---
 

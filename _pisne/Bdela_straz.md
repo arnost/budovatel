@@ -2,6 +2,12 @@
 title: Bdělá stráž
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, sssr, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Pohraniční stráž republiky s Rudou armádou výhružně odráží každého útočníka."
 music: Václav Dobiáš
 text: František Halas
 ---

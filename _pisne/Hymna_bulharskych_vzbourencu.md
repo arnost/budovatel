@@ -2,6 +2,13 @@
 title: Hymna bulharských vzbouřenců
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [boj, vlast, revoluce]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Botev]
+obraz: "Bulharský lid probuzený Botevovou písní se chápe zbraní."
 music: Ljubomir Pipkov
 text: K. Kjuljakov
 preklad: Kamil Bednář

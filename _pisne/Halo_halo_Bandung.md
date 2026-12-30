@@ -2,6 +2,12 @@
 title: Halo, halo, Bandung
 obdobi: budovatelske
 zeme: indonesie
+motivy: [boj, vlast]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Bojovník po letech v dálce postupuje k hořícímu městu Bandung."
 preklad: M. Kubr
 ---
 

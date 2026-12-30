@@ -2,6 +2,12 @@
 title: Pionýrská pochodová
 obdobi: budovatelske
 zeme: sssr
+motivy: [deti, mladez, radost, vlast]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Pionýři a dospělí zpívají ve vlacích jedoucích napříč zemí na prázdniny."
 music: Michail Starokadomskij
 text: Sergej Michalkov
 preklad: Ludvík Kundera

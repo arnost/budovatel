@@ -2,6 +2,11 @@
 title: Zdravíme vítězství
 obdobi: budovatelske
 zeme: cina
+motivy: []
+mluvci: my
+vyzva: false
+cas: []
+obraz: "Jen nesrozumitelný přepis čínského textu, obsah znám pouze z poznámky."
 ---
 
 *Čínská bojová píseň.*

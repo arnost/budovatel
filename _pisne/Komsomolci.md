@@ -2,6 +2,13 @@
 title: Komsomolci
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, prace, vudce, strana, vlast, boj]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Komsomolci houževnatě jdou do práce jako do boje."
 music: Arkadij Ostrovskij
 text: Lev Ošanin
 preklad: L. Kubišta

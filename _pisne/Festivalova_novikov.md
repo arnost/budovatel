@@ -2,6 +2,13 @@
 title: Festivalová
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, mladez, solidarita, boj, vlast, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Mládež různých zemí se zavazuje bojovat za mír proti požáru války."
 music: Anatolij Novikov
 text: Vladimir Charitonov
 preklad: Kamil Bednář

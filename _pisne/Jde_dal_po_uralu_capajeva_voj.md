@@ -2,6 +2,14 @@
 title: Jde dál po Uralu Čapajeva voj
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vudce, obet, revoluce]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost]
+nepritel: [cari_a_slechta]
+vzory: [Čapajev]
+obraz: "Čapajevův oddíl táhne Uralem a rozhání junkery."
 youtube: grkIbBE5zRE
 ---
 

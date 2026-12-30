@@ -2,6 +2,12 @@
 title: Náš cieľ
 obdobi: budovatelske
 zeme: slovensko
+motivy: [mladez, prace]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Mladí jdou budovat Trať mládeže a provolávají slávu pětiletce."
 ---
 
 Náš cieľ je dnes trať mládeže,  

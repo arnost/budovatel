@@ -2,6 +2,12 @@
 title: Píšou mi psaní
 obdobi: delnicke
 zeme: cesko
+motivy: [armada]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Rezervista a anarchista dostane povolávací rozkaz a rukuje se zpěvem i kletbou."
 text: Fráňa Šrámek
 youtube: rnc8XIGvjw4
 ---

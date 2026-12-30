@@ -2,6 +2,12 @@
 title: Píseň frontového šoféra
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, armada, prace]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost]
+obraz: "Frontoví šoféři vedou vozy pod bombami a minovými poli na západ."
 music: B. Mokrousov
 text:
   - B. Laskin

@@ -2,6 +2,13 @@
 title: Slunce vstává nad Táborem
 obdobi: obrozeni
 zeme: cesko
+motivy: [revoluce, vudce, boj, armada]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost]
+vzory: [Žižka]
+obraz: "Táborité za úsvitu oslavují Žižku a prosí ho, aby je vedl proti nepříteli."
 text: Josef Bojislav Pichl
 ---
 

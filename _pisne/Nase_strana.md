@@ -2,6 +2,13 @@
 title: Naše strana
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [strana, vudce, mir, prace, budoucnost]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin, Dimitrov]
+obraz: "Oslava strany, která vede lid ve stalinském duchu k lepší budoucnosti."
 music: Georgi Zlatev-Čerkin
 text: K. Maslarski
 preklad: Kamil Bednář

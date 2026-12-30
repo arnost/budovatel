@@ -2,6 +2,13 @@
 title: Svět patří nám
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prace, mir, budoucnost, nepritel]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Optimisté berou svět do svých rukou a zvou ostatní do práce."
 wikipedie: "Rub a líc (divadelní hra)"
 music: Jaroslav Ježek
 text:

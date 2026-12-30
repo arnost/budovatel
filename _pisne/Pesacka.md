@@ -2,6 +2,12 @@
 title: Pěšácká
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, radost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Pěšáci se samopaly s písní pochodují přes hory, sníh i mráz."
 music: Miloš Sedmidubský
 text: Miloš Sedmidubský
 ---

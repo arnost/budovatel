@@ -2,6 +2,13 @@
 title: Pochod fyskulturníků
 obdobi: mezivalecne
 zeme: cesko
+motivy: [mladez, solidarita, bida, revoluce, boj, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Rudí sportovci z továren a polí se řadí k poslední bitvě se starým světem."
 text: El-Car
 ---
 

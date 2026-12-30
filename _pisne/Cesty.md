@@ -2,6 +2,12 @@
 title: Cesty
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, obet, armada, zena, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost]
+obraz: "Vojáci pochodují válečnými cestami stepí a vzpomíná na ně čekající matka."
 music: Anatolij Novikov
 text: Lev Ošanin
 preklad: L. Kubišta

@@ -2,6 +2,12 @@
 title: Jde Frantík kolem zahrádky
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, prumysl, mladez, radost]
+hlavni_motiv: laska
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Mladý Frantík miluje dívku i svou frézu a nedokáže žít bez nich."
 music:  Ludvík Podéšť
 text: Jaroslav Dietl
 youtube: WY96qeteLN4

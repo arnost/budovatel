@@ -2,6 +2,14 @@
 title: Pochod Leninské výzvy
 obdobi: mezivalecne
 zeme: cesko
+motivy: [revoluce, boj, nepritel, bida]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Lenin]
+obraz: "Dělníci přísahají na Leninovu výzvu svrhnout kapitál a otroctví bídy."
 youtube: nIfaWm3KTP4
 ---
 

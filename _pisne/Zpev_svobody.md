@@ -2,6 +2,12 @@
 title: Zpěv svobody
 obdobi: budovatelske
 zeme: cesko
+motivy: [revoluce, prumysl, vesnice, bida, budoucnost, svatek, obet, deti]
+hlavni_motiv: revoluce
+mluvci: ja
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Mladá svoboda sama mluví jako strom vyrostlý z bídy, most do budoucnosti."
 music: Jan Seidel
 text: Josef Hora
 youtube: GzSKf1x1JuA

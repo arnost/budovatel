@@ -2,6 +2,13 @@
 title: Jen dál (Příroda nám káže)
 obdobi: mezivalecne
 zeme: cesko
+motivy: [bida, revoluce, budoucnost]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Píseň bídy hrozí sobcům a volá po světě bez pánů a otroků."
 text: Josef Boleslav Pecka
 ---
 

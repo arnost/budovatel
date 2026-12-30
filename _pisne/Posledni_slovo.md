@@ -2,6 +2,12 @@
 title: Poslední slovo
 obdobi: budovatelske
 zeme: korea
+motivy: [obet, vudce, bida]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Národ se loučí s mrtvým hrdinou, který mu rozbil pouta."
 music: Kim Sun-Nam
 text: Lim-Hua
 preklad: Josef Urban

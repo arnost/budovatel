@@ -2,6 +2,13 @@
 title: Píseň mládeže
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, mir, solidarita, vudce, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Mládež všech národů s jednou písní přísahá, že válka nebude."
 music: Isaak Dunajevskij
 text: Michail Matusovskij
 preklad:

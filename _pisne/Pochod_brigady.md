@@ -2,6 +2,12 @@
 title: Pochod brigády
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prace, prumysl]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Výzva všem vstoupit do pracovních brigád v továrnách a být vždy první."
 music: Endre Szervánszky
 text: Tibor Méray
 preklad: Josef Urban

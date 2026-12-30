@@ -2,6 +2,12 @@
 title: Tankista Vasja
 obdobi: budovatelske
 zeme: polsko
+motivy: [solidarita, boj, prace, prumysl, sssr]
+hlavni_motiv: solidarita
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Polský horník a sovětský tankista Vasja, bratři z fronty, nyní soutěží v dolech."
 music: T. Ratkowski
 text: Robert Stiller
 preklad: Erich Sojka

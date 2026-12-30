@@ -2,6 +2,13 @@
 title: Pod prapory
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, revoluce, vlast, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Žižka]
+obraz: "Vojenské šiky pod prapory republiky se hlásí k husitskému odkazu Tábora a Žižky."
 music: Václav Dobiáš
 text: František Halas
 ---

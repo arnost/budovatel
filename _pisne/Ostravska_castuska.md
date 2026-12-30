@@ -2,6 +2,14 @@
 title: Ostravská častuška
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, vudce, strana, mladez, sssr, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [imperialiste]
+vzory: [Gottwald, Stalin]
+obraz: "Ostravští havíři po Gottwaldově dopise slibují těžit uhlí jako na Donbasu."
 music: Ivan Růžička
 text: Erich Sojka
 youtube: gWzeOrgqpho

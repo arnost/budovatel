@@ -2,6 +2,12 @@
 title: Na barykady
 obdobi: delnicke
 zeme: polsko
+motivy: [revoluce, boj, prace]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+obraz: "Dělný lid je vyzýván, aby kul zbraně a vyšel na barikády pod rudou vlajkou."
 preklad: Anna Hostomská
 youtube: bTDgUSeSfv4
 ---

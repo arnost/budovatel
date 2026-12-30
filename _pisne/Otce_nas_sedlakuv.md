@@ -2,6 +2,13 @@
 title: Otče náš sedlákův
 obdobi: selske
 zeme: cesko
+motivy: [bida, vesnice, nepritel]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Utýraní nevolníci v parodii Otčenáše prosí císaře o ochranu před karabáčníky."
 ---
 
 *aneb Volání k císařské milosti o zbavení robot a ouzkosti*

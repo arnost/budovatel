@@ -2,6 +2,13 @@
 title: Partyzánská
 obdobi: mezivalecne
 zeme: polsko
+motivy: [boj, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost]
+nepritel: [fasiste]
+obraz: "Partyzáni v noci přepadnou fašistická kasárna a získají zbraně."
 preklad: Erich Sojka
 ---
 

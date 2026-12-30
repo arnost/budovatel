@@ -2,6 +2,12 @@
 title: Voják úderník
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, prace, prumysl]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Úderník Jenda se bojí vojny, ale pochopí, že voják a úderník patří k sobě."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: J3cEF7UwUrM

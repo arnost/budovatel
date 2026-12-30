@@ -2,6 +2,12 @@
 title: Protože máme komunistickou stranu
 obdobi: budovatelske
 zeme: cina
+motivy: [strana, budoucnost]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Komunistická strana jako světlo vede šťastný lid do budoucnosti."
 preklad: Václav Sýkora
 ---
 

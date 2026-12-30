@@ -2,6 +2,12 @@
 title: Daleko, daleko
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, armada, vlast, priroda, zena]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Pohraničník na hlídce vzpomíná na milou a chrání její klid i rodnou zem."
 music: G. Nosov
 text: A. Čurkin
 preklad: Jelena Holečková

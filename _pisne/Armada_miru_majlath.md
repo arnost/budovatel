@@ -2,6 +2,12 @@
 title: Armáda míru
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prace, prumysl, vesnice, mir, armada]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Kováři, horníci a rolníci jsou armádou míru, jejich zbraní je práce."
 music: Júlia Majláth
 text: Sándor Szabó
 preklad: L. Kubišta

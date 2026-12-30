@@ -2,6 +2,12 @@
 title: Píseň krumpáčů
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, budoucnost, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Průkopníci s krumpáči bourají starý svět a budují blahobyt."
 music: Jaroslav Vaďura
 text: Jaroslav Rouček
 ---

@@ -2,6 +2,12 @@
 title: Do práce již
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prace, prumysl, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid spěchá do továren zvyšovat výrobu v zemi, kde vládne dělný lid."
 music: István Raics
 text: Ferenc Szabó
 preklad: Josef Urban

@@ -2,6 +2,13 @@
 title: Píseň o ústavě
 obdobi: budovatelske
 zeme: albanie
+motivy: [vlast, boj, vudce, strana, vesnice, prumysl, budoucnost, bida, mir]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Hodža]
+obraz: "Ústava zrozená z osvobozovacího boje střeží budování země a mírové zítřky."
 music: Kostandin Trako
 text: Andrea Varfi
 preklad: Kamil Bednář

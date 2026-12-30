@@ -2,6 +2,12 @@
 title: Letci
 obdobi: budovatelske
 zeme: sssr
+motivy: [svatek, revoluce, radost]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Průvod k výročí Října mává letcům a pouští do nebe balónky."
 music: A. Alexandrov
 text: Olga Vysotská
 preklad: Ludvík Kundera

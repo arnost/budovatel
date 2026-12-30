@@ -2,6 +2,12 @@
 title: Hraničářská
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, obet, laska, zena, priroda]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Hraničář padl na hranici a milá doma pláče."
 ---
 
 Lesy šumí smutnou píseň, bouře stromy vyvrací  

@@ -2,6 +2,14 @@
 title: Zpěv svornosti
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [solidarita, vesnice, prace, mir, vudce, bida, armada, nepritel]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Stalin]
+obraz: "Dělníci a rolníci žijí svorně a se Stalinem bdí proti boháčům."
 music: Al. Manole
 text: Maria Ranteş
 preklad: L. Kubišta

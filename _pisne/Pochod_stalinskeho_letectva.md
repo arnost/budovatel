@@ -2,6 +2,13 @@
 title: Pochod stalinského letectva
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, vudce, sssr, mir, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Sovětští letci střeží nebe a jsou připraveni, kdykoli je Stalin zavolá."
 music: P. Akulenko
 text: Sergej Alymov
 preklad: J. Sládek

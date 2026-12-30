@@ -2,6 +2,12 @@
 title: Pozdrav Číně
 obdobi: budovatelske
 zeme: sssr
+motivy: [solidarita, sssr, vesnice, revoluce, mir, bida]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Kolchozníci přijímají zprávu o osvobozené Číně a posílají jí pozdrav stíhačkou."
 music: Arkadij Ostrovskij
 text: Alexandr Žarov
 preklad: M. Kubr

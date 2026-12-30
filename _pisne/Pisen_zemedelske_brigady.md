@@ -2,6 +2,12 @@
 title: Píseň zemědělské brigády
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, prace, priroda, svatek, radost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Sekáči a traktory pracují na polích od jara po veselé dožínky."
 music: Josef Stanislav
 text: František Kubr
 ---

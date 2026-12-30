@@ -2,6 +2,12 @@
 title: Píseň jednoty
 obdobi: budovatelske
 zeme: nemecko
+motivy: [mir, solidarita, vlast, deti]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid přísahá na přátelství národů, jednotu Německa a mír pro spící děti."
 music: André Asriel
 text: Herbert Keller
 preklad: Erich Sojka

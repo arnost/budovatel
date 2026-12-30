@@ -2,6 +2,12 @@
 title: Tankistům
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, budoucnost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Tanky letí krajem, chrání lid a zvou kamarády do svých řad."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: h6P0dEpt1Cc

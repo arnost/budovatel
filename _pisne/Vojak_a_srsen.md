@@ -2,6 +2,13 @@
 title: Voják a sršeň
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, nepritel]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Dobrácký strážný zachrání sršně, který ho pak bodne, poučení o bdělosti."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: 94esBmggowY

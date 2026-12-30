@@ -2,6 +2,13 @@
 title: Pochod rudých sportovců
 obdobi: mezivalecne
 zeme: cesko
+motivy: [revoluce, boj, nepritel, bida, budoucnost]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Miliony dělnických sportovců pod rudým praporem smetou svět bídy a fašistické hordy."
 music: Vít Nejedlý
 text: Jan Dolina
 youtube: TxsWGaEiCTU

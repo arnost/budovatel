@@ -2,6 +2,14 @@
 title: Ruky preč od Kóreje
 obdobi: budovatelske
 zeme: slovensko
+motivy: [boj, zena, obet, solidarita, sssr, vudce, mir, nepritel, vesnice]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [imperialiste, kapitaliste]
+vzory: ["Kim Ir-sen", Stalin]
+obraz: "Po vraždě dívky v korejské vesnici se matka stává bojovnicí proti Li Syn-manovi."
 music: Miroslav Barvík
 text: Fero Citovský
 ---

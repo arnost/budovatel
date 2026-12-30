@@ -2,6 +2,14 @@
 title: Hej, Stalinovci!
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mir, budoucnost, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Stalinovci se vesele dávají do práce a odpovídají válečným plánům prací."
 music: Vladimír Sommer
 text: Miloslav Zachata
 ---

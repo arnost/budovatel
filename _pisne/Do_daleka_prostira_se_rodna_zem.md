@@ -2,6 +2,12 @@
 title: Do daleka prostírá se rodná zem
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, laska, vlast, vesnice, radost]
+hlavni_motiv: armada
+mluvci: dialog
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Pochodující vojáci odmítnou pozvání dívek, slíbí přijet po cvičení."
 music: L. Bakalov
 text: Jakov Švedov
 preklad: M. Kubr

@@ -2,6 +2,14 @@
 title: Soudruh Rákosi
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vudce, boj, vlast, mir, radost, vesnice, bida, nepritel]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+vzory: [Rákosi]
+obraz: "Maďarský lid zpívá písně o Rákosim, který ho sjednotil a vyhnal pány."
 music: Ferenc Szabó
 text: István Raics
 preklad: L. Kubišta

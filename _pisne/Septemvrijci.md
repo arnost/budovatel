@@ -2,6 +2,14 @@
 title: Septemvrijci
 obdobi: mezivalecne
 zeme: bulharsko
+motivy: [revoluce, boj, obet, prace, priroda, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [zradci]
+vzory: [Botev]
+obraz: "Botevova výzva zní plání a lid povstává k boji za svobodu a půdu."
 preklad: Josef Urban
 youtube: 7QfEvHffdS8
 ---

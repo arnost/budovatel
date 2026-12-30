@@ -2,6 +2,13 @@
 title: Šli na smrt
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [obet, boj, revoluce, radost, nepritel]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [fasiste]
+obraz: "Soudruzi z hořících vesnic jdou se zpěvem na smrt v boji proti fašistům."
 music: Paraškev Chadžijev
 text: B. Rajnov
 preklad: Kamil Bednář

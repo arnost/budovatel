@@ -2,6 +2,13 @@
 title: Píseň o Stalinovi
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vudce, radost, prace, mir, budoucnost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Pastýři, dívky i dělníci zpívají o Stalinovi, který vede národy ke štěstí."
 music: Anatol Vieru
 text: Mihu Dragomir
 preklad: M. Kubr

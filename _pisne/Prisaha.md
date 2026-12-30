@@ -2,6 +2,14 @@
 title: Přísaha
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, deti, prace, vudce, sssr, armada, nepritel, bida]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste, valecni_stvaci]
+vzory: [Gottwald]
+obraz: "Lid v krásné zemi bez hladu přísahá věrnost Gottwaldovi a učí se od sovětské armády."
 music: F. Říčka
 text: F. Dobeš
 ---

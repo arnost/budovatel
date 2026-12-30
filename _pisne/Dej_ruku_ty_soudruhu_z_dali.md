@@ -2,6 +2,13 @@
 title: Dej ruku, ty soudruhu z dáli
 obdobi: budovatelske
 zeme: sssr
+motivy: [solidarita, mir, mladez, prace, boj, nepritel]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Mládež světa si podává ruce ve svazku za mír."
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad:

@@ -2,6 +2,13 @@
 title: Armádě zdar
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, armada, prace, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Vojáci odhodlaně varují nepřítele a hájí mír i novou zemi."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: lr8jiTjUb_s

@@ -2,6 +2,13 @@
 title: Písnička o traktoru
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vesnice, prumysl, mir, nepritel, armada, priroda]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+obraz: "Domácí traktor z dílen pomáhá rolníkům sklidit hojnou úrodu, kterou závidí bankéři."
 music: Const. Palade
 text: V. M. Moldoveanu
 preklad: L. Kubišta

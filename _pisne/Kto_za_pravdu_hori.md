@@ -2,6 +2,12 @@
 title: Kto za pravdu horí
 obdobi: obrozeni
 zeme: slovensko
+motivy: [obet, boj, vlast, bida]
+hlavni_motiv: obet
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Básník slibuje slávu každému, kdo obětuje život za pravdu a svobodu."
 wikipedie: "Kdo za pravdu hoří"
 text: Karol Kuzmány
 youtube: MpDE7QLQW9Y

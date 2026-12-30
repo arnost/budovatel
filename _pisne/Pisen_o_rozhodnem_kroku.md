@@ -2,6 +2,13 @@
 title: Píseň o rozhodném kroku
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, radost, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Po pěti letech plánu pochodují soudruzi pevným krokem dál k cíli."
 music: Jan Seidel
 text: Jarmil Sekera
 youtube: Zll5Tpaj08k

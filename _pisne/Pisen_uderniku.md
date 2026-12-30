@@ -2,6 +2,13 @@
 title: Píseň úderníků
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mir, mladez, vlast, revoluce, vudce, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Úderníci zvou do svých řad a s Gottwaldem po Únoru budují lepší svět."
 music: František Šauer
 text: H. G. Ivan
 ---

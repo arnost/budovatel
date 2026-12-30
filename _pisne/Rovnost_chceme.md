@@ -2,6 +2,12 @@
 title: Rovnost chceme
 obdobi: obrozeni
 zeme: cesko
+motivy: [solidarita, mir, bida]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Volání po rovnosti a bratrství národů bez pánů, otroků a krvavých válek."
 youtube: vxS2Sk3GpaI
 ---
 

@@ -2,6 +2,13 @@
 title: V boj když táhl hrdina Čapajev
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vudce, obet, radost]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+vzory: [Čapajev]
+obraz: "Čapajev vede partyzány, jen osiřelý mladík touží padnout v jeho boji."
 ---
 
 V boj když táhl hrdina Čapájev,  

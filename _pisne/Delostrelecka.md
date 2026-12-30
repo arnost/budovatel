@@ -2,6 +2,13 @@
 title: Dělostřelecká
 obdobi: mezivalecne
 zeme: cesko
+motivy: [boj, armada, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Dělostřelci kryjí pěchotu a ničí německé tanky a letadla cestou na západ."
 music: Vít Nejedlý
 text: J. Mareš
 youtube: PcmdMZFNIP0

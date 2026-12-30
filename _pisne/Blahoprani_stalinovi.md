@@ -2,6 +2,13 @@
 title: Blahopřání Stalinovi
 obdobi: budovatelske
 zeme: albanie
+motivy: [vudce, vlast, priroda, boj, prace, sssr]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Albánci přirovnávají lásku ke Stalinovi k horám a moři a přejí mu dlouhý život."
 music: Kostandin Trako
 text: Kolë Jakova
 preklad: Kamil Bednář

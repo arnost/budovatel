@@ -2,6 +2,13 @@
 title: Borodino
 obdobi: obrozeni
 zeme: sssr
+motivy: [boj, armada, obet, vlast]
+hlavni_motiv: boj
+mluvci: dialog
+vyzva: false
+cas: [minulost]
+nepritel: [okupanti]
+obraz: "Starý voják vypráví o bitvě u Borodina a obraně Moskvy proti Francouzům."
 music: M. Jordanovskij
 text: Michail Lermontov
 preklad: Bohumil Mathesius

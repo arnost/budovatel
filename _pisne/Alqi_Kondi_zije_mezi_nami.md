@@ -2,6 +2,13 @@
 title: Alqi Kondi žije mezi námi
 obdobi: budovatelske
 zeme: albanie
+motivy: [obet, mladez]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: [Kondi]
+obraz: "Mládež truchlí nad padlým hrdinou, který v nich žije dál."
 music: Dhora Leka
 preklad: Kamil Bednář
 ---

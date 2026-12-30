@@ -2,6 +2,12 @@
 title: Všem, kdo Tě střeží
 obdobi: normalizacni
 zeme: cesko
+motivy: [armada, vlast]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Praha klidně spí díky těm, kdo v noci hlídají její spánek."
 music: Jaroslav Uhlíř
 text: Miroslav Černý
 youtube: e15quxRqFMs

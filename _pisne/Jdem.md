@@ -2,6 +2,12 @@
 title: Jdem!
 obdobi: mezivalecne
 zeme: polsko
+motivy: [boj, armada, laska, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Polská divize se loučí s dívkami a pochoduje domů k Varšavě."
 text: Leon Pasternak
 preklad: Erich Sojka
 ---

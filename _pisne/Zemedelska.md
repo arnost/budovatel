@@ -2,6 +2,12 @@
 title: Zemědělská
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, prace, bida, budoucnost, priroda]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Družstevníci společně obdělávají scelené lány a zvou váhavé mezi sebe."
 music: Jiří Pauer
 text: Jiří Pauer
 youtube: 3f1skfNGKME

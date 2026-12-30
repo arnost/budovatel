@@ -2,6 +2,12 @@
 title: Konjuh planinom
 obdobi: mezivalecne
 zeme: jugoslavie
+motivy: [boj, obet, priroda, prumysl]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+obraz: "Partyzáni pohřbívají padlého horníka v lesích hory, nad níž vlaje rudá vlajka."
 text: Miloš Popović Đurin
 youtube: FSf26kBPA2E
 ---

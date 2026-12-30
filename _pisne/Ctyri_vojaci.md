@@ -2,6 +2,12 @@
 title: Čtyři vojáci
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, armada, vesnice, radost]
+hlavni_motiv: laska
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+obraz: "Čtyři vojáci z brigády soupeří o družstevnici, vyhraje nejlepší střelec."
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

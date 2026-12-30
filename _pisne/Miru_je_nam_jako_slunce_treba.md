@@ -2,6 +2,14 @@
 title: Míru je nám jako slunce třeba
 obdobi: budovatelske
 zeme: madarsko
+motivy: [mir, prace, prumysl, sssr, vudce, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Stalin]
+obraz: "Lid vede s Sověty bitvu o mír a vyrábí traktory i děla."
 music: Pál Kadosa
 text: László Benjámin
 preklad: L. Kubišta

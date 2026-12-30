@@ -2,6 +2,14 @@
 title: Do boje za mír
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [mir, boj, solidarita, sssr, budoucnost, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Svaz svobodných zemí vede boj za mír a zmaří úklady paličů války."
 music: S. Obretenov
 preklad: Kamil Bednář
 ---

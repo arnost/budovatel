@@ -2,6 +2,12 @@
 title: Pionýrský šátek
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, obet, vlast, prace]
+hlavni_motiv: deti
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Pionýr je hrdý na rudý šátek, barvy krve dělníků prolité za svobodu."
 music: Alois Šebestík
 text: Jan Alda
 ---

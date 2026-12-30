@@ -2,6 +2,12 @@
 title: Hospodine, pomiluj ny
 obdobi: nejstarsi
 zeme: cesko
+motivy: [mir]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Prosba k Bohu o slitování, hojnost a mír v zemi."
 wikipedie: "Hospodine, pomiluj ny"
 youtube: uP0-XSESMpo
 ---

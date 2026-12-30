@@ -2,6 +2,13 @@
 title: Když ve zbrani zvedly se zástupy
 obdobi: obrozeni
 zeme: polsko
+motivy: [boj, bida, revoluce, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, budoucnost]
+nepritel: [cari_a_slechta, zradci]
+obraz: "Šlechta zradila povstání lidu proti carovi, lid jí slibuje odplatu."
 preklad: Erich Sojka
 ---
 

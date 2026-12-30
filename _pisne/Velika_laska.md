@@ -2,6 +2,13 @@
 title: Veliká láska
 obdobi: budovatelske
 zeme: sssr
+motivy: [vlast, priroda, boj, laska, zena, obet, nepritel]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [valecni_stvaci]
+obraz: "Voják vyznává lásku k rodné zemi, pro niž dá i život."
 music: Valentin Kručinin
 text: O. Fadějevová
 preklad: Milan Kundera

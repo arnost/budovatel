@@ -2,6 +2,12 @@
 title: Plachty vzhůru
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, budoucnost, radost, vlast]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mladí námořníci napínají plachty a plují bouří k břehům nové šťastné země."
 music: Václav Dobiáš
 text: Hynek Stuchlý
 ---

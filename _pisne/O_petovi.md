@@ -2,6 +2,12 @@
 title: O Péťovi
 obdobi: budovatelske
 zeme: sssr
+motivy: [deti, priroda, radost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Pionýři v táboře cvičí a plavou a zesměšňují líného Péťu."
 music: Dmitrij Kabalevskij
 text: N. Gal
 preklad: L. Kubišta

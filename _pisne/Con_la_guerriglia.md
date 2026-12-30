@@ -2,6 +2,12 @@
 title: Con la guerriglia
 obdobi: mezivalecne
 zeme: italie
+motivy: [boj, priroda]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Partyzáni v horském táboře se chystají k boji za svobodu Itálie."
 preklad: M. Kubr
 ---
 

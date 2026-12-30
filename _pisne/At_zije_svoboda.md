@@ -2,6 +2,13 @@
 title: Ať žije svoboda
 obdobi: obrozeni
 zeme: nemecko
+motivy: [boj, bida, radost, laska]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Oslava svobody jako zdroje štěstí a výzva ke svržení otroctví."
 music: Konradin Kreutzer
 text: August Heinrich Hoffmann von Fallersleben
 preklad: J. Sládek

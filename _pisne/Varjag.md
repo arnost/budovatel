@@ -2,6 +2,12 @@
 title: Varjag
 obdobi: delnicke
 zeme: sssr
+motivy: [obet, boj, armada, vlast]
+hlavni_motiv: obet
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Posádka křižníku Varjag se nevzdá a hyne s lodí v moři."
 wikipedie: "Varjag (píseň)"
 music: A. V. Alexandrov
 text:

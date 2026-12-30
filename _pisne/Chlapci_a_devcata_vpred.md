@@ -2,6 +2,12 @@
 title: Chlapci a děvčata, vpřed
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mladez, budoucnost, priroda]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mladí společně staví nový svět a ovládnou i přírodu."
 music: Alois Palouček
 text: Václav Čtvrtek
 ---

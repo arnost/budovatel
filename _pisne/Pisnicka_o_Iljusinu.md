@@ -2,6 +2,12 @@
 title: Písnička o Iljušinu
 obdobi: budovatelske
 zeme: polsko
+motivy: [armada, laska]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Letec a jeho letoun jsou jako dva bratři, kteří spolu vzdorují bouřím."
 music: Edward Olearczyk
 text: Robert Stiller
 preklad: Erich Sojka

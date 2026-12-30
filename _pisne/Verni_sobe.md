@@ -2,6 +2,12 @@
 title: Věrni sobě
 obdobi: budovatelske
 zeme: cesko
+motivy: [boj, vlast, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Lid jde v jednotě zúčtovat s nepřáteli a ubránit krásnou zem."
 music:
   - Hana Reinerová
   - Karel Reiner

@@ -2,6 +2,14 @@
 title: Mírová
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [mir, vudce, armada, prace, deti, zena, vlast, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Dělníci, rolníci i pionýři pod Stalinem chrání mír proti žhářům války."
 music: Nina Cassian
 text: Nina Cassian
 preklad: L. Kubišta

@@ -2,6 +2,12 @@
 title: Pochod hornických učňů
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, mladez, budoucnost]
+hlavni_motiv: prace
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mladý učeň se navzdory matčiným slzám stává horníkem a fárá pro republiku."
 music: Vítězslav Juřina
 text: Erich Sojka
 youtube: o75l1xxA5HY

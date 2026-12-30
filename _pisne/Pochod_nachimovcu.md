@@ -2,6 +2,13 @@
 title: Pochod Nachimovců
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, vlast, armada, vudce, mir, sssr]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin, Nachimov]
+obraz: "Mladí kadeti námořnictva zdraví krásnou vlast a pod vlajkou plují vpřed."
 music: Vasilij Solovjov-Sedoj
 text: N. Glejzarov
 youtube: 3nJU9wOSjWQ

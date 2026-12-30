@@ -2,6 +2,12 @@
 title: Občan republiky
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, obet, zena, deti]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Voják přísahá chránit republiku a položit za ni život."
 music: Karel Hába
 text: Zd. Vaňorná
 ---

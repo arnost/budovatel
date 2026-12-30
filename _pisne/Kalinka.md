@@ -2,6 +2,12 @@
 title: Kalinka
 obdobi: obrozeni
 zeme: sssr
+motivy: [laska, priroda]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Zpěvák touží spát v lese a ptá se krásné dívky, zda bude jeho ženou."
 wikipedie: "Kalinka"
 music: Ivan Larionov
 text: Ivan Larionov

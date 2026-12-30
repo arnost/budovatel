@@ -2,6 +2,13 @@
 title: Zahrádky, sádky
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, laska, obet, priroda, nepritel]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Raněný voják děkuje ošetřovatelce, jejíž něžná ruka ho v lazaretu vyléčila."
 music: Matvej Blantěr
 text: Michail Svetlov
 preklad: L. Kubišta

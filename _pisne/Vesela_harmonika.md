@@ -2,6 +2,12 @@
 title: Veselá harmonika
 obdobi: budovatelske
 zeme: sssr
+motivy: [radost, laska, armada, priroda]
+hlavni_motiv: radost
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Vousatý voják hraje na harmoniku a čeká na svou milou."
 music: Serafim Tulikov
 text: M. Lapirov
 preklad: L. Kubišta

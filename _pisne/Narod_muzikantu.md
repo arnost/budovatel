@@ -2,6 +2,13 @@
 title: Národ muzikantů
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, nepritel, radost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Lidová armáda žertem hrozí, že útočníkům zahraje ze samopalů a kulometů."
 music: Václav Dobiáš
 text:  František Halas
 youtube: YaxzsSHGshQ

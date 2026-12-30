@@ -2,6 +2,13 @@
 title: Orkán duje
 obdobi: budovatelske
 zeme: cina
+motivy: [boj, solidarita, bida, nepritel, budoucnost, vlast]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kolonialiste, okupanti]
+obraz: "Národy kolonií Asie povstávají v bouři a lámou okovy útočníků."
 music: Gü Si-Sien
 text: Ma Fong-Tou
 preklad: Kamil Bednář

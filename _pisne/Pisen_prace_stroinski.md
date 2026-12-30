@@ -2,6 +2,12 @@
 title: Píseň práce
 obdobi: budovatelske
 zeme: polsko
+motivy: [prace, prumysl, vesnice, bida, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Ve vesnicích i továrnách raší úroda práce a končí doba běd."
 music: E. Stroiński
 preklad: Erich Sojka
 ---

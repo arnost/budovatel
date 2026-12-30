@@ -2,6 +2,13 @@
 title: My jsme hoši
 obdobi: mezivalecne
 zeme: cesko
+motivy: [mladez, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Hoši z dělnické tělocvičné jednoty pochodují s heslem proti tyranům."
 text: V. Křemen
 ---
 

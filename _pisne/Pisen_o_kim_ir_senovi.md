@@ -2,6 +2,13 @@
 title: Píseň o Kim Ir-Senovi
 obdobi: budovatelske
 zeme: korea
+motivy: [vudce, boj, obet, vlast]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: ["Kim Ir-sen"]
+obraz: "Národ oslavuje bývalého partyzánského vůdce, který nyní bdí v čele vlasti."
 music: Kim Ven-Kjun
 text: Li Čan
 preklad: Josef Urban

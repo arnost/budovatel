@@ -2,6 +2,12 @@
 title: První máj
 obdobi: budovatelske
 zeme: sssr
+motivy: [svatek, deti, prace, radost]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Děti jdou s dospělými ve slunném prvomájovém průvodu pod praporem práce."
 music: Dmitrij Kabalevskij
 text: Olga Vysotská
 preklad: Ludvík Kundera

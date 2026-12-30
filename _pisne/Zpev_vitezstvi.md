@@ -2,6 +2,14 @@
 title: Zpěv vítězství
 obdobi: budovatelske
 zeme: madarsko
+motivy: [boj, solidarita, vudce, obet, mir, budoucnost, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Stalin]
+obraz: "Lid všech končin vstává k poslední bitvě a podporuje korejské vojáky."
 music: András Mihály
 text: István Raics
 preklad: L. Kubišta

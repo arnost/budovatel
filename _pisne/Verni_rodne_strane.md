@@ -2,6 +2,13 @@
 title: Věrni rodné straně
 obdobi: budovatelske
 zeme: madarsko
+motivy: [strana, nepritel, armada, deti, zena, solidarita, boj]
+hlavni_motiv: strana
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste, fasiste, zradci, valecni_stvaci]
+obraz: "Lid věrný straně slibuje smrt zrádcům, bankéřům a trockistům."
 music: Béla Tardos
 text: Béla Tardos
 preklad: L. Kubišta

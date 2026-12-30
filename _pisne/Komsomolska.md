@@ -2,6 +2,13 @@
 title: Komsomolská
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, boj, vlast, obet]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Mladogvardějci z Krasnodonu zvedají prostřílené rudé prapory a jdou do boje."
 music: J. Mejtus
 text:
   - A. Malyško

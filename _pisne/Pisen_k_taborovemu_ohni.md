@@ -2,6 +2,12 @@
 title: Píseň k táborovému ohni
 obdobi: mezivalecne
 zeme: cesko
+motivy: [zena, obet, boj, revoluce, prace, bida]
+hlavni_motiv: zena
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Stará matka šije synům vojenské kabáty, pak rudý prapor a modré haleny."
 music: E. F. Burian
 text: E. F. Burian
 ---

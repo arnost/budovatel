@@ -2,6 +2,12 @@
 title: Semkni se, mládeži!
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, mir, solidarita, boj, budoucnost, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Mládež všech ras se semyká v boji za trvalý mír."
 music: Valentin Kručinin
 text: Pavel German
 preklad: B. V. Kanar

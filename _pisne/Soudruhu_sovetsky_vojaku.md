@@ -2,6 +2,12 @@
 title: Soudruhu sovětský vojáku
 obdobi: normalizacni
 zeme: cesko
+motivy: [sssr, svatek, mir, armada]
+hlavni_motiv: sssr
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Sovětskému vojákovi se k výročí osvobození podává šeříkový květ a džbán."
 music: Pavel Brunát
 ---
 

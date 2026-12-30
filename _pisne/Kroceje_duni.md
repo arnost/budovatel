@@ -2,6 +2,13 @@
 title: Kročeje duní
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, mladez, radost, nepritel]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+nepritel: [zradci]
+obraz: "Vojáci pochodují městem a zpívají o obraně republiky."
 music: Miroslav Krejčí
 text: Zd. Vaňorná
 ---

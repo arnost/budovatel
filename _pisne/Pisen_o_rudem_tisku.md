@@ -2,6 +2,13 @@
 title: Píseň o rudém tisku
 obdobi: mezivalecne
 zeme: cesko
+motivy: [boj, bida, nepritel, budoucnost]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Rudý tisk jako štít provází dělníky v boji proti okovům kapitálu."
 music: Josef Stanislav
 text: Franta Němec
 ---

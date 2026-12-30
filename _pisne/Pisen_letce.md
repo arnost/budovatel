@@ -2,6 +2,12 @@
 title: Píseň letce
 obdobi: budovatelske
 zeme: sssr
+motivy: [priroda, radost]
+hlavni_motiv: radost
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Letec bez bázně proráží mráčky a touží letět ke hvězdám."
 music: Michail Jordanskij
 text: Vladimir Majakovskij
 preklad: Karel Tachovský

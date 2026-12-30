@@ -2,6 +2,13 @@
 title: Za jednotnou Čínu
 obdobi: budovatelske
 zeme: cina
+motivy: [boj, vlast, armada, bida, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti, valecni_stvaci]
+obraz: "Čínský lid drží stráž a jde do boje proti těm, kdo chtějí zemi zotročit."
 music: Džan Dičan
 text: Si Njan
 preklad: L. Kubišta

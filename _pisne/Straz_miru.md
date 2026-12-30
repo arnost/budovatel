@@ -2,6 +2,14 @@
 title: Stráž míru
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [mir, vlast, vudce, armada, budoucnost, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: [Dimitrov, Červenkov, Stalin]
+obraz: "Svobodný Balkán stojí na stráži míru pod vedením Dimitrova a Červenkova."
 music: Asen Karastojanov
 text: A. R. Ralin
 preklad: Kamil Bednář

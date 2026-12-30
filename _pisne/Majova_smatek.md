@@ -2,6 +2,12 @@
 title: Májová
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, mladez, radost, priroda, svatek, prace, budoucnost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Pionýři tančí na jarní louce a s písní pochodují budovat krásný svět."
 music: Miloš Smatek
 text: K. Baroch
 ---

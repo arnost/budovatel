@@ -2,6 +2,12 @@
 title: Soudruzi, vzhůru!
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [mladez, prumysl, prace, mir, budoucnost, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež volaná továrními halami jde s písní budovat a bránit mír."
 music: Sergin Niculescu
 text:
   - Nina Cassian

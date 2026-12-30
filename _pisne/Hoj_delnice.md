@@ -2,6 +2,13 @@
 title: Hoj, dělníče
 obdobi: delnicke
 zeme: cesko
+motivy: [radost, boj, solidarita]
+hlavni_motiv: radost
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta, zradci]
+obraz: "Dělník má zpívat svou píseň, která dává sílu a děsí tyrany."
 text: Běta K.
 ---
 

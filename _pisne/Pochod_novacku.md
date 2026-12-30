@@ -2,6 +2,13 @@
 title: Pochod nováčků
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, mir, zena, nepritel]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Nováček hrdě vzkazuje matce, že v kasárnách našel domov a jeho hvězda střeží mír."
 music: Endre Székely
 text: István Raics
 preklad: L. Kubišta

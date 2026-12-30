@@ -2,6 +2,12 @@
 title: Sportem k práci!
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, prumysl, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Zdravá mládež soutěží ve sportu i v práci a staví nový svět."
 music: Jan Kapr
 text: Jiří Kafka
 ---

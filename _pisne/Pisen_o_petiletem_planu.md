@@ -2,6 +2,14 @@
 title: Píseň o pětiletém plánu
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prace, prumysl, vesnice, sssr, vudce, solidarita, armada, deti, mladez, budoucnost, revoluce, nepritel]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kolonialiste]
+vzory: [Lenin]
+obraz: "Panorama sovětských továren, kolchozů a Rudé armády po splnění pětiletky, která burcuje svět."
 music: Alois Hába
 ---
 

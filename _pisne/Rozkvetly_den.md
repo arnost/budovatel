@@ -2,6 +2,12 @@
 title: Rozkvetlý den
 obdobi: budovatelske
 zeme: cesko
+motivy: [radost, priroda, budoucnost]
+hlavni_motiv: radost
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Každý den nabízí tisíc drobných krás, z nichž život rozkvétá."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: ziqK55Wbr34

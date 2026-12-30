@@ -2,6 +2,14 @@
 title: Leninův prapor
 obdobi: budovatelske
 zeme: cesko
+motivy: [revoluce, solidarita, mir, bida, budoucnost, vudce, prace, priroda, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Lenin, Stalin]
+obraz: "Proletáři pod Leninovým praporem přebírají vládu a staví svět bez bídy a válek."
 music: Jan Kapr
 text: Karel Michal Walló
 ---

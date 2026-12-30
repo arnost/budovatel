@@ -2,6 +2,13 @@
 title: Zpěv rolníků
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vesnice, prace, strana, solidarita, prumysl, radost, nepritel]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Ženci kosí lány bez mezí a vyměňují chléb za traktory od dělníků."
 music: R. Oschanitzky
 preklad: L. Kubišta
 ---

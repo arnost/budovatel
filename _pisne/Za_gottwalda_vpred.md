@@ -2,6 +2,13 @@
 title: Za Gottwalda vpřed!
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vudce, strana, vlast, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Armáda vzdává salvy vrchnímu veliteli Gottwaldovi a hlásí připravenost k boji."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: 9v7acHCE3bM

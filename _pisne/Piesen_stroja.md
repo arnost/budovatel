@@ -2,6 +2,13 @@
 title: Pieseň stroja
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prumysl, prace, nepritel, mladez]
+hlavni_motiv: prumysl
+mluvci: ja
+vyzva: true
+cas: [pritomnost]
+nepritel: [zradci]
+obraz: "Dělník u zpívajícího stroje bdí před zrádnou sabotáží."
 music: Alex. Dominik
 text: Aug. Petrik
 ---

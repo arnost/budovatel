@@ -2,6 +2,12 @@
 title: Pochod
 obdobi: budovatelske
 zeme: sssr
+motivy: [deti, radost, vlast, prace, boj]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Děti pochodují s veselou písní a chtějí pracovat i bojovat pro vlast."
 music: S. V. Kljačko
 text: Josef Urban
 ---

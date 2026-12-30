@@ -2,6 +2,14 @@
 title: Pochod Klementa Gottwalda
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, mir, prace, bida, budoucnost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste, valecni_stvaci]
+vzory: [Gottwald]
+obraz: "Hlas pracujících přehluší paláce a hrozby války a zve jít s Gottwaldem k zítřku."
 music: Gracián
 text: El-Car
 ---

@@ -2,6 +2,12 @@
 title: Komsomolská
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, boj, vlast, zena]
+hlavni_motiv: mladez
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mladí vojáci se loučí s matkami a odcházejí bránit vlast."
 music: Vasilij Solovjov-Sedoj
 text: Alexandr Galič
 preklad: Josef Urban

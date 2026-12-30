@@ -2,6 +2,13 @@
 title: Ne, ne, válka nebude!
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, nepritel, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Pracující masy odmítají nové válečné plány mocipánů."
 music: Václav Bláha
 text: Václav Bláha
 ---

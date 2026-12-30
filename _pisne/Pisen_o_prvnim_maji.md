@@ -2,6 +2,12 @@
 title: Píseň o Prvním máji
 obdobi: budovatelske
 zeme: cesko
+motivy: [svatek, prace, budoucnost, bida]
+hlavni_motiv: svatek
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Statisíce pracujících táhnou pod prapory prvomájovými ulicemi za svobodným světem."
 music: Fr. A. Kypta
 text: Karel Bradáč
 youtube: -Hr-_1nPg-U

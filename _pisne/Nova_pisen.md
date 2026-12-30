@@ -2,6 +2,13 @@
 title: Nová píseň
 obdobi: obrozeni
 zeme: cesko
+motivy: [revoluce, nepritel, bida, boj]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [cari_a_slechta, kapitaliste, okupanti]
+obraz: "Revoluční píseň vyzývá oběsit šlechtice, kněze, úředníky i německé vykořisťovatele."
 music: J. Vorel
 ---
 

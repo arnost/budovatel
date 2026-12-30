@@ -2,6 +2,14 @@
 title: Píseň o Ščorsovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, boj, obet, bida, priroda, nepritel]
+hlavni_motiv: vudce
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+nepritel: [okupanti]
+vzory: [Ščors]
+obraz: "Raněný rudý velitel vede oddíl chudých bojovníků podél řeky pod praporem."
 music: Matvej Blantěr
 text: Michail Golodnyj
 preklad: L. Kubišta

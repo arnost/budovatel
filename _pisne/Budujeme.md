@@ -2,6 +2,12 @@
 title: Budujeme
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, obet, vlast, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Dělníci si vyhrnují rukávy, protože teď pracují pro sebe a republiku."
 music: Václav Dobiáš
 text: František Halas
 youtube: fH8tpq9Cgik

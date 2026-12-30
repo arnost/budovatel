@@ -2,6 +2,12 @@
 title: Až půjdu na trávu
 obdobi: delnicke
 zeme: cesko
+motivy: [laska, zena, strana, revoluce]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Dívka nosí rudou stuhu, hrdá na milého socialistu, a vzdoruje matce."
 youtube: 3Mss4LiAAdI
 ---
 

@@ -2,6 +2,13 @@
 title: Internacionála
 obdobi: delnicke
 zeme: mezinarodni
+motivy: [revoluce, bida, solidarita, strana, budoucnost, vesnice, boj]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Hladoví a utlačení povstávají k poslední bitvě za nový svět."
 wikipedie: "Internacionála (píseň)"
 music: Pierre Degeyter
 text: Eugène Pottier

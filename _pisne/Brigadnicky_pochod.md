@@ -2,6 +2,12 @@
 title: Brigádnický pochod
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prace, mladez, vesnice, radost, budoucnost, prumysl]
+hlavni_motiv: prace
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Píseň letí krajem a svolává mládež na brigády do vesnic."
 music: Endre Székely
 text: István Raics
 preklad: Josef Urban

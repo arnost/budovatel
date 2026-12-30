@@ -2,6 +2,12 @@
 title: Píseň o hrdinech dněprovské přepravy
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, armada, vlast]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+obraz: "Veterán vypráví mladým vojákům o odvážném přechodu Dněpru a obklíčení nepřítele."
 music: David Saliman-Vladimirov
 text: M. Lapirov
 preklad: Kamil Bednář

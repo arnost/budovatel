@@ -2,6 +2,13 @@
 title: Píseň práce
 obdobi: delnicke
 zeme: rakousko
+motivy: [prace, bida, boj, nepritel, budoucnost, radost]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Práce provází lidstvo od jeskyně k městům a nyní se zvedá proti kapitálu a tyranům."
 wikipedie: "Píseň práce"
 music: J. Scheu
 text:  J. Zapf

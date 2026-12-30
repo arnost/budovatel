@@ -2,6 +2,13 @@
 title: Stůjme na stráži
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, strana, mir, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [zradci]
+obraz: "Sbor stojí na bdělé stráži proti škůdcům a záškodníkům mírové země."
 music: Karel Reiner
 text: Jaroslav Pokorný
 ---

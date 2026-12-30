@@ -2,6 +2,14 @@
 title: Koreo vpřed!
 obdobi: budovatelske
 zeme: korea
+motivy: [boj, vlast, obet, vudce, budoucnost, armada, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: ["Kim Ir-sen"]
+obraz: "Korea přikrývá padlé rudými prapory a pod Kim Ir-senem jde zvítězit."
 preklad: Miroslav Kroh
 youtube: m7GIwbO_wgM
 ---

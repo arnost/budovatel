@@ -2,6 +2,12 @@
 title: Radost zemědělce
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, mir, radost]
+hlavni_motiv: vesnice
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Zemědělec se raduje ze zralé pšenice na poli, které je teď jeho."
 text: J. Hilčr
 ---
 

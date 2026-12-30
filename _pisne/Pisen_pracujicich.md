@@ -2,6 +2,13 @@
 title: Píseň pracujících
 obdobi: budovatelske
 zeme: nemecko
+motivy: [obet, boj, prace, mir, sssr, solidarita, nepritel]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste, valecni_stvaci]
+obraz: "Po letech pronásledování a boje ve Španělsku staví dělníci vlastní mírový stát."
 music: Hanns Eisler
 text: Stephan Hermlin
 preklad: Erich Sojka

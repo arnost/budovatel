@@ -2,6 +2,12 @@
 title: Mučedníkům národa
 obdobi: budovatelske
 zeme: albanie
+motivy: [obet, boj, bida, budoucnost]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Lid zdobí květinami hroby soudruhů, kteří položili život za svobodu."
 music: Dhora Leka
 text: Andrea Varfi
 preklad: Kamil Bednář

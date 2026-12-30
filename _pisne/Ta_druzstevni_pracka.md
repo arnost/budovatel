@@ -2,6 +2,12 @@
 title: Ta družstevní pračka
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, prace, zena, deti, solidarita]
+hlavni_motiv: vesnice
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Družstevní pračka pere pro školku a družstevnice posílají peníze do Koreje."
 music: G. Třísková
 ---
 Ta družstevní pračka dobře pere,  

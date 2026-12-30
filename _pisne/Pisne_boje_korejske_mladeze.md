@@ -2,6 +2,14 @@
 title: Písně boje korejské mládeže
 obdobi: budovatelske
 zeme: korea
+motivy: [obet, boj, mladez, vudce, vlast, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci]
+vzory: ["Kim Ir-sen"]
+obraz: "Korejská mládež se loučí s padlými, přísahá pomstu a oslavuje Kim Ir-sena."
 ---
 
 *Útlý sešitek obsahující písně plné bojů, krve, nadšení a Kim Ir-Sena. (Praha, 1950)*

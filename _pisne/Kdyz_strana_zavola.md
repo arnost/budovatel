@@ -2,6 +2,13 @@
 title: Když strana zavolá
 obdobi: budovatelske
 zeme: madarsko
+motivy: [strana, prace, mir, vesnice, prumysl, deti, vlast, nepritel]
+hlavni_motiv: strana
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [imperialiste, kapitaliste]
+obraz: "Komunisté jsou připraveni na stranické volání v práci i obraně proti Yankeeům."
 music: István Sárközy
 text: Olga Sárközy
 preklad: L. Kubišta

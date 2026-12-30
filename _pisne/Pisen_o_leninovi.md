@@ -2,6 +2,13 @@
 title: Píseň o Leninovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, prace, boj, budoucnost, sssr]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Lenin, Stalin]
+obraz: "Lenin spí u Kremlu, ale žije dál v práci lidu a ve Stalinově díle."
 music: V. Šafrannikov
 text:  K. Altajskij
 preklad: Jelena Holečková

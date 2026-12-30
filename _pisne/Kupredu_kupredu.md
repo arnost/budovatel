@@ -2,6 +2,13 @@
 title: Kupředu, kupředu!
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, boj, vlast, obet, nepritel, budoucnost, prace]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+obraz: "Lidová armáda zrozená z války pochoduje vpřed a stráží hranice vlasti."
 music: Jan Fadrhons
 text: B. Tyleček
 ---

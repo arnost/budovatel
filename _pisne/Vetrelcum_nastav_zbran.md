@@ -2,6 +2,13 @@
 title: Vetřelcům nastav zbraň
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [armada, boj, vlast, nepritel, bida]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [fasiste, okupanti]
+obraz: "Bulharští vojáci nastavují zbraně vetřelcům ze západu."
 music: S. Obretenov
 text: V. Krstev
 preklad: Kamil Bednář

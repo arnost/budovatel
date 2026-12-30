@@ -2,6 +2,12 @@
 title: Hornická píseň
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prumysl, bida, mladez, prace, budoucnost]
+hlavni_motiv: prumysl
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Nezaměstnaní horníci zpívají o bídě a těší se na znovuoživení dolů."
 music: Jaroslav Teklý
 text: Modrá
 ---

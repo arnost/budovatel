@@ -2,6 +2,13 @@
 title: Tak chmurně šuměl Brjanský les
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, priroda, nepritel]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+nepritel: [fasiste, okupanti]
+obraz: "Partyzáni se v šumícím Brjanském lese chystají k boji a porážejí Němce."
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: Jelena Holečková

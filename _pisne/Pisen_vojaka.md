@@ -2,6 +2,13 @@
 title: Píseň vojáka
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, strana, vlast, mir, priroda, sssr, nepritel]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste, okupanti]
+obraz: "Voják strany střeží krásnou rodnou zem s řekami a lipami před cizáky a buržousty."
 music: Vasile Popovici
 text: Radu Boureanu
 preklad: L. Kubišta

@@ -2,6 +2,12 @@
 title: Píseň o vlasti
 obdobi: budovatelske
 zeme: sssr
+motivy: [vlast, sssr, priroda]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Sovětská země je nejkrásnější matkou svých synů, kamkoli se vydají."
 music: Dmitrij Šostakovič
 text: Jevgenij Dolmatovskij
 preklad: Jelena Holečková

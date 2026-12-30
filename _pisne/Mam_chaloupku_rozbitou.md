@@ -2,6 +2,13 @@
 title: Mám chaloupku rozbitou
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, nepritel]
+hlavni_motiv: bida
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Dřoucí chudák v rozpadlé chalupě si posteskne nad líným bohatým fabrikantem."
 ---
 
 Mám chaloupku rozbitou,  

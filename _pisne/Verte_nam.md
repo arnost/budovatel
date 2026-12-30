@@ -2,6 +2,12 @@
 title: Věřte nám
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, budoucnost, bida, solidarita, boj]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Proletáři zvou všechny, aby pod rudou hvězdou stavěli lepší svět."
 music: Kreslich
 ---
 

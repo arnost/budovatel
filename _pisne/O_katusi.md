@@ -2,6 +2,13 @@
 title: O „Kaťuši“
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, armada, nepritel, sssr]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Ruské raketomety kaťuše na všech frontách smetají vojska a tanky nepřítele."
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Josef Urban

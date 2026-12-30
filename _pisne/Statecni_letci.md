@@ -2,6 +2,13 @@
 title: Stateční letci
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, vlast, sssr, prace, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Rumunští letci od soustruhu a pluhu chrání vlast po boku sovětských sokolů."
 music: Mircea Alexe
 text: C. Ghiban
 preklad: M. Kubr

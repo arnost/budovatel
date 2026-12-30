@@ -2,6 +2,12 @@
 title: Svorně k cíli
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, solidarita, boj, prace]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Děti jedné matky se svorně spojují k obraně ohrožené země."
 music: Jaromír Fiala
 ---
 

@@ -2,6 +2,13 @@
 title: Tam u Volhy, u řeky
 obdobi: budovatelske
 zeme: sssr
+motivy: [prace, prumysl, sssr, radost, budoucnost, vesnice]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Stachanov]
+obraz: "Brigády soutěží při stavbě volžských přehrad a turbín pro komunismus."
 music: Valentin Makarov
 text: J. Belinskij
 preklad: M. Kubr

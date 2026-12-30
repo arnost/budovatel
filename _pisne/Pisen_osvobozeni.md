@@ -2,6 +2,13 @@
 title: Píseň osvobození
 obdobi: budovatelske
 zeme: korea
+motivy: [boj, vlast]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Korejský lid je vyzván k závěrečnému boji, dělníci a rolníci si nedají vzít zemi."
 music: Kim Sun-Nam
 text: Lim-Hua
 preklad: Josef Urban

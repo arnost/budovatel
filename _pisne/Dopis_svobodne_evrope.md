@@ -2,6 +2,14 @@
 title: Dopis Svobodné Evropě
 obdobi: normalizacni
 zeme: cesko
+motivy: [nepritel, vlast, mir]
+hlavni_motiv: nepritel
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [zradci, imperialiste]
+vzory: [Minařík]
+obraz: "Výsměch emigrantům ze Svobodné Evropy a díky agentovi, který rádio prozradil."
 music: Bohuslav Myslík
 text:
   - Josef Laufer

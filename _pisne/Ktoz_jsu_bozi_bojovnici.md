@@ -2,6 +2,12 @@
 title: Ktož jsú boží bojovníci
 obdobi: nejstarsi
 zeme: cesko
+motivy: [boj, revoluce, obet]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+obraz: "Husitský chorál vyzývá boží bojovníky, aby se nebáli nepřátel a drželi šik."
 wikipedie: "Ktož jsú boží bojovníci"
 youtube: FhPy0TdNu9E
 ---

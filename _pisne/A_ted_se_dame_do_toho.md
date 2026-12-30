@@ -2,6 +2,12 @@
 title: A teď se dáme do toho
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, prace, bida, mladez, budoucnost]
+hlavni_motiv: prace
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mladík odkládá svatbu, nejdřív s milou zbourá staré a postaví nový svět."
 music: Saša Razov
 ---
 

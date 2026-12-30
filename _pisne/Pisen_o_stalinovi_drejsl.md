@@ -2,6 +2,13 @@
 title: Píseň o Stalinovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, mir, prumysl, prace, deti, boj, budoucnost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Stalinovo jméno zní v elektrárnách a práci a jednou o něm budou vyprávět pionýři."
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

@@ -2,6 +2,13 @@
 title: My jsme vojáci naší republiky
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, mir, revoluce, nepritel, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [zradci]
+obraz: "Vojáci z pracujících tříd stráží republiku a chtějí bojovat jako husité."
 music: F. Vojnar
 text: F. Vojnar
 ---

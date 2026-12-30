@@ -2,6 +2,13 @@
 title: My jsme proletáři
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, vesnice, nepritel, solidarita]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Chudí bídně živoří pod pány a dělníci žádají osmihodinovou práci a volební právo."
 ---
 
 My jsme proletáři, tichý jako pěna,  

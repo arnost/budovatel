@@ -2,6 +2,12 @@
 title: Jarní
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vesnice, priroda, prace, radost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Na jaře rolníci s traktory zpívajíce obdělávají pole podle plánu."
 music: Al. Manole
 text: G. Talaz
 preklad: L. Kubišta

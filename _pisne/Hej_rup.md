@@ -2,6 +2,12 @@
 title: Hej rup!
 obdobi: mezivalecne
 zeme: cesko
+motivy: [bida, prace, mladez, solidarita]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Nezaměstnaní v krizi spojují síly, aby si sami pomohli k práci."
 wikipedie: "Hej rup!"
 music: Jaroslav Ježek
 text:

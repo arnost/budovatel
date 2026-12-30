@@ -2,6 +2,13 @@
 title: Brigádnický pochod
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [mladez, prace, prumysl, vesnice, vudce, vlast, priroda]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+vzory: [Dimitrov]
+obraz: "Mládež spěchá na stavby a do dolů a dává sílu národu a Dimitrovovi."
 music: Asen Karastojanov
 text: Ivan Burin
 preklad: Vlastimil Školaudy

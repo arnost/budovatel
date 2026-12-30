@@ -2,6 +2,12 @@
 title: Pionýři, pionýři
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, laska, radost]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Pionýři plují na lodičkách po Dunaji a zpěvák vybírá mezi děvčaty."
 youtube: wVTYb86H938
 ---
 

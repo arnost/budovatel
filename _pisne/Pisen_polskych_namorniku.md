@@ -2,6 +2,12 @@
 title: Píseň polských námořníků
 obdobi: mezivalecne
 zeme: polsko
+motivy: [armada, vlast, obet]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Polští námořníci jsou odhodláni bránit moře a Štětín třeba za cenu života."
 preklad: Erich Sojka
 ---
 

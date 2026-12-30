@@ -2,6 +2,12 @@
 title: Píseň o Leninovi
 obdobi: budovatelske
 zeme: sssr
+motivy: [obet, vudce, priroda]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Krutý leden vzal světu milovaného druha, jehož památka kvete jako růže."
 music: Zara Leviná
 text: Taťjana Spendiarová
 preklad: Jelena Holečková

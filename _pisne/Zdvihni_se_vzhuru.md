@@ -2,6 +2,13 @@
 title: Zdvihni se vzhůru
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, boj, nepritel]
+hlavni_motiv: bida
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Utýraný lid je vyzýván, aby vstal a vzděláním a pravdou dobyl svá práva."
 text: Leopold Kochmann
 youtube: 87aO-QmlQ9Q
 ---

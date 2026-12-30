@@ -2,6 +2,12 @@
 title: Mládež táhne na Berlín
 obdobi: budovatelske
 zeme: nemecko
+motivy: [mladez, vlast, solidarita]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Mládež z celého Německa táhne na sraz do Berlína a sjednocuje zemi."
 music: André Asriel
 text: KuBa
 preklad: Erich Sojka

@@ -2,6 +2,14 @@
 title: Hej, slnko vychodí
 obdobi: budovatelske
 zeme: slovensko
+motivy: [revoluce, prace, mir, strana, vudce, solidarita, bida, budoucnost]
+hlavni_motiv: revoluce
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+vzory: [Lenin, Stalin]
+obraz: "Nastal nový čas, pracující svrhl pána a svět kráčí pod rudou zástavou."
 music: B. Urbanec
 text: B. Urbanec
 youtube: 43NOfx3tNY0

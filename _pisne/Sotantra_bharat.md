@@ -2,6 +2,12 @@
 title: Šotantra bhárat
 obdobi: mezivalecne
 zeme: indie
+motivy: [boj, vlast, bida, solidarita]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Lid Indie se spojuje a táhne přes hory a řeky do boje za volnost."
 preklad: M. Kubr
 ---
 

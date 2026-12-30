@@ -2,6 +2,12 @@
 title: Píseň továrny
 obdobi: budovatelske
 zeme: cesko
+motivy: [prumysl, prace, deti, budoucnost]
+hlavni_motiv: prumysl
+mluvci: dialog
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Dítě se ptá maminky, o čem zpívají stroje, a slyší o radosti z práce."
 music: Alois Šebestík
 text: O. Bárta
 ---

@@ -2,6 +2,12 @@
 title: Krasnyj partizan
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, obet, priroda, zena, vlast]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+obraz: "Žena vzpomíná na rudého partyzána, který padl ve stepi a leží v poli."
 preklad: Josef Urban
 youtube: f9JbMlVFBCw
 ---

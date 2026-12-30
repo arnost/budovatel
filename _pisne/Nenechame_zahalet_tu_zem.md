@@ -2,6 +2,12 @@
 title: Nenecháme zahálet tu zem
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, mladez, prace, vlast]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mladé brigády jdou s traktory osít úhory v pohraničí."
 music: Miloš Konvalinka
 text: Richard Böhnel
 ---

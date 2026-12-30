@@ -2,6 +2,13 @@
 title: Braňte mír
 obdobi: budovatelske
 zeme: cina
+motivy: [mir, boj, nepritel, sssr, vlast, budoucnost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci, imperialiste]
+obraz: "Lid volá po zničení paličů války a vybojování míru."
 music: Ša Hang
 text: Ša Hang
 preklad: Kamil Bednář

@@ -2,6 +2,13 @@
 title: Východ v rudé záři
 obdobi: mezivalecne
 zeme: cina
+motivy: [vudce, strana, vlast, prace]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: [Mao]
+obraz: "Mao Ce-tun vychází jako slunce a se stranou osvobozuje čínský lid."
 preklad: Václav Sýkora
 youtube: Is_t3EjGL9k
 ---

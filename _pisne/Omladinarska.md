@@ -2,6 +2,13 @@
 title: Omladinářská
 obdobi: delnicke
 zeme: cesko
+motivy: [mladez, nepritel, bida]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Omladina se nedá zastrašit lháři a tmáři a půjde vpřed."
 ---
 
 Vzhůru, bratři, spojme hlasy  

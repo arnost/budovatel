@@ -2,6 +2,12 @@
 title: Zítra se bude tančit všude
 obdobi: budovatelske
 zeme: cesko
+motivy: [radost, budoucnost, priroda, mir, mladez, laska]
+hlavni_motiv: radost
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Píseň a tanec se šíří světem, až rudé vlajky zavlají všude."
 wikipedie: "Zítra se bude tančit všude"
 music: Ludvík Podéšť
 text: Pavel Kohout

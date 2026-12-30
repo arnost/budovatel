@@ -2,6 +2,13 @@
 title: Písnička o Varšavě
 obdobi: budovatelske
 zeme: polsko
+motivy: [boj, nepritel, vlast, prace, obet]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [fasiste]
+obraz: "Chlapec brání hořící Varšavu a po osvobození ji s kladivem v ruce staví znovu."
 music: Alfred Gradstein
 text: Włodzimierz Słobodnik
 preklad: Erich Sojka

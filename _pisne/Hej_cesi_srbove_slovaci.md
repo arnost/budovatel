@@ -2,6 +2,14 @@
 title: Hej, Češi, Srbové, Slováci
 obdobi: obrozeni
 zeme: cesko
+motivy: [revoluce, boj, solidarita, nepritel]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta, zradci]
+vzory: [Kossuth]
+obraz: "Výzva Slovanům roku 1848 spojit se s Maďary proti rakouské vládě."
 ---
 
 *Zpívá se na nápěv písně [Ve jarmu, co tak dlouho hyne](/pisen.phtml/ve_jarmu_co_tak_dlouho_hyne).*

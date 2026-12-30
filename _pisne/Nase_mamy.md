@@ -2,6 +2,12 @@
 title: Naše mámy
 obdobi: budovatelske
 zeme: cesko
+motivy: [zena, deti, prace, vesnice, prumysl]
+hlavni_motiv: zena
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Děti vyjmenovávají práce maminek: traktoristka, zednice, pošťačka, soustružnice, průvodčí."
 music: Alois Šebestík
 text: Jiří V. Svoboda
 ---

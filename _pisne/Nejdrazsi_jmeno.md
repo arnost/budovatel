@@ -2,6 +2,12 @@
 title: Nejdražší jméno
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [vlast, zena, laska, budoucnost, armada]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Láska, matka a svoboda splývají v nejdražší jméno, vlast a lidovou republiku."
 music: Alexandr Rajčev
 text: V. Pančev
 preklad: Kamil Bednář

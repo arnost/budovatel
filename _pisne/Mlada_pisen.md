@@ -2,6 +2,12 @@
 title: Mladá píseň
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Mládež zve všechny mladé do svých rostoucích řad k společné práci."
 music: Jan Kapr
 text: Anna Hostomská
 ---

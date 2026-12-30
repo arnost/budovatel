@@ -2,6 +2,13 @@
 title: Píseň o Čkalovu
 obdobi: budovatelske
 zeme: sssr
+motivy: [vudce, armada, sssr, radost]
+hlavni_motiv: vudce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Čkalov]
+obraz: "Oslava odvážného letce, který přeletěl přes pól a zůstane vzorem navěky."
 music: David Saliman-Vladimirov
 text: D. Sedych
 preklad: J. Sládek

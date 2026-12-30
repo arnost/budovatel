@@ -2,6 +2,13 @@
 title: Byl jest v Kunštátě
 obdobi: selske
 zeme: cesko
+motivy: [revoluce]
+hlavni_motiv: revoluce
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+vzory: [Boček]
+obraz: "Pán Boček potrestá mnichy, kteří odepřeli pohřeb kacířskému rychtáři, a nakrmí je jeho masem."
 youtube: CH_X0hmrU8I
 ---
 

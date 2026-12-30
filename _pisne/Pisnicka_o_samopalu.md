@@ -2,6 +2,12 @@
 title: Písnička o samopalu
 obdobi: budovatelske
 zeme: polsko
+motivy: [boj, armada, prace, mir]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Bývalý voják staví nový svět a vzpomíná na samopal, který dál hlídá mír."
 music: Edward Olearczyk
 text: Tadeusz Urgacz
 preklad: Erich Sojka

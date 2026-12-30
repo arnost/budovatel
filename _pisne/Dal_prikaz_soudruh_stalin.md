@@ -2,6 +2,14 @@
 title: Dal příkaz soudruh Stalin
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, vudce, sssr, armada, nepritel]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+nepritel: [fasiste]
+vzory: [Stalin]
+obraz: "Na Stalinův rozkaz vyrazily ruské pluky vyhnat fašisty ze země."
 music: Michail Krasev
 text: Sergej Michalkov
 preklad: Ludvík Kundera

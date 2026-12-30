@@ -2,6 +2,13 @@
 title: Ay, Carmela
 obdobi: mezivalecne
 zeme: spanelsko
+motivy: [boj, armada, obet]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Republikánské vojsko v noci překračuje Ebro, raději padne než žít v poutech."
 preklad:
   - Jarmil Burghauser
   - M. Kubr

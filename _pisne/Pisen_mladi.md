@@ -2,6 +2,14 @@
 title: Píseň mládí
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, vlast, armada, sssr, vudce, prace, radost]
+hlavni_motiv: mladez
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Sovětská mládež pod stalinským sluncem pracuje, zpívá a je připravena bránit vlast."
 music: L. Bakalov
 text: Cezar Solodar
 preklad: Jelena Holečková

@@ -2,6 +2,13 @@
 title: Ami go home
 obdobi: budovatelske
 zeme: nemecko
+motivy: [mir, nepritel, vlast, boj, prace]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [imperialiste, valecni_stvaci]
+obraz: "Němci vyhánějí americké vojáky domů a žádají mír u Rýna."
 music: Hanns Eisler
 text: Ernst Busch
 preklad: M. Kubr

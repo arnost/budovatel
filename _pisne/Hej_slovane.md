@@ -2,6 +2,13 @@
 title: Hej, Slované
 obdobi: obrozeni
 zeme: slovensko
+motivy: [vlast, revoluce, bida, boj, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste, cari_a_slechta, zradci]
+obraz: "Slované hájí svou řeč a národ, pak proletáři hrozí pánům pomstou."
 wikipedie: "Hej, Slované"
 text: Samo Tomášik
 youtube: h1Pw7xekOcE

@@ -2,6 +2,13 @@
 title: Moskva
 obdobi: mezivalecne
 zeme: sssr
+motivy: [sssr, vlast, svatek, vudce, radost, deti, priroda, laska]
+hlavni_motiv: sssr
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Celodenní sváteční život Moskvy od rána u Kremlu po noční tanec."
 music:
   - Daniil Pokrass
   - Dmitrij Pokrass

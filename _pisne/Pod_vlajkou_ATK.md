@@ -2,6 +2,12 @@
 title: Pod vlajkou ATK
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, mir, vlast, radost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Sportovci z továren a polí slouží v armádním klubu a bojují za mír."
 music: Jan Kapr
 text: Jiří Kafka
 ---

@@ -2,6 +2,13 @@
 title: Na Stalinově třídě v Praze
 obdobi: budovatelske
 zeme: sssr
+motivy: [sssr, vudce, boj, radost]
+hlavni_motiv: sssr
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: [Stalin]
+obraz: "Pražská Stalinova třída připomíná sovětské tanky osvobození roku 1945."
 music: V. Bělyj
 text: G. Rublov
 preklad: Kamil Bednář

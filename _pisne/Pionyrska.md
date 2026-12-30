@@ -2,6 +2,13 @@
 title: Pionýrská
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, vlast, mir, vudce, prace, budoucnost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Lenin, Stalin]
+obraz: "Pionýři s rudými šátky se učí, pracují a chtějí bránit vlast a mír."
 music: Jiří Strniště
 text: Jan Trefulka
 ---

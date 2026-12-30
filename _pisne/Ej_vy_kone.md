@@ -2,6 +2,13 @@
 title: Ej, vy koně!
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, armada, nepritel, vlast]
+hlavni_motiv: boj
+mluvci: dialog
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [fasiste]
+obraz: "Starý kozák učí syna chránit koně, s nimiž porazili bělogvardějce i fašisty."
 music: R. Cheif
 text: S. Fogelson
 preklad: J. Sládek

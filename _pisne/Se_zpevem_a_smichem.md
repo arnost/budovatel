@@ -2,6 +2,12 @@
 title: Se zpěvem a smíchem
 obdobi: budovatelske
 zeme: cesko
+motivy: [radost, vlast, prace, boj, mir, bida, budoucnost]
+hlavni_motiv: radost
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Zpěv a smích zní krajem, kde lid pracuje a staví šťastnou zem."
 music: Josef Stanislav
 text: O. Rambousková
 youtube: YKwH__FDbJQ

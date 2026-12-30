@@ -2,6 +2,12 @@
 title: Stavíme nový svět
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mladez, budoucnost, mir]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež staví nový svět a zve ostatní do svých řad."
 music: Jiří Pauer
 text: Jiří Pauer
 youtube: Vh5Yibo5Bmc

@@ -2,6 +2,13 @@
 title: V boj za rodnou zem
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, vudce, vlast, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin, Vorošilov]
+obraz: "Stalinská jízdní divize se žene do boje za rodnou zem."
 music: Z. Kompanějec
 text: Lev Ošanin
 preklad: L. Kubišta

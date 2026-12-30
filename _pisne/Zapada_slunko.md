@@ -2,6 +2,13 @@
 title: Zapadá slunko
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, obet, boj, nepritel, bida]
+hlavni_motiv: revoluce
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci, kapitaliste]
+obraz: "Nad hrobem Komuny přísahá mstitel krvavou odvetu jejím vrahům."
 text: Norbert Zoula
 ---
 

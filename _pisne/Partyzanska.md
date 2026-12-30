@@ -2,6 +2,13 @@
 title: Partyzánská
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, revoluce, solidarita, nepritel]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+nepritel: [cari_a_slechta]
+obraz: "Hladový rudý partyzán ženě bílé divize od Uralu až k Tichému oceánu."
 youtube: 4UuFrpo4E2k
 ---
 

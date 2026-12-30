@@ -2,6 +2,13 @@
 title: Údernická
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, vesnice, vudce, vlast]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Karlova huť vyzývá všechny závody splnit pětiletku za čtyři roky."
 music: Miroslav Barvík
 text: Karel Michal Walló
 ---

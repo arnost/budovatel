@@ -2,6 +2,14 @@
 title: Píseň sjednocených stran
 obdobi: budovatelske
 zeme: polsko
+motivy: [strana, nepritel, prumysl, bida, mladez, vudce, budoucnost]
+hlavni_motiv: strana
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+vzory: [Lenin, Stalin]
+obraz: "Dělníci z hutí a dolů jdou se stranou proti kapitalismu k socialismu."
 music: Andrzej Panufnik
 text: Leopold Lewin
 preklad: Erich Sojka

@@ -2,6 +2,12 @@
 title: Brigádníci
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, vlast]
+hlavni_motiv: prace
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost]
+obraz: "Brigádníci pochodují po silnici budovat republiku."
 music: M. Hynková
 text: M. Chýlková
 ---

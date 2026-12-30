@@ -2,6 +2,12 @@
 title: Hymna prvního máje
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [svatek, radost, vlast, budoucnost, priroda, prace]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Svobodný lid slaví 1. máj a pochoduje k radostnějším dnům."
 music: Bojan Ikonomov
 text: P. Matejev
 preklad: Kamil Bednář

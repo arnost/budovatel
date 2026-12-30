@@ -2,6 +2,12 @@
 title: Na Lhoteckém panství
 obdobi: selske
 zeme: cesko
+motivy: [bida]
+hlavni_motiv: bida
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Čeledín na panství hladoví a chce odejít ze služby."
 ---
 
 Na Lhoteckém panství chleba nemají,  

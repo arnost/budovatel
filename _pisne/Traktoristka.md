@@ -2,6 +2,12 @@
 title: Traktoristka
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, vesnice, zena, priroda, prace]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Dívka pracuje na poli s traktorem a večer čeká na milého u továrny."
 music: Častuška
 text: M. Dušková
 ---

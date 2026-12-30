@@ -2,6 +2,13 @@
 title: Vzhůru, Francie
 obdobi: budovatelske
 zeme: francie
+motivy: [vlast, revoluce, mir, budoucnost, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci, kapitaliste]
+obraz: "Francouzský lid ve světle Komuny zpívá o svobodě a míru pro vlast."
 preklad: M. Kubr
 ---
 

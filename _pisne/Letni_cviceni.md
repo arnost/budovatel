@@ -2,6 +2,12 @@
 title: Letní cvičení
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Vojáci za každého počasí cvičí pochody, aby ochránili vlast práce."
 music: Béla Tardos
 text: Tibor Méray
 preklad: L. Kubišta

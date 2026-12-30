@@ -2,6 +2,13 @@
 title: Pochod dělnických sportovců
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, prumysl, nepritel, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Dělnická mládež spojuje práci u strojů se sportem a staví lepší svět."
 music: Jaroslav Hurt
 text: Jaroslav Toman
 ---

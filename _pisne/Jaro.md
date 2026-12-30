@@ -2,6 +2,12 @@
 title: Jaro
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [armada, priroda, deti, vlast]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Dítě se ptá vracejícího se čápa na otce, který střeží hranici."
 preklad: Kamil Bednář
 ---
 

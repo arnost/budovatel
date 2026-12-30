@@ -2,6 +2,12 @@
 title: Rozletěla se strojů kola
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prumysl, solidarita, mladez, boj, bida, budoucnost, prace, radost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Proletáři se spojují v kolektiv a mládež jde v čele boje za nový řád."
 ---
 
 1. Rozletěla se strojů kola  

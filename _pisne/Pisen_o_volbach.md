@@ -2,6 +2,12 @@
 title: Píseň o volbách
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [svatek, zena, deti, vlast, mir, budoucnost, radost]
+hlavni_motiv: vlast
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Matka s dítětem ve svátečním spěchá k volbám a dělníci jí přejí."
 music: G. Boldeanu
 text: C. Ghiban
 preklad: M. Kubr

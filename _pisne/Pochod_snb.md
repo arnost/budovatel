@@ -2,6 +2,12 @@
 title: Pochod SNB
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, vlast, obet, boj, priroda, radost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Mladý bezpečnostní útvar se vrací ze Slovenska a přísahá padlým druhům věrnost."
 youtube: mPjMvnNEKHo
 ---
 

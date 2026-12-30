@@ -2,6 +2,14 @@
 title: V Rusku velká bouře je
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, boj, zena, obet, solidarita, nepritel]
+hlavni_motiv: revoluce
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+vzory: [Bardinová, Zasuličová, Kovalskij]
+obraz: "Ruští nihilisté atentáty trestají carovy tyrany a chystají revoluci."
 youtube: am5KeFL5EJo
 ---
 

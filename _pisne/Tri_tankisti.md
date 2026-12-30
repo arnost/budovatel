@@ -2,6 +2,13 @@
 title: Tři tankisti
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, vlast, nepritel]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Tři tankisté bratři střeží hranici na Amuru a odrážejí samuraje."
 music:
   - Daniil Pokrass
   - Dmitrij Pokrass

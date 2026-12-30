@@ -2,6 +2,13 @@
 title: Jací jsou ti češi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, bida, nepritel]
+hlavni_motiv: vlast
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+obraz: "Nezdolní Češi oplácejí křivdy a páni už k nim nesmějí."
 music:  Jan Tausinger
 text: Miloš Povondra
 ---

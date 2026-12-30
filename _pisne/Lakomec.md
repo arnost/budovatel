@@ -2,6 +2,12 @@
 title: Lakomec
 obdobi: mezivalecne
 zeme: cesko
+motivy: [bida]
+hlavni_motiv: bida
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Lakomý špaček sní všechny třešně a ptáci ho posměšně nazvou vlastencem."
 music: Jan Urban
 text: Jan Hostáň
 ---

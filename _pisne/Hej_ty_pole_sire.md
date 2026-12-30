@@ -2,6 +2,12 @@
 title: Hej, ty pole širé
 obdobi: mezivalecne
 zeme: bulharsko
+motivy: [vlast, boj, priroda, bida]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Junák sestoupil z Balkánu a vede partyzány přinést zemi svobodu."
 preklad: Josef Urban
 youtube: IOSnbFTXcrQ
 ---

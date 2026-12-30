@@ -2,6 +2,13 @@
 title: Imamo Tita
 obdobi: budovatelske
 zeme: jugoslavie
+motivy: [vlast, vudce, armada, sssr, priroda, budoucnost]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Popović, Dapčević]
+obraz: "Partyzáni s Titem a sovětským spojencem prohlašují Istrii za svou."
 ---
 
 |: Imamo Tita, imamo armiju,  

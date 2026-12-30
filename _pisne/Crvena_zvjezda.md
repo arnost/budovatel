@@ -2,6 +2,12 @@
 title: Crvena zvjezda
 obdobi: mezivalecne
 zeme: jugoslavie
+motivy: [sssr, solidarita, boj]
+hlavni_motiv: sssr
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Rudá hvězda z Ruska září na čepicích partyzánů a ozařuje všechny Slovany."
 text: Vladimir Nazor
 youtube: tebQGMYR9MA
 ---

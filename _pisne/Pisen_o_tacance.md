@@ -2,6 +2,12 @@
 title: Píseň o „tačance“
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, armada, mladez]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Kulometná bryčka s mladým střelcem se řítí stepí a kosí nepřátele."
 music: Konstantin Listov
 text: Michail Ruděrman
 preklad: Josef Urban

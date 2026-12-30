@@ -2,6 +2,12 @@
 title: Píseň o bratrství
 obdobi: budovatelske
 zeme: polsko
+motivy: [solidarita, sssr, boj, radost]
+hlavni_motiv: solidarita
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Polský a sovětský bojovník si podávají ruce v bratrství zpečetěném společnou válkou."
 music: A. Klon
 text: R. Sadowski
 preklad: Erich Sojka

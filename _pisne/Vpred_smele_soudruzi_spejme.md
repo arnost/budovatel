@@ -2,6 +2,13 @@
 title: Vpřed směle soudruzi spějme
 obdobi: delnicke
 zeme: sssr
+motivy: [revoluce, boj, bida, solidarita, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [cari_a_slechta]
+obraz: "Dělníci jdou bratrsky do boje a svrhnou útlak, který je dlouho svíral."
 music: L. P. Radin
 text: Josef Urban
 youtube: K60k-ueAb4I

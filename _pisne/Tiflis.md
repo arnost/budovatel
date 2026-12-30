@@ -2,6 +2,14 @@
 title: Tiflis
 obdobi: budovatelske
 zeme: nemecko
+motivy: [revoluce, solidarita, vudce, prace, nepritel]
+hlavni_motiv: revoluce
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+nepritel: [kapitaliste]
+vzory: [Stalin, Marx]
+obraz: "Kniha Kapitál probouzí Tiflis i Petrohrad a dělnická kladiva zdraví kavkazského vůdce."
 music: Jean Kurt Forest
 text: Kuba
 preklad: Erich Sojka

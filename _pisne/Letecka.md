@@ -2,6 +2,12 @@
 title: Letecká
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, laska, radost]
+hlavni_motiv: laska
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Piloti v deštivé noci popíjejí, zpívají a loučí se s dívkami před odletem."
 music: Vasilij Solovjov-Sedoj
 text: S. Fogelson
 preklad: Josef Urban

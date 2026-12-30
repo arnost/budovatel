@@ -2,6 +2,12 @@
 title: Píseň jednoty
 obdobi: budovatelske
 zeme: polsko
+motivy: [solidarita, mir, prace, boj, bida, nepritel]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Jednota dělnické třídy pod rudým praporem zaručí mír a zničí bídu."
 music: Alfred Gradstein
 text: Stanisław Wygodzki
 preklad: Erich Sojka

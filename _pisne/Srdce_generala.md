@@ -2,6 +2,13 @@
 title: Srdce generála
 obdobi: budovatelske
 zeme: polsko
+motivy: [boj, obet, vudce, solidarita, prumysl, prace, armada]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+vzory: [Walter]
+obraz: "Srdce padlého generála Waltera žije dál ve Španělsku, Polsku i v soustruzích."
 music: Henryk Swolkień
 text: Robert Stiller
 preklad: Erich Sojka

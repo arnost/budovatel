@@ -2,6 +2,12 @@
 title: Sadaři šťastný
 obdobi: budovatelske
 zeme: nemecko
+motivy: [bida, prace, priroda, vesnice, prumysl, budoucnost]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Pracující ruka osvobozuje zemi od hladu a sadař sklízí vlastní úrodu."
 music: Jean Kurt Forest
 text: Kuba
 preklad: Erich Sojka

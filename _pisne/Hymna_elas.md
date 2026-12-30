@@ -2,6 +2,12 @@
 title: Hymna ELAS
 obdobi: mezivalecne
 zeme: recko
+motivy: [boj, vlast, priroda]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Řečtí partyzáni ELAS sestupují z hor bojovat za svobodu vlasti."
 music: Nikos Tsakonas
 text: Sofia Mavroidi-Papadaki
 preklad: Josef Urban

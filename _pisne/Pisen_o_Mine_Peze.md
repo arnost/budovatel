@@ -2,6 +2,13 @@
 title: Píseň o Mine Peze
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, obet, zena, nepritel]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti, zradci]
+obraz: "Matka volá po osvobození uvězněných dětí a padá zrádcovou kulkou."
 preklad: Kamil Bednář
 ---
 

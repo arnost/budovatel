@@ -2,6 +2,13 @@
 title: Vězeňská
 obdobi: delnicke
 zeme: cesko
+motivy: [bida, boj, revoluce, obet, budoucnost, nepritel]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Spoutaní vězni zpívají o vydírání kapitálem a o dni pomsty pod rudým praporem."
 youtube: 6XhYRi8WFp4
 ---
 

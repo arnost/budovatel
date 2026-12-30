@@ -2,6 +2,12 @@
 title: Svorně vpřed
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, solidarita, radost, vlast]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Tisíce lidí společně budují republiku a zvou každého, aby se přidal."
 music: Karel Hába
 ---
 

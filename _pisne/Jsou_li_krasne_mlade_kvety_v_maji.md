@@ -2,6 +2,12 @@
 title: Jsou-li krásné mladé květy v máji
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, priroda]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Mladík v máji tiše ťuká na okno dívky, po níž touží."
 music: B. Mokrousov
 text: Sergej Alymov
 preklad: Pavel Kohout

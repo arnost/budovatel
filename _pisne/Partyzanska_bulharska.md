@@ -2,6 +2,12 @@
 title: Partyzánská
 obdobi: mezivalecne
 zeme: bulharsko
+motivy: [boj, obet, zena]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+obraz: "Partyzán odchází mstít se nepříteli a matce přijde zpráva o jeho smrti."
 preklad: Kamil Bednář
 ---
 

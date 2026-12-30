@@ -2,6 +2,13 @@
 title: Hymn polskich partyzantów
 obdobi: mezivalecne
 zeme: polsko
+motivy: [boj, bida, obet, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Partyzáni ohlašují konec Hitlerových vítězství a den pomsty."
 ---
 
 Już kres nadchodzi naszego męczeństwa,  

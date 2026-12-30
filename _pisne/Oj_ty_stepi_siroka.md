@@ -2,6 +2,12 @@
 title: Oj, ty stepi široká
 obdobi: mezivalecne
 zeme: sssr
+motivy: [priroda, bida, vlast]
+hlavni_motiv: priroda
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Burláci táhnou lodě po Volze uprostřed široké stepi."
 preklad: L. Kubišta
 youtube: 7LQbxm11YTE
 ---

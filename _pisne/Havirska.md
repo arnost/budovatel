@@ -2,6 +2,13 @@
 title: Havířská
 obdobi: budovatelske
 zeme: cesko
+motivy: [prumysl, prace, bida, budoucnost, mir]
+hlavni_motiv: prumysl
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Horníci, kdysi vykořisťovaní, jsou nyní pány šachet a rubají světlo zítřků."
 music: Jiří Pauer
 text: Miloš Vacík
 ---

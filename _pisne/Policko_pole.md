@@ -2,6 +2,13 @@
 title: Políčko, pole
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, laska, vesnice, priroda]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+vzory: [Vorošilov]
+obraz: "Rudé vojsko táhne širým polem kolem kolchozů a dívky pláčí za milými."
 wikipedie: "Poljuško pole"
 music: Lev Knipper
 text: Viktor Gusev

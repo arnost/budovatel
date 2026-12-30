@@ -2,6 +2,12 @@
 title: Dopis vojákovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, armada, zena, vlast, priroda]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Dívka posílá pozdrav a lásku vojákům a milému na vojně."
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

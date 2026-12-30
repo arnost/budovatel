@@ -2,6 +2,13 @@
 title: Ať tyran má své pochopy
 obdobi: delnicke
 zeme: cesko
+motivy: [boj, revoluce, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Pronásledovaní revolucionáři pod rudým praporem slibují tyranovi pomstu a pád trůnu."
 ---
 
 Ať tyran má své pochopy,  

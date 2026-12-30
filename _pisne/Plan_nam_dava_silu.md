@@ -2,6 +2,13 @@
 title: Plán nám dává sílu
 obdobi: budovatelske
 zeme: nemecko
+motivy: [prace, nepritel, mir, solidarita, budoucnost, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Z válečných ruin se lid zvedá, odhání Kruppa a sílu čerpá z plánu."
 music: Paul Rahner
 text: P. Jurgen
 preklad: Erich Sojka

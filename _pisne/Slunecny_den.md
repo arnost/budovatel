@@ -2,6 +2,12 @@
 title: Slunečný den
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, priroda, mir, budoucnost, laska, radost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Slunce hladí zlátnoucí pole a večer vezou mladíci dívky na traktoru."
 music: Alois Palouček
 text: Jiří Horčička
 youtube: Cgwwq-BONt4

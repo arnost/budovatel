@@ -2,6 +2,12 @@
 title: Ivan
 obdobi: budovatelske
 zeme: cesko
+motivy: [priroda]
+hlavni_motiv: priroda
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Skřivánek ráno budí zívajícího Ivánka."
 music: Karel Konvalinka
 text: Karel Kalláb
 ---

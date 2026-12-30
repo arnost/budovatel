@@ -2,6 +2,12 @@
 title: Letecký kujavjak
 obdobi: budovatelske
 zeme: polsko
+motivy: [laska, vesnice]
+hlavni_motiv: laska
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Venkovská dívka touží po svém pilotovi a nedá na řeči okolí."
 music: S. Wysocki
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

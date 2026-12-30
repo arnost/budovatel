@@ -2,6 +2,13 @@
 title: Sportem k míru
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, mir, prace, radost, priroda, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Mladí jsou zváni ke sportu, který přátelí svět a slouží míru."
 music: Bohumil Mališka
 text: Jiří Kafka
 ---

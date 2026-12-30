@@ -2,6 +2,13 @@
 title: Pochod první úderné brigády
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, nepritel, obet, armada]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Partyzánská brigáda útočí přes hory a lesy a nese smrt fašismu."
 text: Mehmet Shehu
 preklad: Erich Sojka
 ---

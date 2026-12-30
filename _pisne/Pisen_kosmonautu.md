@@ -2,6 +2,12 @@
 title: Píseň kosmonautů
 obdobi: sedesata
 zeme: sssr
+motivy: [sssr, prace, deti, vlast]
+hlavni_motiv: sssr
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Sovětský kosmonaut shlíží z výšky na krásnou Zemi a rodnou Rus."
 music: Matvej Blantěr
 text:  J. Fuchs
 youtube: h8NRMtpJ1c0

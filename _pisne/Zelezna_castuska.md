@@ -2,6 +2,13 @@
 title: Železná častuška
 obdobi: budovatelske
 zeme: cesko
+motivy: [prumysl, mir, nepritel, sssr]
+hlavni_motiv: prumysl
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+obraz: "Nová vysoká pec chrlí železo a vysmívá se magnátům a BBC."
 music: Rudolf Kubín
 text: Erich Sojka
 ---

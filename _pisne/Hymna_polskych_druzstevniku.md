@@ -2,6 +2,13 @@
 title: Hymna polských družstevníků
 obdobi: mezivalecne
 zeme: polsko
+motivy: [vesnice, solidarita, prace, bida, budoucnost, laska]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Družstevníci nového státu budují bratrský svět bez pánů a otroků."
 music: Ludomir Rogowski
 text: Kazimierz Andrzej Czyżowski
 preklad: Erich Sojka

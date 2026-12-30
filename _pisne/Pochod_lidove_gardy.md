@@ -2,6 +2,13 @@
 title: Pochod lidové gardy
 obdobi: mezivalecne
 zeme: polsko
+motivy: [boj, bida]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Z vypálených vsí táhne lidová garda lesem k pomstě nad vrahem."
 music: Wanda Zieleńczyk
 text: Wanda Zieleńczyk
 preklad: Erich Sojka

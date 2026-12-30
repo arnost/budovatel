@@ -2,6 +2,14 @@
 title: Píseň o Sovětské armádě
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, sssr, boj, vudce, nepritel, mir, radost, vlast]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste]
+vzory: [Stalin]
+obraz: "Lid opěvuje vítěznou Sovětskou armádu od roku 1918 po Stalingrad a Berlín."
 music: A. V. Alexandrov
 text: O. Kolyčev
 preklad: H. Vrbová

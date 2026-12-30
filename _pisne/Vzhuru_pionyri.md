@@ -2,6 +2,13 @@
 title: Vzhůru pionýři
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, prace, vudce, budoucnost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Pionýři s rudými šátky pochodují s Gottwaldem a chystají se vystřídat úderníky."
 music: Jan Tausinger
 text: Miloš Povondra
 ---

@@ -2,6 +2,14 @@
 title: Setkání Buďonného s kozáky
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, vudce, vesnice, obet, radost, nepritel]
+hlavni_motiv: armada
+mluvci: dialog
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: [Buďonnyj]
+obraz: "Buďonnyj se setká s kozáky, kteří slibují pomstít zpustošené kolchozy."
 music: Vasilij Solovjov-Sedoj
 text: A. Čurkin
 preklad:

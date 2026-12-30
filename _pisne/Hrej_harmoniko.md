@@ -2,6 +2,13 @@
 title: Hrej, harmoniko
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, sssr, radost, mir, nepritel, priroda, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [fasiste, imperialiste, valecni_stvaci]
+obraz: "Sovětští vojáci zpívají veselou a vysmívají se Hitlerovi i atomovým bankéřům."
 music: Valentin Makarov
 text: Sergej Alymov
 preklad: L. Kubišta

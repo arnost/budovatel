@@ -2,6 +2,12 @@
 title: Pionýrská pochodová
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, mladez, budoucnost, mir, radost, priroda]
+hlavni_motiv: deti
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Pionýři s rudými šátky pochodují s písní k lepším zítřkům."
 music: S. Grossman
 text: B. Novotný
 ---

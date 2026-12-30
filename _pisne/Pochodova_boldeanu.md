@@ -2,6 +2,12 @@
 title: Pochodová
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, prumysl, vesnice, mir, radost, prace]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Vojáci pochodují kolem továren a polí a dělníci i rolníci je vítají."
 music: G. Boldeanu
 text: St. Gheorghiu
 preklad: L. Kubišta

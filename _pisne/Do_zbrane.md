@@ -2,6 +2,13 @@
 title: Do zbraně
 obdobi: mezivalecne
 zeme: recko
+motivy: [boj, priroda, vlast, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti, zradci]
+obraz: "Řecký národ povstává se zbraní proti okupantům a tyranům."
 ---
 
 Hřmí vrchol olympský, blesk blesky stíhá,  

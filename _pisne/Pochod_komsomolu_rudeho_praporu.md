@@ -2,6 +2,13 @@
 title: Pochod Komsomolu Rudého praporu
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, mir, strana, vudce, sssr, vlast, prace, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Komsomolci jako stráž míru zpívají o slunné vlasti a věrnosti straně a Stalinovi."
 music: Herman Žukovskyj
 text: Oleksa Juščenko
 preklad: Jelena Holečková

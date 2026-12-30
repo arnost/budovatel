@@ -2,6 +2,12 @@
 title: Hej, Ivane, hej
 obdobi: mezivalecne
 zeme: cesko
+motivy: [vesnice, prumysl, solidarita, budoucnost]
+hlavni_motiv: vesnice
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Rolníci místo koní zapřahají traktory od dělníků a společně orají step."
 music: Gracián
 text: El-Car
 ---

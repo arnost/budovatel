@@ -2,6 +2,12 @@
 title: Hrdinové lidu
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [revoluce, boj, svatek, bida, budoucnost, obet]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Synové revoluční epochy kráčejí přes moře krve k prvnímu svobodnému máji."
 music: M. Goleminov
 text: D. Poljanov
 preklad: Kamil Bednář

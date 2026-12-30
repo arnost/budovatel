@@ -2,6 +2,13 @@
 title: Veselá píseň
 obdobi: budovatelske
 zeme: madarsko
+motivy: [radost, prace, prumysl, vesnice, strana, nepritel, deti]
+hlavni_motiv: radost
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Píseň letí do polí a továren, kde se ztečí plní plán."
 music: Iván Patachich
 text: Olga Sárközy
 preklad: L. Kubišta

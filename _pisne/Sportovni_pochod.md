@@ -2,6 +2,12 @@
 title: Sportovní pochod
 obdobi: mezivalecne
 zeme: sssr
+motivy: [mladez, priroda, armada, vlast]
+hlavni_motiv: mladez
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Slunce, vítr a déšť otužují mládež, která cvičí k obraně hranic."
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: Josef Urban

@@ -2,6 +2,13 @@
 title: Píseň Stalinovi
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [vudce, prace, vesnice, prumysl, vlast, radost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin, Dimitrov]
+obraz: "Traktoristé a kovodělníci pod Balkánem zpívají o stalinském ránu a slibují věrnost."
 music: Asen Karastojanov
 text: Božidar Božilov
 preklad: Kamil Bednář

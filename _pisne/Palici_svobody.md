@@ -2,6 +2,13 @@
 title: Paliči svobody
 obdobi: budovatelske
 zeme: nemecko
+motivy: [boj, mir, obet, nepritel, solidarita]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [valecni_stvaci]
+obraz: "Proti zbrojícím žhářům války lid zvedá prapory padlých za svobodu a mír."
 music: Bert Augustin Dahmen
 text: Bert Augustin Dahmen
 preklad: Erich Sojka

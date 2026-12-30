@@ -2,6 +2,13 @@
 title: O mír neprosíme, mír dobudem
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [mir, nepritel, vlast, sssr, boj, solidarita]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci, okupanti]
+obraz: "Semknutí proletáři nebudou o mír prosit, ale vybojují ho proti válečným žhářům."
 music: Petre Filimon
 text: Stefan Tita
 preklad: L. Kubišta

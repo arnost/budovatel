@@ -2,6 +2,12 @@
 title: Vojáci-svazáci
 obdobi: budovatelske
 zeme: polsko
+motivy: [armada, mladez, mir, budoucnost, vesnice]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Vojáci-svazáci myslí na mír, ale v nebezpečí půjdou do boje."
 music: Edward Olearczyk
 text: Robert Stiller
 preklad: Erich Sojka

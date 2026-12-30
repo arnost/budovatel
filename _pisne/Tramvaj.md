@@ -2,6 +2,12 @@
 title: Tramvaj
 obdobi: budovatelske
 zeme: sssr
+motivy: [deti]
+hlavni_motiv: deti
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost]
+obraz: "Tramvaj jede ulicí a děti mají dávat pozor."
 music: Michail Jordanskij
 text: Olga Vysotská
 preklad: O. Bárta

@@ -2,6 +2,13 @@
 title: Dyby ta robota
 obdobi: selske
 zeme: cesko
+motivy: [bida, laska, vesnice]
+hlavni_motiv: bida
+mluvci: ja
+vyzva: false
+cas: [minulost]
+nepritel: [cari_a_slechta]
+obraz: "Milá musí chodit na robotu a drábi bijí poddané."
 ---
 
 Dyby ta robota  

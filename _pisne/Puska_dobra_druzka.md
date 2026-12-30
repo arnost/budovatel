@@ -2,6 +2,12 @@
 title: Puška – dobrá družka
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, laska, mir]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Pohraničník žertem líčí svou pušku jako věrnou družku, se kterou střeží zemi."
 music: Mircea Alexe
 text: Mircea Radina
 preklad: L. Kubišta

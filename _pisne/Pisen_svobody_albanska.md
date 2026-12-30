@@ -2,6 +2,13 @@
 title: Píseň svobody
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, mladez, nepritel, bida, vlast]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste]
+obraz: "Mládež a dělníci se zvedají k partyzánskému boji proti fašistům v albánských horách."
 music: Dhora Leka
 preklad: Erich Sojka
 youtube: _nTD4psIEJM

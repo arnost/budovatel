@@ -2,6 +2,12 @@
 title: Dubinuška
 obdobi: delnicke
 zeme: sssr
+motivy: [prace, bida, revoluce, radost]
+hlavni_motiv: bida
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Dělnická píseň dřiny se mění v symbol povstání lidu proti útlaku."
 text:
   - Vasilij Bogdanov
   - Alexandr Olchin

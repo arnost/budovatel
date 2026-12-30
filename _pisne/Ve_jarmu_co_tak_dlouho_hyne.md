@@ -2,6 +2,13 @@
 title: Ve jarmu, co tak dlouho hyne
 obdobi: obrozeni
 zeme: cesko
+motivy: [vlast, boj, revoluce, bida, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Vlast povstává z jařma a Slované se chápou mečů jako Vídeň."
 ---
 
 Ve jarmu, co tak dlouho hyne,  

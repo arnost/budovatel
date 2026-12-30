@@ -2,6 +2,12 @@
 title: Pochod havířů
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, solidarita]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Havíři v čele zástupů proletářů jdou pod rudým praporem měnit svět."
 music: Zbyněk Přecechtěl
 text: Jan Šmolka
 ---

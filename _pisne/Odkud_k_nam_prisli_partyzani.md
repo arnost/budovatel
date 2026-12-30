@@ -2,6 +2,12 @@
 title: Odkud k nám přišli partyzáni
 obdobi: mezivalecne
 zeme: albanie
+motivy: [boj, mladez, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Partyzáni dobývají horu za horou a vyzývají mládež do boje."
 preklad: Kamil Bednář
 ---
 

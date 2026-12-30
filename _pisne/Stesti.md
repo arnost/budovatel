@@ -2,6 +2,12 @@
 title: Štěstí
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, mir, budoucnost]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Milenci letí ve snu k nebi, ale štěstí si lidé udělají sami v míru."
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

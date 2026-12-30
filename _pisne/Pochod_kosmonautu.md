@@ -2,6 +2,12 @@
 title: Pochod kosmonautů
 obdobi: sedesata
 zeme: sssr
+motivy: [vlast]
+hlavni_motiv: vlast
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost]
+obraz: "Kosmonaut odstartuje Vostokem ke hvězdám pro štěstí své země."
 music: S. Zaslavskij
 text: Jiří Aplt
 ---

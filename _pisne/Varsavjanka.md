@@ -2,6 +2,13 @@
 title: Varšavjanka
 obdobi: delnicke
 zeme: polsko
+motivy: [revoluce, boj, bida, obet, solidarita, budoucnost, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Dělníci zvedají prapor budoucnosti a Varšava je volána do boje."
 wikipedie: "Varšavjanka (1905)"
 text: Wacław Święcicki
 preklad: Erich Sojka

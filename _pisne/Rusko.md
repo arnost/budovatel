@@ -2,6 +2,13 @@
 title: Rusko
 obdobi: budovatelske
 zeme: sssr
+motivy: [sssr, vlast, priroda, armada, mir, vudce, prace]
+hlavni_motiv: sssr
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Chvála krásné, úrodné sovětské země a jejího statečného lidu."
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: J. Milde

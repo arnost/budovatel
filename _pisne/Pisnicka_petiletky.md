@@ -2,6 +2,12 @@
 title: Písnička pětiletky
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, budoucnost, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Všichni spojují dlaně a soutěží v práci za splnění pětiletého plánu."
 music: Jan Kapr
 text: František Kožík
 ---

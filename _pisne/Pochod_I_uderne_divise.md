@@ -2,6 +2,13 @@
 title: Pochod I. úderné divise
 obdobi: mezivalecne
 zeme: albanie
+motivy: [armada, boj, nepritel, vlast, bida]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti]
+obraz: "Vítězná albánská divize útočí v horách a osvobozuje vlast z okovů."
 music: Dhora Leka
 text: Shevqet Musaraj
 preklad: Kamil Bednář

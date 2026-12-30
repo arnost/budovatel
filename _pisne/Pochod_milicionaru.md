@@ -2,6 +2,14 @@
 title: Pochod milicionářů
 obdobi: budovatelske
 zeme: cesko
+motivy: [boj, armada, bida, vudce, nepritel, prace]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [zradci, kapitaliste]
+vzory: [Gottwald]
+obraz: "Lidová milice, která poznala hlad, stojí s Gottwaldem na stráži proti třídnímu nepříteli."
 music: Vladimír Sadovec
 text: E. Prkno
 ---

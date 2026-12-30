@@ -2,6 +2,14 @@
 title: Předzpěváka poslyš, četo
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, vudce, strana, mladez, nepritel, sssr]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Pochodující četa zpívá o kázni, důstojnících, komunistech a Stalinovi."
 music: Valentin Kručinin
 text: M. Borodovskij
 preklad: L. Kubišta

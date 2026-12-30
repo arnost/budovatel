@@ -2,6 +2,12 @@
 title: Píseň gardistů
 obdobi: budovatelske
 zeme: korea
+motivy: [armada, boj, vlast, obet]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Korejští gardisté jdou jako předvoj přes hory a moře za lidový stát."
 music: Kim Sun-Nam
 text: Lim-Hua
 preklad: Josef Urban

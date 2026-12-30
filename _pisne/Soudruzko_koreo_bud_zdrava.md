@@ -2,6 +2,13 @@
 title: Soudružko Koreo, buď zdráva!
 obdobi: budovatelske
 zeme: cesko
+motivy: [solidarita, mir, boj, nepritel, prace]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [imperialiste, valecni_stvaci]
+obraz: "Dělná třída celého světa zdraví bojující Koreu a míří kladivy na válku."
 music: Karel Reiner
 text: Václav Sýkora
 ---

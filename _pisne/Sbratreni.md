@@ -2,6 +2,13 @@
 title: Sbratření
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [vesnice, prace, prumysl, solidarita, mir, deti, budoucnost, bida, vudce]
+hlavni_motiv: vesnice
+mluvci: vypravec
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Lenin, Stalin]
+obraz: "Dělníci a rolníci jdou svorně s kombajny do žní pod praporem plánu."
 music: M. Vescan
 text: N. Nasta
 preklad: L. Kubišta

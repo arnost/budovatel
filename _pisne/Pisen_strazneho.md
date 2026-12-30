@@ -2,6 +2,12 @@
 title: Píseň strážného
 obdobi: budovatelske
 zeme: korea
+motivy: [armada, vlast, mir, boj]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Pod hvězdou nad vlastí bdí stráž, zatímco lid klidně spí a čeká vítězný úsvit."
 music: Kim Sun-Nam
 text: Pak San-Un
 preklad: Josef Urban

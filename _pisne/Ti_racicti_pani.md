@@ -2,6 +2,13 @@
 title: Ti račičtí páni
 obdobi: selske
 zeme: cesko
+motivy: [bida, prace, nepritel]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Panští úředníci nutí čeleď pracovat až do klekání bez padla."
 ---
 
 Ti račičtí páni,  

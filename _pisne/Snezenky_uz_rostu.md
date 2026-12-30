@@ -2,6 +2,13 @@
 title: Sněženky už rostú
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, obet, priroda, mladez, deti, mir, prace]
+hlavni_motiv: obet
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Mladí truchlí za Gottwaldem a slibují práci, aby děti nepoznaly válku."
 music: Jiřina Mikulenková
 text: Jiřina Mikulenková
 ---

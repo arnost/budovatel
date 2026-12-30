@@ -2,6 +2,14 @@
 title: Píseň nové armády
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, mir, prumysl, vesnice, vudce, sssr, radost, nepritel, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [valecni_stvaci, imperialiste]
+vzory: [Stalin]
+obraz: "Nová lidová armáda osvobozená Stalinem chrání dílny, pole a mír před cizími úklady."
 music: Lajos Vass
 text: László Sugár
 preklad: L. Kubišta

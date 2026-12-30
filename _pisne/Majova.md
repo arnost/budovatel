@@ -2,6 +2,13 @@
 title: Májová
 obdobi: budovatelske
 zeme: cesko
+motivy: [svatek, laska, vlast, vesnice, prumysl, mir, armada, bida, radost, nepritel]
+hlavni_motiv: svatek
+mluvci: ja
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Oráč, dělník a voják slaví První máj na zemi bez pánů."
 music: Václav Dobiáš
 text: Vilém Závada
 ---

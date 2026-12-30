@@ -2,6 +2,13 @@
 title: Patoka-an
 obdobi: mezivalecne
 zeme: indonesie
+motivy: [bida, nepritel, boj]
+hlavni_motiv: nepritel
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kolonialiste]
+obraz: "Sbor varuje mladíka před holandským pánem a slibuje jeho vyhnání."
 preklad: M. Kubr
 ---
 

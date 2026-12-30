@@ -2,6 +2,12 @@
 title: Brigádní
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, bida, radost, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Brigádníci z továren a dolů pochodují s písní a chtějí vymazat bídu."
 music: Alois Hába
 text: Alois Hába
 ---

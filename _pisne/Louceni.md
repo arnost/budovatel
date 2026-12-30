@@ -2,6 +2,12 @@
 title: Loučení
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, laska, mladez, obet, revoluce]
+hlavni_motiv: laska
+mluvci: dialog
+vyzva: false
+cas: [minulost]
+obraz: "Komsomolec se před odchodem do občanské války loučí s milou."
 music: Dmitrij Pokrass
 text: Michail Isakovskij
 preklad: S. Machonin

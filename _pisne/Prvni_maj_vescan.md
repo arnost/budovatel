@@ -2,6 +2,12 @@
 title: První máj
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [svatek, strana, prumysl, vesnice, bida, budoucnost, prace]
+hlavni_motiv: svatek
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Při oslavě Prvního máje lid vzpomíná na těžkou minulost a slaví rostoucí hutě a lány."
 music: M. Vescan
 text: T. Brudiu
 preklad: L. Kubišta

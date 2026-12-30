@@ -2,6 +2,13 @@
 title: Ti sedláci ubozí
 obdobi: selske
 zeme: cesko
+motivy: [bida, vesnice, nepritel]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [cari_a_slechta]
+obraz: "Robotní sedláci proklínají purkrabího, šafáře a pány, ať je čert vezme."
 ---
 
 Ti sedláci ubozí,  

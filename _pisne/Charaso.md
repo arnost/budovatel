@@ -2,6 +2,12 @@
 title: Charašó
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, radost, priroda, mir, armada]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Sportovci se radují z pohybu v každém počasí a nesou prapor míru."
 music: Vano Muradeli
 text: Alexandr Žarov
 preklad:

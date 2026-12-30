@@ -2,6 +2,13 @@
 title: Ostrava – SMBS
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, prumysl, vudce, mir, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Svazácké úderné čety staví vysokou pec a hlásí splnění úkolu Gottwaldovi."
 music: Jan Tausinger
 text: Bohumír Fron
 ---

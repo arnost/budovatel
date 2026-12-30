@@ -2,6 +2,12 @@
 title: Neseme válku ze vsi
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, priroda, svatek, vesnice]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Děti vynášejí ze vsi smrtku-válku do řeky a vítají jaro a mír."
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 ---

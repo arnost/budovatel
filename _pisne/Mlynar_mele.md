@@ -2,6 +2,13 @@
 title: Mlynář mele
 obdobi: budovatelske
 zeme: cesko
+motivy: [vesnice, bida, nepritel]
+hlavni_motiv: vesnice
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kulaci]
+obraz: "Vyděrač mlynář a sedlák jsou zkrocení a pole obdělává družstvo."
 music: Jaromír Podešva
 text:  Karel Tachovský
 ---

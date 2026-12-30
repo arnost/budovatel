@@ -2,6 +2,12 @@
 title: Písnička panu presidentovi
 obdobi: budovatelske
 zeme: cesko
+motivy: [deti, vudce, prace, radost]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Děti z měst i vesnic děkují presidentovi písničkou za práci tátů a své hry."
 music: Alois Šebestík
 text: Z. Horal
 ---

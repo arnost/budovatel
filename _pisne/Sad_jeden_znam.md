@@ -2,6 +2,12 @@
 title: Sad jeden znám
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, priroda]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Vzdálený milý slibuje dívce u kvetoucího sadu, že se s jarem vrátí."
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: Miroslav Kroh

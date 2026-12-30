@@ -2,6 +2,13 @@
 title: Rudá armáda
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, sssr, solidarita, revoluce, nepritel]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Rudá armáda odráží bílé, kteří chtějí obnovit carský trůn."
 youtube: PbD2ftzNLTc
 ---
 

@@ -2,6 +2,14 @@
 title: Thälmannova kolona
 obdobi: mezivalecne
 zeme: nemecko
+motivy: [boj, solidarita, obet, vlast, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+vzory: [Thälmann]
+obraz: "Němečtí interbrigadisté ve Španělsku vyrážejí ze zákopů k útoku za svobodu."
 music: Paul Dessau
 text: Gudrun Kabisch
 preklad: J. Sládek

@@ -2,6 +2,12 @@
 title: Častuška do svědomí
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, radost, zena]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Žertovné častušky zesměšňují lajdáky, ulejváky a fluktuanty v závodě."
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 ---

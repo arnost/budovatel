@@ -2,6 +2,12 @@
 title: Zpíváme si o překrásné zemi
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, radost, priroda, prace, budoucnost, svatek]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Za nocí minulosti jdeme s písní budovat překrásnou zemi budoucnosti."
 music: Jan Seidel
 text:
   - Karel Michal Walló

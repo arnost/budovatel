@@ -2,6 +2,12 @@
 title: Až se v ten slavný den
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, boj, armada, prace]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Voják z války sní o návratu k věrné milé."
 music: Anatolij Novikov
 preklad: Miroslav Kroh
 ---

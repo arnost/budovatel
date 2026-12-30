@@ -2,6 +2,13 @@
 title: Nové Německo
 obdobi: budovatelske
 zeme: nemecko
+motivy: [vlast, revoluce, mir, budoucnost, prace, obet]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Münzer]
+obraz: "Lid chce po staletích krveprolití něžně pečovat o novou německou otčinu."
 music: André Asriel
 text: Kurt Barthel
 preklad: Erich Sojka

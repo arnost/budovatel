@@ -2,6 +2,13 @@
 title: Vaše láska, vy matky a ženy
 obdobi: budovatelske
 zeme: nemecko
+motivy: [zena, mir, deti, obet, boj, nepritel]
+hlavni_motiv: zena
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Matky a ženy jsou vyzývány, aby svou láskou ubránily mír."
 preklad: F. Petřík
 ---
 

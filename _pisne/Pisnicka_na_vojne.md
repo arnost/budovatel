@@ -2,6 +2,12 @@
 title: Písnička na vojně
 obdobi: budovatelske
 zeme: cesko
+motivy: [armada, radost, mir]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Veselá písnička provází vojáky na pochodu, při usínání i při budíčku."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: Acte1jAkiCU

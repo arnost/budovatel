@@ -2,6 +2,13 @@
 title: Nadešel čas
 obdobi: budovatelske
 zeme: cesko
+motivy: [revoluce, budoucnost, nepritel, vlast, boj]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Pracující v jednotné frontě rozhodují, komu patří země, a vyhánějí rozvratníky."
 music: Ludvík Podéšť
 text: Stanislav Neumann
 youtube: F208l1H7vNs

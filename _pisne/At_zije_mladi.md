@@ -2,6 +2,12 @@
 title: Ať žije mládí
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, radost, prumysl, revoluce, budoucnost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Zpívající mládež z továren a hřišť oslavuje sílu a smělost mládí."
 music: Boleslav Vomáčka
 text:
   - M. Jansová

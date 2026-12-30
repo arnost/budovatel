@@ -2,6 +2,12 @@
 title: Se zpěvem na barikády práce
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, radost, boj]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Lid jde se zpěvem do práce, která je novým bojem a vítězstvím."
 music: Jarmil Burghauser
 text: Jarmil Burghauser
 ---

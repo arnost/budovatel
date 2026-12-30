@@ -2,6 +2,13 @@
 title: Pochod Dombrovského brigády
 obdobi: mezivalecne
 zeme: polsko
+motivy: [boj, solidarita, nepritel, sssr, obet, prace]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Polští dobrovolníci jdou bojovat za svobodu Španělů a pak vymění pušku za pluh."
 text: A. Czak
 preklad: Erich Sojka
 ---

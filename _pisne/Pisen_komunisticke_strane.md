@@ -2,6 +2,13 @@
 title: Píseň komunistické straně
 obdobi: budovatelske
 zeme: cesko
+motivy: [strana, vudce, sssr, prace, mir, budoucnost, bida]
+hlavni_motiv: strana
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin, Gottwald]
+obraz: "Oslava strany, která třicet let bojovala za dělníky a vede k beztřídní společnosti."
 music: Václav Dobiáš
 text: Vítězslav Nezval
 ---

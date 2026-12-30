@@ -2,6 +2,13 @@
 title: Dohnat a předehnat
 obdobi: mezivalecne
 zeme: cesko
+motivy: [prace, revoluce, bida, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Bývalí otroci po Říjnu proměnili práci v hrdinství a předeženou starý svět."
 music: Josef Stanislav
 text: Franta Němec
 ---

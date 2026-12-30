@@ -2,6 +2,12 @@
 title: Partyzánský tanec
 obdobi: budovatelske
 zeme: korea
+motivy: [radost]
+hlavni_motiv: radost
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Přátelé jsou svoláváni k tanci, kdo vydrží nejdéle."
 music: Kim Sun-Nam
 text: Pak San-Un
 preklad: Josef Urban

@@ -2,6 +2,12 @@
 title: Na nebi západ zlát'
 obdobi: mezivalecne
 zeme: sssr
+motivy: [sssr, boj, armada, radost, laska]
+hlavni_motiv: sssr
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+obraz: "Rudoarmějci táhnou přes Bělehrad a Varšavu do Prahy a zanechávají ruskou píseň."
 music: Mark Fradkin
 text: Jevgenij Dolmatovskij
 preklad: L. Kubišta

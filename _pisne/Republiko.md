@@ -2,6 +2,13 @@
 title: Republiko!
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [vlast, bida, boj, obet, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [fasiste, zradci, kapitaliste]
+obraz: "Po pádu poroby a fašismu si lid vládne ve vlastní republice a ctí padlé."
 music: Georgi Dimitrov
 text: Krum Penev
 preklad: Josef Urban

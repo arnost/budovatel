@@ -2,6 +2,12 @@
 title: Kovářská
 obdobi: obrozeni
 zeme: cesko
+motivy: [prace, radost]
+hlavni_motiv: prace
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+obraz: "Chvála kováře, jehož silné ruce buší do kovadliny ránu za ranou."
 music: Ludvík Procházka
 text: František Ladislav Rieger
 ---

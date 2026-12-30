@@ -2,6 +2,13 @@
 title: Jako tenkrát u Jasla
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, sssr, armada, solidarita, vlast, prace, boj]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [valecni_stvaci]
+obraz: "Strážci míru se Sovětským svazem jsou hrází proti paličům, jako u Jasla."
 music: Jan Zdeněk Bartoš
 text: Jan Zdeněk Bartoš
 ---

@@ -2,6 +2,14 @@
 title: Píseň nováčka
 obdobi: budovatelske
 zeme: rumunsko
+motivy: [armada, mir, vudce, strana, laska, bida, budoucnost]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Nováček píše milé z kasáren, že hrdě střeží mír lidové země."
 music: Anatol Vieru
 text: A. Toma
 preklad: L. Kubišta

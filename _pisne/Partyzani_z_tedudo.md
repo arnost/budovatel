@@ -2,6 +2,13 @@
 title: Partyzáni z Teďudo
 obdobi: budovatelske
 zeme: korea
+motivy: [boj, zena, obet, vlast, bida, nepritel]
+hlavni_motiv: boj
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [okupanti]
+obraz: "Korejští partyzáni v horách bojují a ženy jim nosí z moře náboje."
 music: Kim Sun-Nam
 text: Pak Čan-Mo
 preklad: Josef Urban

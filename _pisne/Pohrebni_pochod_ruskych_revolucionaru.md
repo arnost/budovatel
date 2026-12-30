@@ -2,6 +2,13 @@
 title: Pohřební pochod ruských revolucionářů
 obdobi: delnicke
 zeme: sssr
+motivy: [obet, revoluce, bida, nepritel, budoucnost]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Spoutaní revolucionáři jdou klidně na smrt, zatímco tyran hoduje a čeká ho pád."
 text: A. Archangelskij
 preklad: Jan Urban
 youtube: FDzh9PyAqPI

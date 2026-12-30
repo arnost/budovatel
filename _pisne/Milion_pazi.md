@@ -2,6 +2,13 @@
 title: Milion paží
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, boj, bida, nepritel, solidarita, sssr, prumysl]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Milióny proletářů se zvedají k ozbrojené revoluci za sovětskou vládu."
 text: Fráňa Šrámek
 youtube: MSsajMR5Do8
 ---

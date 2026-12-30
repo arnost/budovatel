@@ -2,6 +2,12 @@
 title: Píseň vítězná
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, radost, budoucnost, boj]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Vítězná píseň vede kolektiv neochvějně kupředu k zítřku."
 music: Fr. A. Kypta
 text: Ant. Čejka
 ---

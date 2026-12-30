@@ -2,6 +2,12 @@
 title: Píseň o pravdě
 obdobi: nejstarsi
 zeme: cesko
+motivy: [bida]
+hlavni_motiv: bida
+mluvci: dialog
+vyzva: false
+cas: [pritomnost]
+obraz: "Zosobněná Pravda marně hledá přijetí u papeže, kněží, pánů i měšťanů a odchází do nebe."
 youtube: -S0enUKWRJg
 ---
 

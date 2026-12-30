@@ -2,6 +2,12 @@
 title: Zvon svobody
 obdobi: budovatelske
 zeme: korea
+motivy: [vlast, svatek, radost]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Zvon svobody zní vlastí a lid slaví své vítězství."
 music: Li Ken-U
 text: Kim San-Hun
 preklad: Josef Urban

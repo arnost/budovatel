@@ -2,6 +2,13 @@
 title: Demokratická mládež
 obdobi: budovatelske
 zeme: cina
+motivy: [mladez, vudce, budoucnost, radost]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Mao]
+obraz: "Mládež vedená Mao Ce-tungem kráčí vpřed ke světlé budoucnosti."
 music: Ma-Ko
 text: Hsi Yang
 preklad: Kamil Bednář

@@ -2,6 +2,12 @@
 title: Pochod veselých dětí
 obdobi: mezivalecne
 zeme: sssr
+motivy: [radost, mladez, boj, prace, deti]
+hlavni_motiv: radost
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Píseň pomáhá mladým stavět, milovat i bojovat a dobýt svět."
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: Jan Noha

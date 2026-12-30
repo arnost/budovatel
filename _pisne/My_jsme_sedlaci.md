@@ -2,6 +2,12 @@
 title: My jsme sedláci
 obdobi: selske
 zeme: cesko
+motivy: [bida, vesnice]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Oškubaní sedláci se posmívají rychtáři, kantorovi a šafáři jako psům."
 ---
 
 My jsme sedláci  

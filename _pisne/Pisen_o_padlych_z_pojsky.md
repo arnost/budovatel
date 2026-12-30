@@ -2,6 +2,13 @@
 title: Píseň o padlých z Pojsky
 obdobi: mezivalecne
 zeme: albanie
+motivy: [obet, boj, vlast]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: false
+cas: [minulost]
+vzory: [Luani, Džuvani]
+obraz: "Četa partyzánů útočí v dýmu a jeden po druhém padají její jmenovaní hrdinové."
 music: Sofokli Paparisto
 preklad: Kamil Bednář
 ---

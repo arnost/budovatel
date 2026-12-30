@@ -2,6 +2,12 @@
 title: Suliko (Dušička)
 obdobi: budovatelske
 zeme: sssr
+motivy: [laska, priroda, obet]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Muž hledá hrob své milé Suliko a poznává ji v růži a slavíkovi."
 wikipedie: "Suliko"
 preklad: L. Kubišta
 youtube: Lw8Lwl1Qsow

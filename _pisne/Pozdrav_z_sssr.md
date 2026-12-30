@@ -2,6 +2,12 @@
 title: Pozdrav z SSSR
 obdobi: mezivalecne
 zeme: cesko
+motivy: [sssr, prumysl, vesnice, solidarita, mir, boj, budoucnost, prace]
+hlavni_motiv: sssr
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Dělníci vracející se ze sovětské země přinášejí vzkaz o továrnách a jednotné frontě."
 music: Josef Stanislav
 text: L. Führenberg
 youtube: z3BY-RsOGsw

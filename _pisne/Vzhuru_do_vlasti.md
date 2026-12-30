@@ -2,6 +2,13 @@
 title: Vzhůru do vlasti
 obdobi: mezivalecne
 zeme: polsko
+motivy: [vlast, armada, boj, nepritel, priroda]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Polští vojáci táhnou souší i mořem domů osvobodit vlast."
 music: Aleksander Barchacz
 text: Leon Pasternak
 preklad: Erich Sojka

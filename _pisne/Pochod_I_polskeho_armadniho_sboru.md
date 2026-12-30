@@ -2,6 +2,12 @@
 title: Pochod I. polského armádního sboru
 obdobi: mezivalecne
 zeme: polsko
+motivy: [armada, boj, laska, vlast, mir, budoucnost]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Polští vojáci táhnou na západ domů a slibují dívkám návrat a nový lidový stát."
 music: Aleksander Barchacz
 text: Adam Ważyk
 preklad: Erich Sojka

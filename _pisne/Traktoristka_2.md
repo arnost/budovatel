@@ -2,6 +2,12 @@
 title: Traktoristka (Traktoristko vzorná)
 obdobi: budovatelske
 zeme: cesko
+motivy: [laska, prace, prumysl, vesnice, zena]
+hlavni_motiv: laska
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Soustružník jede po směně za milou, vzornou traktoristkou z Pardubic."
 youtube: B1HDKPdaH8s
 ---
 

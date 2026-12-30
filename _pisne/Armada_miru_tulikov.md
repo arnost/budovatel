@@ -2,6 +2,14 @@
 title: Armáda míru
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, mir, prace, vudce, prumysl, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste, valecni_stvaci]
+vzory: [Stalin]
+obraz: "Stalinova vojska chrání mírovou práci země a jsou připravena bránit mír."
 music: Serafim Tulikov
 text: G. Rublov
 preklad: L. Kubišta

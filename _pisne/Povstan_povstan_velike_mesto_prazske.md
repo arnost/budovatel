@@ -2,6 +2,13 @@
 title: Povstaň, povstaň, veliké město Pražské
 obdobi: nejstarsi
 zeme: cesko
+motivy: [revoluce, boj, nepritel, vlast, mir]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [okupanti]
+obraz: "Výzva Praze a české zemi povstat s boží pomocí proti hrozícímu uherskému králi."
 wikipedie: "Povstaň, povstaň veliké město pražské"
 youtube: BVfQcEcmi_w
 ---

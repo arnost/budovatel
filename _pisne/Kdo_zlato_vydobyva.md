@@ -2,6 +2,13 @@
 title: Kdo zlato vydobývá?
 obdobi: delnicke
 zeme: nemecko
+motivy: [bida, prace, boj, solidarita, mir]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Proletář vše tvoří a nic nemá, proto má pod rudou vlajkou povstat."
 text: J. Most
 preklad: Josef Boleslav Pecka
 ---

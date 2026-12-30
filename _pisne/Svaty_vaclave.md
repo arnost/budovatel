@@ -2,6 +2,13 @@
 title: Svatý Václave
 obdobi: nejstarsi
 zeme: cesko
+motivy: [vlast]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+vzory: [Václav]
+obraz: "Prosba ke svatému Václavovi, vévodovi české země, o přímluvu a pomoc."
 wikipedie: "Svatováclavský chorál"
 youtube: MDwHpeJ-7-M
 ---

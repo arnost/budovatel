@@ -2,6 +2,12 @@
 title: Soustružnická
 obdobi: budovatelske
 zeme: albanie
+motivy: [prace, prumysl, mir, vlast]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Parta soustružníků pracuje přesčas pro vlast a zdraví všechny úderníky."
 music: Kristo Kono
 text: Aleks Çaçi
 preklad: Kamil Bednář

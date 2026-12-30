@@ -2,6 +2,13 @@
 title: Ej, zelenými pláněmi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vlast, sssr, mladez, prace, vudce, solidarita, armada, radost]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Komsomolci oslavují širou sovětskou zemi, práci a Stalina."
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Pavel Kohout

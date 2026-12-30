@@ -2,6 +2,13 @@
 title: Nikoho se nebojte
 obdobi: selske
 zeme: cesko
+motivy: [boj, nepritel, bida, revoluce]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Vzbouření sedláci se vyzývají k nemilosrdnému útoku na pány."
 ---
 
 Nikoho se nebojte,  

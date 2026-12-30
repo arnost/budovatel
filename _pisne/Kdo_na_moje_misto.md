@@ -2,6 +2,13 @@
 title: Kdo na moje místo?
 obdobi: mezivalecne
 zeme: cesko
+motivy: [bida, obet, prumysl, boj]
+hlavni_motiv: obet
+mluvci: ja
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste, cari_a_slechta]
+obraz: "Umírající horník z Beskyd se ptá, kdo po něm převezme vzdor proti pánům."
 music: Jan Urban
 text: Petr Bezruč
 ---

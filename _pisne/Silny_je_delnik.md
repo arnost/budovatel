@@ -2,6 +2,13 @@
 title: Silný je dělník
 obdobi: budovatelske
 zeme: cina
+motivy: [prace, prumysl, vlast, budoucnost, bida, nepritel]
+hlavni_motiv: prace
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Silný dělník staví továrny a města a kuje most k zítřkům."
 music: Ma-Ko
 text: Ma-Ko
 preklad: Kamil Bednář

@@ -2,6 +2,12 @@
 title: Píseň brigád mládeže
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, vesnice, prace, vlast, sssr, budoucnost, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Brigády mládeže podle vzoru Komsomolu vysoušejí bažiny a rozorávají úhory."
 music: Alois Palouček
 text:  Jan Procházka
 ---

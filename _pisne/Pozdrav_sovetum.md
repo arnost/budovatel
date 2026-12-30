@@ -2,6 +2,13 @@
 title: Pozdrav Sovětům
 obdobi: budovatelske
 zeme: cesko
+motivy: [sssr, vudce, svatek, radost, mir, prace]
+hlavni_motiv: sssr
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Země v májovém tanci posílá Sovětům a Stalinovi pozdrav přátelství."
 music: Jan Kapr
 text: Miloslav Zachata
 ---

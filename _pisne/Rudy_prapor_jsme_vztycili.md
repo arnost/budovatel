@@ -2,6 +2,13 @@
 title: Rudý prapor jsme vztyčili
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, boj, armada, budoucnost, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Komunardi pod rudým praporem táhnou k pomstě nad buržoazií a novému jitru."
 ---
 
 Rudý prapor jsme vztyčili,  

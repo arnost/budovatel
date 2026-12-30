@@ -2,6 +2,13 @@
 title: Granát
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, armada, vlast, nepritel]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: false
+cas: [minulost]
+nepritel: [okupanti]
+obraz: "Voják vypráví, jak s granátem odrážel Japonce u jezera Chasan."
 music: Anatolij Novikov
 text: Viktor Gusev
 preklad: L. Kubišta

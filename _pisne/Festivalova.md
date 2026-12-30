@@ -2,6 +2,14 @@
 title: Festivalová
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, svatek, mladez, sssr, vudce, boj, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin, Jegorov]
+obraz: "Festival mládeže v Berlíně hlásá mírovou frontu v každém srdci."
 music: Václav Dobiáš
 text: Pavel Kohout
 ---

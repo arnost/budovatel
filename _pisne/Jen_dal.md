@@ -2,6 +2,12 @@
 title: Jen dál!
 obdobi: mezivalecne
 zeme: cesko
+motivy: [vlast, boj]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Národ zrozený z bouřlivých časů jde vytrvale vpřed ke šťastné české zemi."
 music: Otakar Jeremiáš
 text: Jan Neruda
 youtube: hFdrL3h6nQU

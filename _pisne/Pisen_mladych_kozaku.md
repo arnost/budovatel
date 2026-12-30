@@ -2,6 +2,12 @@
 title: Píseň mladých kozáků
 obdobi: mezivalecne
 zeme: sssr
+motivy: [laska, boj]
+hlavni_motiv: laska
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mladý kozák se u Donu loučí s dívkou a odjíždí do války."
 music: A. Lifšic
 text: F. Kanatov
 preklad: Josef Urban

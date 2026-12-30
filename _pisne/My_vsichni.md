@@ -2,6 +2,12 @@
 title: My všichni
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, vesnice, vlast, zena, deti, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Spravedlivá země, kde radost je pracovat na polích, v šachtách i továrnách."
 music: V. Černík
 text: V. Černík
 ---

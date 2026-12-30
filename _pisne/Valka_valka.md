@@ -2,6 +2,14 @@
 title: Válka! Válka!
 obdobi: obrozeni
 zeme: cesko
+motivy: [vlast, boj, revoluce, nepritel]
+hlavni_motiv: vlast
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [okupanti]
+vzory: [Hus, Žižka]
+obraz: "Češi jsou ve jménu husitů a Žižky voláni ke svornosti a obraně vlasti."
 music: Bedřich Smetana
 text: Josef Jiří Kolár
 youtube: 3FpBZc_KlKQ

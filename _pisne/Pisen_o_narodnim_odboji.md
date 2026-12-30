@@ -2,6 +2,13 @@
 title: Píseň o národním odboji
 obdobi: budovatelske
 zeme: korea
+motivy: [obet, boj, vlast, nepritel]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Lid se loučí s padlými hrdiny odboje a slibuje jít jejich cestou a mstít je."
 music: Kim Sun-Nam
 text: Lim-Hua
 preklad: Josef Urban

@@ -2,6 +2,12 @@
 title: Mladá rota
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, mladez, vlast, radost, laska]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Zkušený velitel s láskou vychovává mladou rotu nezkušených vojáků."
 music: Boris Terentěv
 text: Michail Ruděrman
 preklad: M. Kubr

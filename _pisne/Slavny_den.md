@@ -2,6 +2,12 @@
 title: Slavný den
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, svatek, priroda]
+hlavni_motiv: prumysl
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Továrna ráno probouzí stroje a dělníci vítají všední pracovní den."
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 youtube: rAH8kMe9f8A

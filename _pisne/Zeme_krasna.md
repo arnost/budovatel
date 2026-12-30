@@ -2,6 +2,13 @@
 title: Země krásná
 obdobi: budovatelske
 zeme: cesko
+motivy: [vlast, boj, armada, mir, revoluce, nepritel]
+hlavni_motiv: vlast
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [okupanti]
+obraz: "Krásná rodná zem odolala vetřelcům a její armáda dnes brání mír."
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: nXWgPBNNDHA

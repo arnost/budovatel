@@ -2,6 +2,12 @@
 title: Pochod letců
 obdobi: budovatelske
 zeme: polsko
+motivy: [armada, mir, vlast, vesnice, prace, obet, budoucnost]
+hlavni_motiv: armada
+mluvci: smiseny
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Polští letci jsou připraveni vzlétnout a chránit mír měst a vesnic."
 music: Edward Olearczyk
 text: Tadeusz Kubiak
 preklad: Erich Sojka

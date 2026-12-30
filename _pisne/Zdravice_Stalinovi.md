@@ -2,6 +2,13 @@
 title: Zdravice Stalinovi
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vudce, bida, vesnice, prumysl, solidarita, budoucnost, radost]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Dělníci z měst i vsí s láskou opakují Stalinovo jméno."
 music: György Kurtág
 text: Rezső Baros
 preklad: L. Kubišta

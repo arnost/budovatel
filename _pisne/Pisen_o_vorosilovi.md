@@ -2,6 +2,13 @@
 title: Píseň o Vorošilovi
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vudce, boj, obet, armada]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [minulost]
+vzory: [Vorošilov]
+obraz: "Vojáci odjíždějí vlaky na maršálův rozkaz a vzpomínají na boje u Caricyna."
 music: A. V. Alexandrov
 text: O. Kolyčev
 preklad: Josef Urban

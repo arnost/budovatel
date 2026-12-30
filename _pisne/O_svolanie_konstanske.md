@@ -2,6 +2,12 @@
 title: O svolánie Konstanské
 obdobi: nejstarsi
 zeme: cesko
+motivy: [obet, revoluce]
+hlavni_motiv: obet
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Píseň obviňuje kostnický koncil z nespravedlivého upálení svatého muže."
 youtube: NB2N_dKkdJg
 ---
 

@@ -2,6 +2,12 @@
 title: Píseň mladých brigádníků
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mladez, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Mládežnické brigády staví silnice, tunely a mosty pro lepší budoucnost."
 music:  Miroslav Barvík
 text: Karel Michal Walló
 youtube: h7e7ltLyrts

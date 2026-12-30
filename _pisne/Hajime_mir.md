@@ -2,6 +2,13 @@
 title: Hájíme mír
 obdobi: budovatelske
 zeme: albanie
+motivy: [mir, boj, bida, sssr, nepritel, budoucnost]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci, imperialiste]
+obraz: "Národ povstává proti šelmě války, vedený kremelskou hvězdou."
 music: Pjetër Dungu
 text: Andrea Varfi
 preklad: Kamil Bednář

@@ -2,6 +2,13 @@
 title: Hlavu výš!
 obdobi: budovatelske
 zeme: cesko
+motivy: [bida, boj, solidarita, revoluce, budoucnost]
+hlavni_motiv: bida
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Miliony bývalých otroků zvedají hlavu a bijí starý řád."
 music: V. Novotný
 text: E. Prkno
 ---

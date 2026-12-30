@@ -2,6 +2,14 @@
 title: Ve jménu Jana Žižky
 obdobi: budovatelske
 zeme: cesko
+motivy: [revoluce, vlast, strana, armada, boj, nepritel]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [okupanti]
+vzory: [Žižka]
+obraz: "Odkaz husitské jízdy vede dnešní tanky k slávě vlasti a strany."
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: pw6VLeVMLqo

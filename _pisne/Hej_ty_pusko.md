@@ -2,6 +2,13 @@
 title: Hej ty puško
 obdobi: mezivalecne
 zeme: cesko
+motivy: [boj, bida, deti, zena, nepritel]
+hlavni_motiv: boj
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [fasiste]
+obraz: "Bojovník oslovuje svou pušku a chystá se pomstít trápení lidu."
 music: E. Toman
 text: J. Mareš
 ---

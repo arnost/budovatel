@@ -2,6 +2,12 @@
 title: Valčík přátelství
 obdobi: budovatelske
 zeme: sssr
+motivy: [mladez, solidarita, mir, radost, svatek, budoucnost]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Mládež všech ras tančí na berlínském festivalu valčík a chrání mír."
 music: Aram Chačaturjan
 text: G. Rublov
 preklad: L. Kubišta

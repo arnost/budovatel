@@ -2,6 +2,12 @@
 title: Zavzpomínal kozák
 obdobi: budovatelske
 zeme: sssr
+motivy: [armada, boj, vlast, priroda]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: false
+cas: [minulost]
+obraz: "Kozák na jaře vypráví dívce, kudy táhl s frontou až k Berlínu."
 music: Konstantin Listov
 text: Alexandr Žarov
 preklad: L. Kubišta

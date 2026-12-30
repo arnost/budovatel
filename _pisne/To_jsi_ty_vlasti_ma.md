@@ -2,6 +2,12 @@
 title: To jsi ty, vlasti má
 obdobi: mezivalecne
 zeme: sssr
+motivy: [vlast, priroda, mladez, zena, deti, armada, prace, solidarita, radost]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+obraz: "Výčet krás a sil sovětské vlasti, od lánů po bratrství národů."
 music: Aram Chačaturjan
 text: Grigorij Gridov
 preklad: Kamil Bednář

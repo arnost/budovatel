@@ -2,6 +2,12 @@
 title: Tažní ptáci
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, laska]
+hlavni_motiv: laska
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+obraz: "Piloti žertují, že kvůli létání nemají čas na děvčata a ženění."
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: L. Kubišta

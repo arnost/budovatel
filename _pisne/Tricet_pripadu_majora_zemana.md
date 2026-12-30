@@ -2,6 +2,11 @@
 title: Třicet případů majora Zemana
 obdobi: normalizacni
 zeme: cesko
+motivy: []
+mluvci: vypravec
+vyzva: false
+cas: []
+obraz: "Místo textu písně jen seznam dílů seriálu, znělka je instrumentální."
 wikipedie: "30 případů majora Zemana"
 music: Zdeněk Liška
 youtube: fAjxA3uwxYQ

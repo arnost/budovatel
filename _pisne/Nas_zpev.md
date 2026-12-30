@@ -2,6 +2,13 @@
 title: Náš zpěv
 obdobi: budovatelske
 zeme: sssr
+motivy: [sssr, mir, vlast, vudce, solidarita]
+hlavni_motiv: sssr
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Stalin]
+obraz: "Rozlehlá sovětská země míru, k níž s nadějí hledí vojáci míru celého světa."
 music: Dmitrij Šostakovič
 text: Konstantin Simonov
 preklad: L. Kubišta

@@ -2,6 +2,13 @@
 title: Pomsta
 obdobi: mezivalecne
 zeme: albanie
+motivy: [obet, boj, nepritel]
+hlavni_motiv: obet
+mluvci: smiseny
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [fasiste, okupanti]
+obraz: "Hlasy padlých z hrobů volají lid k pomstě na fašistech."
 music: Dhora Leka
 text: Fatmir Gjata
 preklad: Kamil Bednář

@@ -2,6 +2,13 @@
 title: Nad okeány prapor vlaje
 obdobi: mezivalecne
 zeme: cesko
+motivy: [revoluce, solidarita, sssr, bida, obet, boj, nepritel]
+hlavni_motiv: solidarita
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [kapitaliste]
+obraz: "Rudý sovětský prapor svolává proletáře všech pěti kontinentů k povstání."
 youtube: nb3pLagQGFs
 ---
 

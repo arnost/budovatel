@@ -2,6 +2,13 @@
 title: Píseň albánské armády
 obdobi: mezivalecne
 zeme: albanie
+motivy: [armada, boj, nepritel, vlast, bida]
+hlavni_motiv: armada
+mluvci: vypravec
+vyzva: true
+cas: [pritomnost]
+nepritel: [fasiste, zradci]
+obraz: "Albánská armáda pod rudou vlajkou svobody táhne zničit fašisty."
 music: Dhora Leka
 text: Andrea Varfi
 preklad: Josef Urban

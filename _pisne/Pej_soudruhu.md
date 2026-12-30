@@ -2,6 +2,12 @@
 title: Pěj, soudruhu
 obdobi: budovatelske
 zeme: sssr
+motivy: [boj, revoluce, armada, vlast, prace, mladez, sssr]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: true
+cas: [minulost, pritomnost]
+obraz: "Otec z občanské války a jeho syn bojují za vlast a pak ji budují."
 music: Z. Kompanějec
 text: Lev Ošanin
 preklad: Kamil Bednář

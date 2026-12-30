@@ -2,6 +2,12 @@
 title: Širé lány jsou pod Stalingradem
 obdobi: budovatelske
 zeme: sssr
+motivy: [vesnice, boj, obet, prace, priroda]
+hlavni_motiv: obet
+mluvci: vypravec
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Traktoristé vyorají láhev s posledním dopisem padlých námořníků od Stalingradu."
 music: Valentin Makarov
 text: Jevgenij Dolmatovskij
 preklad: F. Soukup

@@ -2,6 +2,13 @@
 title: Píseň nejšťastnějších
 obdobi: budovatelske
 zeme: sssr
+motivy: [deti, radost, vudce, vlast]
+hlavni_motiv: deti
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Stalin]
+obraz: "Děti si hrají v parku nejšťastnější země a zpívají o Stalinovi."
 music: A. Alexandrov
 text: Nina Sakonská
 preklad: Karel Tachovský

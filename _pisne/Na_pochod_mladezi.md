@@ -2,6 +2,13 @@
 title: Na pochod, mládeži
 obdobi: budovatelske
 zeme: cesko
+motivy: [mladez, prace, budoucnost, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [zradci]
+obraz: "Úderníci ČSM pochodují pod modrým praporem a bourají zaostalý svět."
 music: J. Šterc
 text: V. Merhaut
 ---

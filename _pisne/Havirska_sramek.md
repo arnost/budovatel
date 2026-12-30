@@ -2,6 +2,12 @@
 title: Havířská (Šrámek)
 obdobi: delnicke
 zeme: cesko
+motivy: [prumysl, bida, revoluce]
+hlavni_motiv: bida
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Šachty vzaly horníkům vše, teď povstávají a čeká je slunce."
 text: Fráňa Šrámek
 ---
 

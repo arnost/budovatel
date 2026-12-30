@@ -2,6 +2,12 @@
 title: Mám chuť žít
 obdobi: normalizacni
 zeme: cesko
+motivy: [revoluce, boj, radost, mladez, svatek]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost]
+obraz: "Mladík je napomínán, aby nezapomněl na otcovy dny barikád a jejich radostný refrén."
 music: Olympic
 youtube: SbUTU0QfL7U
 ---

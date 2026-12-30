@@ -2,6 +2,12 @@
 title: Pochod kulometníka
 obdobi: budovatelske
 zeme: bulharsko
+motivy: [armada, vlast, boj, obet, budoucnost, radost]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Kulometníci zpívají o věrnosti otčině a odhodlání ohněm odrazit nepřítele."
 music: T. Popov
 text: T. Popov
 preklad: Kamil Bednář

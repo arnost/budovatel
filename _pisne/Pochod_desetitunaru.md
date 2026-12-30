@@ -2,6 +2,13 @@
 title: Pochod desetitunařů
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, prumysl, mir, nepritel, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Ostravští havíři kopou každý měsíc deset tun uhlí navíc pro mír."
 music: Jan Kapr
 text: Erich Sojka
 ---

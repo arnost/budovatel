@@ -2,6 +2,14 @@
 title: Oj, u dubu starého
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, boj, vlast, priroda, nepritel, zena]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste, okupanti]
+vzory: [Buďonnyj]
+obraz: "Kozáci cválají donskou stepí na frontu bít fašistické vetřelce."
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: L. Kubišta

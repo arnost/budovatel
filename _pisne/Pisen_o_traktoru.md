@@ -2,6 +2,13 @@
 title: Píseň o traktoru
 obdobi: budovatelske
 zeme: madarsko
+motivy: [vesnice, priroda, radost, bida, nepritel]
+hlavni_motiv: vesnice
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+nepritel: [kulaci]
+obraz: "Traktor ore brázdy pod modrou oblohou a vesnická chasa jásá z nového života."
 music: Rudolf Maros
 text: Lajos Kónya
 preklad: L. Kubišta

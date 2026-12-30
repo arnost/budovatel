@@ -2,6 +2,12 @@
 title: Partyzánský pochod
 obdobi: budovatelske
 zeme: korea
+motivy: [boj, vlast, obet]
+hlavni_motiv: boj
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Hrdinný partyzán pod praporem s hvězdou stráží a brání jednotnou vlast."
 music: Kim Sun-Nam
 text: Pak San-Un
 preklad: Josef Urban

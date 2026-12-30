@@ -2,6 +2,14 @@
 title: Chceme mír!
 obdobi: budovatelske
 zeme: cesko
+motivy: [mir, boj, vudce, deti, prumysl, vesnice, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Gottwald, Stalin]
+obraz: "Lid zpívá píseň míru a je připraven se za mír bít."
 music: Harry Macourek
 text: Karel Šiktanc
 ---

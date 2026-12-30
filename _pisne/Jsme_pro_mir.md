@@ -2,6 +2,13 @@
 title: Jsme pro mír!
 obdobi: budovatelske
 zeme: sssr
+motivy: [mir, solidarita, nepritel]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Lid světa svorně odmítá novou válku a staví žulovou hráz míru."
 music: Serafim Tulikov
 text: Alexandr Žarov
 preklad: Kamil Bednář

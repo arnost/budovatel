@@ -2,6 +2,12 @@
 title: Už je čas
 obdobi: normalizacni
 zeme: cesko
+motivy: [vlast, priroda]
+hlavni_motiv: vlast
+mluvci: ja
+vyzva: true
+cas: [pritomnost]
+obraz: "Výčet vandalismu na přírodě a památkách a výzva lidem, aby je chránili."
 music: Petr Janda
 text: Václav Fischer
 youtube: ZbpXRx3Gwg4

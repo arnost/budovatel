@@ -2,6 +2,13 @@
 title: Píseň mládeže
 obdobi: budovatelske
 zeme: nemecko
+motivy: [mladez, prace, radost, budoucnost, bida]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Mladí odmítají otroctví a s písní budují lepší stát navzdory bývalým pánům."
 music: H. Rentmeister
 text: W. Huhde
 preklad: J. Sládek

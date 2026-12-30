@@ -2,6 +2,12 @@
 title: Drug Tito
 obdobi: mezivalecne
 zeme: jugoslavie
+motivy: [vudce]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Tito rozdmýchal skrytý oheň a sjednotil národy jako řeku."
 text: Vladimir Nazor
 youtube: DlZEa9-op40
 ---

@@ -2,6 +2,14 @@
 title: Vojákem jsem v armádě udatné
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, vudce, mir, budoucnost, sssr, nepritel]
+hlavni_motiv: armada
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Voják hrdé armády vedené Stalinem střeží mír před žháři války."
 music: Zdenko Tamássy
 text: István Raics
 preklad: L. Kubišta

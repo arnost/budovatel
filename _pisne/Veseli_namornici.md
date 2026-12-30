@@ -2,6 +2,12 @@
 title: Veselí námořníci
 obdobi: budovatelske
 zeme: polsko
+motivy: [armada, radost]
+hlavni_motiv: radost
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Veselí námořníci zpívají po nocích a plují po celém světě."
 preklad: Erich Sojka
 ---
 

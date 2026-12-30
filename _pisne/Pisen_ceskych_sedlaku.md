@@ -2,6 +2,13 @@
 title: Píseň českých sedláků
 obdobi: selske
 zeme: cesko
+motivy: [bida, vesnice, nepritel]
+hlavni_motiv: bida
+mluvci: ja
+vyzva: false
+cas: [pritomnost]
+nepritel: [kapitaliste]
+obraz: "Poddaný sedlák naříká na robotu, drábů biče a vymáhání dávek."
 youtube: HRHytELZFBM
 ---
 

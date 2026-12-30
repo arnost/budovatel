@@ -2,6 +2,13 @@
 title: Když se národ přestal bát své vlády
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, boj, solidarita, bida, budoucnost]
+hlavni_motiv: revoluce
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [cari_a_slechta]
+obraz: "Revolucionáři uvěznění režimem slibují povstání a pomstu tyranovi."
 text: Jindřich Štemberka
 ---
 

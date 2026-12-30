@@ -2,6 +2,13 @@
 title: Gottwaldova pětiletka
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, deti, vudce, mir, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Gottwald]
+obraz: "Po prvním roce pětiletky slibují úderníci i pionýři ještě víc práce."
 music: Boleslav Vomáčka
 text: M. Záhejská
 ---

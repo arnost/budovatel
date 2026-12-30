@@ -2,6 +2,12 @@
 title: Armáda lidu
 obdobi: budovatelske
 zeme: madarsko
+motivy: [armada, mir, vlast, prace, boj]
+hlavni_motiv: armada
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Vojáci přísahají věrně chránit zemi, kterou lid buduje."
 music: Béla Tardos
 text: Zseni Várnai
 preklad: L. Kubišta

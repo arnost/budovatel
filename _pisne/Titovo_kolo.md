@@ -2,6 +2,14 @@
 title: Titovo kolo
 obdobi: mezivalecne
 zeme: jugoslavie
+motivy: [vudce, mladez, boj, sssr, obet, radost, zena, nepritel]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost]
+nepritel: [fasiste]
+vzory: [Stalin]
+obraz: "Mládež tančí kolo a přísahá věrnost maršálu Titovi, vůdci osvobozeneckého boje."
 ---
 
 Širi kolo, joj, širi kolo,  

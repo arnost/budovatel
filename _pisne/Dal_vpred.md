@@ -2,6 +2,12 @@
 title: Dál vpřed
 obdobi: mezivalecne
 zeme: recko
+motivy: [boj, solidarita, vlast]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Řečtí partyzáni z celé země odvážně táhnou do hor vpřed."
 ---
 
 Dál vpřed a výš a strachu nech,  

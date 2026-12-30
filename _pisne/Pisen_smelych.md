@@ -2,6 +2,14 @@
 title: Píseň smělých
 obdobi: mezivalecne
 zeme: sssr
+motivy: [boj, vudce, nepritel, armada, vlast]
+hlavni_motiv: boj
+mluvci: smiseny
+vyzva: false
+cas: [pritomnost]
+nepritel: [fasiste]
+vzory: [Stalin]
+obraz: "Na Stalinovu výzvu jdou smělí do boje s fašisty a kulka se jim vyhýbá."
 music: V. Bělyj
 text: A. Surkov
 preklad: Jelena Holečková

@@ -2,6 +2,13 @@
 title: Stalinův odkaz
 obdobi: budovatelske
 zeme: cesko
+motivy: [vudce, obet, solidarita, boj, bida]
+hlavni_motiv: vudce
+mluvci: vypravec
+vyzva: true
+cas: [minulost, pritomnost]
+vzory: [Stalin]
+obraz: "Mýtický Stalin pozvedl zemi a zanechal světu odkaz spojení proletářů."
 music: Vladimír Růžek
 text: Olga Simová
 ---

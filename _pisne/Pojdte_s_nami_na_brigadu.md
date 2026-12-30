@@ -2,6 +2,12 @@
 title: Pojďte s námi na brigádu!
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Veselá parta zve ostatní, ať nečumí a jdou s ní na brigádu."
 music: Václav Dobiáš
 text: V. Hofman
 ---

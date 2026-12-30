@@ -2,6 +2,12 @@
 title: Dva chlapci
 obdobi: budovatelske
 zeme: polsko
+motivy: [prace, laska, zena]
+hlavni_motiv: prace
+mluvci: vypravec
+vyzva: false
+cas: [pritomnost]
+obraz: "Dva chlapci kvůli stavbám zapomenou na svatbu a dívka se stane údernicí."
 music: Alfred Gradstein
 text: Helena Kołaczkowska
 preklad: Erich Sojka

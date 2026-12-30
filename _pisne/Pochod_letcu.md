@@ -2,6 +2,13 @@
 title: Letecká (Pochod letců)
 obdobi: mezivalecne
 zeme: sssr
+motivy: [armada, sssr, revoluce, solidarita, obet]
+hlavni_motiv: armada
+mluvci: my
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+obraz: "Sovětští letci, synové Října, střeží z výšin zemi před supy na hranicích."
 music: Julius Chait
 text: Pavel German
 youtube: 1fhEkk9lJIY

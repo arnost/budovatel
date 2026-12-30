@@ -2,6 +2,13 @@
 title: Píseň francouzských přístavních dělníků
 obdobi: budovatelske
 zeme: francie
+motivy: [mir, solidarita, prace, nepritel, sssr, zena]
+hlavni_motiv: mir
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+nepritel: [valecni_stvaci, kolonialiste, kapitaliste]
+obraz: "Francouzští dokaři odmítají nakládat zbraně a posílají solidaritu Vietnamu."
 music: Sullivan
 text: Morelly
 preklad: M. Kubr

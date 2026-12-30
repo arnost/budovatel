@@ -2,6 +2,14 @@
 title: Sílu má, kdo hájí právo
 obdobi: budovatelske
 zeme: sssr
+motivy: [sssr, mir, strana, vudce, solidarita, prace, deti, nepritel]
+hlavni_motiv: sssr
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [valecni_stvaci]
+vzory: [Stalin]
+obraz: "Sovětský svaz národů je hradbou míru proti těm, kdo hrozí válkou."
 music: Vladimir Zacharov
 text: Sergej Michalkov
 preklad: M. Kubr

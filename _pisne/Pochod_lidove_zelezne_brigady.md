@@ -2,6 +2,13 @@
 title: Pochod lidové železné brigády
 obdobi: budovatelske
 zeme: cina
+motivy: [vudce, armada, boj, mir, prace, vlast]
+hlavni_motiv: vudce
+mluvci: my
+vyzva: false
+cas: [pritomnost]
+vzory: [Mao]
+obraz: "Čínští bojovníci a úderníci jdou za smělým Maem do boje i do práce."
 preklad: Miroslav Kroh
 ---
 

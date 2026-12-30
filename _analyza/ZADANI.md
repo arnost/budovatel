@@ -1,5 +1,10 @@
 # Anotace motivů a narativu písní budovatel.cz
 
+Výsledek patří do front matter písně hned za `zeme:` jako pole `motivy`, `hlavni_motiv`, `mluvci`, `vyzva`, `cas`,
+`nepritel` (vynech, je-li prázdné), `vzory` (jen oslavované osoby a vzory, ne nepřátelé; vynech, je-li prázdné) a `obraz`;
+víceslovné hodnoty s podtržítkem (`valecni_stvaci`, `cari_a_slechta`). Vstup pro hromadnou anotaci dá `python3 _analyza/texty.py`,
+souhrny `python3 _analyza/motivy.py`. Níže původní zadání hromadné anotace (výstup JSONL se pak převádí do front matter).
+
 Vstup: JSONL, jeden řádek = píseň {id, title, obdobi, zeme, text}. Text je hlavní (český, výjimečně slovenský nebo jen originální) text písně.
 Přečti KAŽDOU píseň celou (ne jen začátek) a zapiš za ni do výstupního JSONL jeden řádek:
 

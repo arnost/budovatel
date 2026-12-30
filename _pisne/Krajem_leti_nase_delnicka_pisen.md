@@ -2,6 +2,13 @@
 title: Krajem letí naše dělnická píseň
 obdobi: mezivalecne
 zeme: sssr
+motivy: [prace, prumysl, vesnice, budoucnost, sssr, radost, vlast]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: false
+cas: [pritomnost, budoucnost]
+vzory: [Lenin]
+obraz: "Dělníci sní o budoucí zemi plné továren, průplavů, traktorů a letadel."
 music: Isaak Dunajevskij
 ---
 

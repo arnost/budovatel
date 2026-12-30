@@ -2,6 +2,12 @@
 title: Píseň demokratické vlastenecké mládeže
 obdobi: budovatelske
 zeme: korea
+motivy: [mladez, vlast, obet, boj, nepritel]
+hlavni_motiv: mladez
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Korejská mládež je vyzývána bdít a dát život za svobodnou vlast."
 music: Kim Sun-Nam
 ---
 

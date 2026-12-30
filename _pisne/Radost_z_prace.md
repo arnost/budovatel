@@ -2,6 +2,12 @@
 title: Radosť z práce
 obdobi: budovatelske
 zeme: slovensko
+motivy: [prace, prumysl, radost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Ráno volají sirény továren k práci a píseň zní všude, kde se buduje."
 music: R. Červenka
 text: Otto Kaušitz
 ---

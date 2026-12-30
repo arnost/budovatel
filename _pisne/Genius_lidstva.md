@@ -2,6 +2,13 @@
 title: Genius lidstva
 obdobi: delnicke
 zeme: cesko
+motivy: [revoluce, boj, obet, bida, budoucnost]
+hlavni_motiv: revoluce
+mluvci: smiseny
+vyzva: false
+cas: [minulost, pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Zástupy s prapory jdou svrhnout modly zlata a osvobodit lidstvo."
 music: A. V. Žitek
 text: Leopold Kochmann
 ---

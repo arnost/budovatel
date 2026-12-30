@@ -2,6 +2,12 @@
 title: Píseň brigády
 obdobi: mezivalecne
 zeme: sssr
+motivy: [prace, prumysl, radost, budoucnost, laska, mladez]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Siréna ráno budí dívku a radostná brigáda jde do závodu vstříc novým dnům."
 music: Dmitrij Šostakovič
 text:  B. Kornilov
 preklad: Josef Urban

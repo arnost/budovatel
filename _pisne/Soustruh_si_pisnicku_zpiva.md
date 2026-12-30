@@ -2,6 +2,12 @@
 title: Soustruh si písničku zpívá
 obdobi: budovatelske
 zeme: madarsko
+motivy: [prumysl, prace, vesnice, vlast, budoucnost]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+obraz: "Soustruh zpívá a dělníci v soutěži plní plán v úrodném kraji."
 music: Rudolf Maros
 text: András Bajcza
 preklad: L. Kubišta

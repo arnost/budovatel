@@ -2,6 +2,12 @@
 title: Velký svátek
 obdobi: budovatelske
 zeme: cesko
+motivy: [svatek, sssr, prumysl, radost]
+hlavni_motiv: svatek
+mluvci: ja
+vyzva: false
+cas: [pritomnost, budoucnost]
+obraz: "Země zdobí okna květy a slaví výročí vítězství a přátelství se Sověty."
 music: Rudolf Kubín
 text: Josef Sýkora
 ---

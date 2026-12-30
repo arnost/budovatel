@@ -2,6 +2,13 @@
 title: Jen vpřed
 obdobi: obrozeni
 zeme: nemecko
+motivy: [boj, bida, solidarita, laska, budoucnost]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost, budoucnost]
+nepritel: [kapitaliste]
+obraz: "Heslo vpřed volá proti otrokářství za svobodu a štěstí chudých."
 music: K. Gaebel
 preklad: J. Sládek
 ---

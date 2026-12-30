@@ -2,6 +2,12 @@
 title: Nový život
 obdobi: budovatelske
 zeme: nemecko
+motivy: [budoucnost, bida, solidarita]
+hlavni_motiv: budoucnost
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Soudruzi zvou váhavce, aby se přidal k budování nového života bez bídy."
 preklad: Vilém Závada
 youtube: cNXUK8-8wUI
 ---

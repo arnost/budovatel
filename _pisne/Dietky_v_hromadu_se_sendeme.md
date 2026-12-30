@@ -2,6 +2,12 @@
 title: Dietky, v hromadu se senděme
 obdobi: nejstarsi
 zeme: cesko
+motivy: [boj, revoluce, radost]
+hlavni_motiv: boj
+mluvci: my
+vyzva: true
+cas: [pritomnost]
+obraz: "Husité vítají vítězné bratry po porážce nepřítele a děkují Bohu."
 youtube: Um89WSzmzGA
 ---
 

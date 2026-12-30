@@ -2,6 +2,12 @@
 title: Písnička radostná
 obdobi: budovatelske
 zeme: cesko
+motivy: [prace, mladez, radost, revoluce, budoucnost, bida, vlast]
+hlavni_motiv: prace
+mluvci: my
+vyzva: true
+cas: [minulost, pritomnost, budoucnost]
+obraz: "Mládež s jásotem a hurá vrhá do práce, aby z vlasti udělala ráj."
 music: Karel Reiner
 text: Ada Kavan-Rys
 ---

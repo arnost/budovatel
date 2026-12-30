@@ -7,30 +7,27 @@ Se zpěvem a smíchem (1950), Zpěvník pionýrů, Velký zpěvník písní SSSR
 Hotovo: Zpíváme 1948, Armáda zpívá, Sborové písně a tance SA, Zpěvník pro 1.–5. roč., Český revoluční zpěvník,
 Písně Radima Drejsla, Písně AUS VN 1 a 2, My všichni, Zpěvník naší tělovýchovy, Písně přátel.
 
-## Objednáno
+## Objednáno (30. 12. 2026)
 
 - [x] **Za Gottwalda vpřed** – vojenské písně českých a slovenských skladatelů (Horák, Naše vojsko 1953, 311 s.), 300 Kč:
   https://www.dva-antikvari.cz/za-gottwalda-vpred-vojenske-pisne-ceskych-a-slovenskych-skladatelu/
 - [x] **Radost – písně a častušky** (Kulturní brigáda Radost, upr. L. Podéšť, Orbis 1951), 40 Kč:
   https://www.antikvariatstruharov.cz/p/radost-pisne-a-castusky-pro-smiseny-sbor-s-doprovodem-harmoniky-kulturni-brigada-radost-upravil-ludvik-podest/
-
-## Doporučené
-
-- **Mládí zpívá** – zpěvník Soutěže tvořivosti mládeže (ÚSČM 1948/1949, 139 s.)
+- [x] **Mládí zpívá** – zpěvník Soutěže tvořivosti mládeže (ÚSČM 1948/1949, 139 s.)
   - Avion 1949, 49 Kč: https://www.antikavion.cz/kniha/mladi-zpiva-1949?produkt=1524371
   - Avion 1949, 49 Kč: https://www.antikavion.cz/kniha/mladi-zpiva-1949?produkt=1472998
   - Avion 1948, 49 Kč: https://www.antikavion.cz/kniha/mladi-zpiva-1948?produkt=887695
   - Červený knír 1949, 80 Kč: https://www.cervenyknir.cz/autor-neuveden-mladi-zpiva-103825v
   - Dva antikváři (red. J. Hájková, 1948), 200 Kč: https://www.dva-antikvari.cz/mladi-zpiva/
-- **Mládí zpívá 2. díl** (Zpěvník STM 1950, 58 s.)
+- [x] **Mládí zpívá 2. díl** (Zpěvník STM 1950, 58 s.)
   - Avion, 79 Kč: https://www.antikavion.cz/kniha/mladi-zpiva-1950?produkt=1812690
   - Antikvariát Brno, 69 Kč: https://antikvariat-brno.cz/kniha/37526-mladi-zpiva-zpevnik-souteze-tvorivosti-mladeze-1950-2-dil-1950
   - Wales, 80 Kč: https://wales.cz/titul/mladi-zpiva-2-dil
   - Trigon: https://trigon-knihy.cz/mladi-zpiva-druhy-dil
-- **Mládí zpívá 3. díl** (Burghauser – Kubr, Orbis 1950, 124 s., 1–4 hlasy s kytarou nebo harmonikou)
+- [x] **Mládí zpívá 3. díl** (Burghauser – Kubr, Orbis 1950, 124 s., 1–4 hlasy s kytarou nebo harmonikou)
   - U nás, 50 Kč: https://www.antik-u-nas.cz/index.php?id_product=27304&controller=product
   - Antikvariát Brno, 89 Kč: https://antikvariat-brno.cz/kniha/burghauser-jarmil-mladi-zpiva-zpevnik-souteze-tvorivosti-mladeze-dil-3-pro-1-4-hlasy-sbor-s-1950
-- **Písně boje a vítězství** (Horák, Naše vojsko 1953, 319 s., sovětské písně z války, česky a rusky)
+- [x] **Písně boje a vítězství** (Horák, Naše vojsko 1953, 319 s., sovětské písně z války, česky a rusky)
   - Avion, 149 Kč: https://www.antikavion.cz/kniha/pisne-boje-a-vitezstvi-1953?produkt=1695185
   - Valentinská, 149 Kč: http://www.valentinska.cz/index.php?route=product/product&product_id=765164
   - Bohumín, 300 Kč: https://www.antikvariat-bohumin.cz/cz/knihy/novinky-noty-zpevniky-o-hudbe/51449-pisne-boje-a-vitezstvi.html

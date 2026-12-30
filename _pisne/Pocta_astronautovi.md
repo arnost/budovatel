@@ -1,6 +1,7 @@
 ---
 title: Pocta astronautovi
 obdobi: sedesata
+zeme: cesko
 music: Jaromír Hnilička
 text: Pavel Pácl
 youtube: eF5HZUFUdKA

@@ -1,6 +1,7 @@
 ---
 title: Srdce generála
 obdobi: budovatelske
+zeme: polsko
 music: Henryk Swolkień
 text: Robert Stiller
 preklad: Erich Sojka

@@ -1,6 +1,7 @@
 ---
 title: Píseň míru a družby
 obdobi: budovatelske
+zeme: sssr
 music:
   - V. Šainskij
   - Michail Jordanskij

@@ -1,6 +1,7 @@
 ---
 title: Ať žije svoboda
 obdobi: obrozeni
+zeme: nemecko
 music: Konradin Kreutzer
 text: August Heinrich Hoffmann von Fallersleben
 preklad: J. Sládek

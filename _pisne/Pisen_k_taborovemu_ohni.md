@@ -1,6 +1,7 @@
 ---
 title: Píseň k táborovému ohni
 obdobi: mezivalecne
+zeme: cesko
 music: E. F. Burian
 text: E. F. Burian
 ---

@@ -1,6 +1,7 @@
 ---
 title: Kalinka
 obdobi: obrozeni
+zeme: sssr
 wikipedie: "Kalinka"
 music: Ivan Larionov
 text: Ivan Larionov

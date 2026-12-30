@@ -1,6 +1,7 @@
 ---
 title: Když se národ přestal bát své vlády
 obdobi: delnicke
+zeme: cesko
 text: Jindřich Štemberka
 ---
 

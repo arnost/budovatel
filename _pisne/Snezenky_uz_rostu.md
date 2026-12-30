@@ -1,6 +1,7 @@
 ---
 title: Sněženky už rostú
 obdobi: budovatelske
+zeme: cesko
 music: Jiřina Mikulenková
 text: Jiřina Mikulenková
 ---

@@ -1,6 +1,7 @@
 ---
 title: Halo, halo, Bandung
 obdobi: budovatelske
+zeme: indonesie
 preklad: M. Kubr
 ---
 

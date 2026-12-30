@@ -1,6 +1,7 @@
 ---
 title: Ještě nikdy nebylo
 obdobi: budovatelske
+zeme: cesko
 music:  Pavel Štěpán
 text: Erik Adolf Saudek
 ---

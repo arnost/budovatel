@@ -1,6 +1,7 @@
 ---
 title: Píseň vzbouřených sedláků
 obdobi: mezivalecne
+zeme: cesko
 music: Míla Kraus
 text: Jaroslav Vrchlický
 ---

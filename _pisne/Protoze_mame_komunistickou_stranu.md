@@ -1,6 +1,7 @@
 ---
 title: Protože máme komunistickou stranu
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Chlapci a děvčata, vpřed
 obdobi: budovatelske
+zeme: cesko
 music: Alois Palouček
 text: Václav Čtvrtek
 ---

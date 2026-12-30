@@ -1,6 +1,7 @@
 ---
 title: Na Lhoteckém panství
 obdobi: selske
+zeme: cesko
 ---
 
 Na Lhoteckém panství chleba nemají,  

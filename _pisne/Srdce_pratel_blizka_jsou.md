@@ -1,6 +1,7 @@
 ---
 title: Srdce přátel blízká jsou
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Erich Sojka
 ---

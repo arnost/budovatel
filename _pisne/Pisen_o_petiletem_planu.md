@@ -1,6 +1,7 @@
 ---
 title: Píseň o pětiletém plánu
 obdobi: mezivalecne
+zeme: cesko
 music: Alois Hába
 ---
 

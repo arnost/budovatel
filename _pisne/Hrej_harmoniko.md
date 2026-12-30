@@ -1,6 +1,7 @@
 ---
 title: Hrej, harmoniko
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Makarov
 text: Sergej Alymov
 preklad: L. Kubišta

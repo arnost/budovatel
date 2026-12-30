@@ -1,6 +1,7 @@
 ---
 title: Častuška vzorného vojáka
 obdobi: budovatelske
+zeme: slovensko
 music: Štefan Ladižinský
 text: Štefan Ladižinský
 ---

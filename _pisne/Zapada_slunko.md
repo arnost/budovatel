@@ -1,6 +1,7 @@
 ---
 title: Zapadá slunko
 obdobi: delnicke
+zeme: cesko
 text: Norbert Zoula
 ---
 

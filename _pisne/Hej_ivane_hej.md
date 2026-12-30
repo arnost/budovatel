@@ -1,6 +1,7 @@
 ---
 title: Hej, Ivane, hej
 obdobi: mezivalecne
+zeme: cesko
 music: Gracián
 text: El-Car
 ---

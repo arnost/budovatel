@@ -1,6 +1,7 @@
 ---
 title: Hymna bulharských vzbouřenců
 obdobi: budovatelske
+zeme: bulharsko
 music: Ljubomir Pipkov
 text: K. Kjuljakov
 preklad: Kamil Bednář

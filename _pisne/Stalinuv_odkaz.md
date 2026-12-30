@@ -1,6 +1,7 @@
 ---
 title: Stalinův odkaz
 obdobi: budovatelske
+zeme: cesko
 music: Vladimír Růžek
 text: Olga Simová
 ---

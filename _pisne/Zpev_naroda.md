@@ -1,6 +1,7 @@
 ---
 title: Zpěv národa
 obdobi: budovatelske
+zeme: cesko
 music: Karel K. Chvalovský
 text: E. Prkno
 ---

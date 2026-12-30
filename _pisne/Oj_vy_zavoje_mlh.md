@@ -1,6 +1,7 @@
 ---
 title: Oj, vy závoje mlh
 obdobi: mezivalecne
+zeme: sssr
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Josef Urban

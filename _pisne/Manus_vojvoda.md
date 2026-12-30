@@ -1,6 +1,7 @@
 ---
 title: Manuš vojvoda
 obdobi: delnicke
+zeme: bulharsko
 youtube: f8M9tdnL1a0
 ---
 

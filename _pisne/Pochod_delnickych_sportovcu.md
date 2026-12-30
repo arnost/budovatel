@@ -1,6 +1,7 @@
 ---
 title: Pochod dělnických sportovců
 obdobi: budovatelske
+zeme: cesko
 music: Jaroslav Hurt
 text: Jaroslav Toman
 ---

@@ -1,6 +1,7 @@
 ---
 title: Stůjme na stráži
 obdobi: budovatelske
+zeme: cesko
 music: Karel Reiner
 text: Jaroslav Pokorný
 ---

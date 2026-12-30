@@ -1,6 +1,7 @@
 ---
 title: Ay, Carmela
 obdobi: mezivalecne
+zeme: spanelsko
 preklad:
   - Jarmil Burghauser
   - M. Kubr

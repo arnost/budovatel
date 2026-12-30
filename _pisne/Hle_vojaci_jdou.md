@@ -1,6 +1,7 @@
 ---
 title: Hle, vojáci jdou
 obdobi: budovatelske
+zeme: sssr
 music: Kirill Molčanov
 text: Michail Lvovskij
 preklad: J. Milde

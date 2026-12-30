@@ -1,6 +1,7 @@
 ---
 title: První máj
 obdobi: budovatelske
+zeme: rumunsko
 music: M. Vescan
 text: T. Brudiu
 preklad: L. Kubišta

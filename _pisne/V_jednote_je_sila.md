@@ -1,6 +1,7 @@
 ---
 title: V jednotě je síla
 obdobi: mezivalecne
+zeme: cina
 music: Lu Su
 text: Mu Chung
 preklad: Václav Sýkora

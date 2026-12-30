@@ -1,6 +1,7 @@
 ---
 title: Voják úderník
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: J3cEF7UwUrM

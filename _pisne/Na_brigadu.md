@@ -1,6 +1,7 @@
 ---
 title: Na brigádu
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: O. Bárta
 ---

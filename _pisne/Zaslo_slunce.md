@@ -1,6 +1,7 @@
 ---
 title: Zašlo slunce
 obdobi: budovatelske
+zeme: sssr
 music: Matvej Blantěr
 text: Alexandr Kovalenkov
 preklad: L. Kubišta

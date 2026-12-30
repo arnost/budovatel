@@ -1,6 +1,7 @@
 ---
 title: Hymna sovětského svazu
 obdobi: mezivalecne
+zeme: sssr
 wikipedie: "Hymna Sovětského svazu"
 music:  A. V. Alexandrov
 text:

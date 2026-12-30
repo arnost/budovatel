@@ -1,6 +1,7 @@
 ---
 title: Buď zdráva naše země!
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Srnka
 text: Jiří Kafka
 ---

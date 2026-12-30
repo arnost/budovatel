@@ -1,6 +1,7 @@
 ---
 title: Velký svátek
 obdobi: budovatelske
+zeme: cesko
 music: Rudolf Kubín
 text: Josef Sýkora
 ---

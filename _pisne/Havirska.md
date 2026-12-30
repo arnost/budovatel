@@ -1,6 +1,7 @@
 ---
 title: Havířská
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Pauer
 text: Miloš Vacík
 ---

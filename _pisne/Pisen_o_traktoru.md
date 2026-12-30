@@ -1,6 +1,7 @@
 ---
 title: Píseň o traktoru
 obdobi: budovatelske
+zeme: madarsko
 music: Rudolf Maros
 text: Lajos Kónya
 preklad: L. Kubišta

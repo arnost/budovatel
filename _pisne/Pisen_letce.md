@@ -1,6 +1,7 @@
 ---
 title: Píseň letce
 obdobi: budovatelske
+zeme: sssr
 music: Michail Jordanskij
 text: Vladimir Majakovskij
 preklad: Karel Tachovský

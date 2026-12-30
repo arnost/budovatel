@@ -1,6 +1,7 @@
 ---
 title: Brigádníci
 obdobi: budovatelske
+zeme: cesko
 music: M. Hynková
 text: M. Chýlková
 ---

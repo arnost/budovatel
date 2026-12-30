@@ -1,6 +1,7 @@
 ---
 title: Pochod
 obdobi: budovatelske
+zeme: sssr
 music: S. V. Kljačko
 text: Josef Urban
 ---

@@ -1,6 +1,7 @@
 ---
 title: My jsme hoši
 obdobi: mezivalecne
+zeme: cesko
 text: V. Křemen
 ---
 

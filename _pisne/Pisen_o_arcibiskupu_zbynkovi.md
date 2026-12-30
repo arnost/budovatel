@@ -1,6 +1,7 @@
 ---
 title: Píseň o arcibiskupu Zbyňkovi
 obdobi: nejstarsi
+zeme: cesko
 youtube: PuVDCJcfR4k
 ---
 

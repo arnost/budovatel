@@ -1,6 +1,7 @@
 ---
 title: Píseň o Fučíkovi
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: GvkaDNLA41U

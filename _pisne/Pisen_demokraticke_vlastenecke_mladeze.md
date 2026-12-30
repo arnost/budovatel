@@ -1,6 +1,7 @@
 ---
 title: Píseň demokratické vlastenecké mládeže
 obdobi: budovatelske
+zeme: korea
 music: Kim Sun-Nam
 ---
 

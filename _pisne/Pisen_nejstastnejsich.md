@@ -1,6 +1,7 @@
 ---
 title: Píseň nejšťastnějších
 obdobi: budovatelske
+zeme: sssr
 music: A. Alexandrov
 text: Nina Sakonská
 preklad: Karel Tachovský

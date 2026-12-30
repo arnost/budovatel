@@ -1,6 +1,7 @@
 ---
 title: Kanál v Myzeqi
 obdobi: budovatelske
+zeme: albanie
 music: Kristo Kono
 text: Aleks Çaçi
 preklad: Kamil Bednář

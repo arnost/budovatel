@@ -1,6 +1,7 @@
 ---
 title: Za Gottwalda vpřed!
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: 9v7acHCE3bM

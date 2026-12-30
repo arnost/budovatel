@@ -1,6 +1,7 @@
 ---
 title: Nikoho se nebojte
 obdobi: selske
+zeme: cesko
 ---
 
 Nikoho se nebojte,  

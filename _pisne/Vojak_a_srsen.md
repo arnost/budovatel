@@ -1,6 +1,7 @@
 ---
 title: Voják a sršeň
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: 94esBmggowY

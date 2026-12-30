@@ -1,6 +1,7 @@
 ---
 title: Tam, kde Orel rozpjal křídla
 obdobi: mezivalecne
+zeme: sssr
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: L. Kubišta

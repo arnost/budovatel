@@ -1,6 +1,7 @@
 ---
 title: Traktoristka (Traktoristko vzorná)
 obdobi: budovatelske
+zeme: cesko
 youtube: B1HDKPdaH8s
 ---
 

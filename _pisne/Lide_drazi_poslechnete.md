@@ -1,6 +1,7 @@
 ---
 title: Lidé drazí, poslechněte
 obdobi: delnicke
+zeme: cesko
 ---
 
 Lidé drazí, poslechněte,  

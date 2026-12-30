@@ -1,6 +1,7 @@
 ---
 title: Říjnová
 obdobi: budovatelske
+zeme: madarsko
 music: Gyula Dávid
 text: Sándor Tóth
 preklad: L. Kubišta

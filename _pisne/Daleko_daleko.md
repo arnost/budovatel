@@ -1,6 +1,7 @@
 ---
 title: Daleko, daleko
 obdobi: budovatelske
+zeme: sssr
 music: G. Nosov
 text: A. Čurkin
 preklad: Jelena Holečková

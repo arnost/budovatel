@@ -1,6 +1,7 @@
 ---
 title: Na stráži míru
 obdobi: budovatelske
+zeme: sssr
 music: V. Bělyj
 text:  I. Frenkel
 preklad: Josef Urban

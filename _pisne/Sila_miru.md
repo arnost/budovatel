@@ -1,6 +1,7 @@
 ---
 title: Síla míru
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Eduard Petiška
 ---

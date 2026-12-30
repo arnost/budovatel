@@ -1,6 +1,7 @@
 ---
 title: Komsomolská
 obdobi: budovatelske
+zeme: sssr
 music: J. Mejtus
 text:
   - A. Malyško

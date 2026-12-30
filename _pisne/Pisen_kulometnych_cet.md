@@ -1,6 +1,7 @@
 ---
 title: Píseň kulometných čet
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Pavel Kohout
 ---

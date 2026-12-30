@@ -1,6 +1,7 @@
 ---
 title: Co hájíme, co střežíme
 obdobi: budovatelske
+zeme: sssr
 music: P. Akulenko
 text: Jakov Švedov
 preklad: L. Kubišta

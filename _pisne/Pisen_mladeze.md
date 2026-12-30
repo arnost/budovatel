@@ -1,6 +1,7 @@
 ---
 title: Píseň mládeže
 obdobi: budovatelske
+zeme: sssr
 music: Isaak Dunajevskij
 text: Michail Matusovskij
 preklad:

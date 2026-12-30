@@ -1,6 +1,7 @@
 ---
 title: Železná častuška
 obdobi: budovatelske
+zeme: cesko
 music: Rudolf Kubín
 text: Erich Sojka
 ---

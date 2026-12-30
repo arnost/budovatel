@@ -1,6 +1,7 @@
 ---
 title: Jde dál po Uralu Čapajeva voj
 obdobi: mezivalecne
+zeme: sssr
 youtube: grkIbBE5zRE
 ---
 

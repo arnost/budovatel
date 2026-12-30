@@ -1,6 +1,7 @@
 ---
 title: Když strana zavolá
 obdobi: budovatelske
+zeme: madarsko
 music: István Sárközy
 text: Olga Sárközy
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Mladá píseň
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Anna Hostomská
 ---

@@ -1,6 +1,7 @@
 ---
 title: Píseň albánské armády
 obdobi: mezivalecne
+zeme: albanie
 music: Dhora Leka
 text: Andrea Varfi
 preklad: Josef Urban

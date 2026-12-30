@@ -1,6 +1,7 @@
 ---
 title: Valčík přátelství
 obdobi: budovatelske
+zeme: sssr
 music: Aram Chačaturjan
 text: G. Rublov
 preklad: L. Kubišta

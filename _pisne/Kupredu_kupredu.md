@@ -1,6 +1,7 @@
 ---
 title: Kupředu, kupředu!
 obdobi: budovatelske
+zeme: cesko
 music: Jan Fadrhons
 text: B. Tyleček
 ---

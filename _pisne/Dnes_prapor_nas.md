@@ -1,6 +1,7 @@
 ---
 title: Dnes prapor náš
 obdobi: budovatelske
+zeme: cesko
 music: Jindřich Juřina
 text: Jindřich Juřina
 ---

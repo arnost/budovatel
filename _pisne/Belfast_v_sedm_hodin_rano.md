@@ -1,6 +1,7 @@
 ---
 title: Belfast v sedm hodin ráno
 obdobi: normalizacni
+zeme: cesko
 music: P. Hannig
 text: J. Krůta
 youtube: aVCvaOCJ01w

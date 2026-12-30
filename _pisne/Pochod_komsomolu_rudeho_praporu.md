@@ -1,6 +1,7 @@
 ---
 title: Pochod Komsomolu Rudého praporu
 obdobi: budovatelske
+zeme: sssr
 music: Herman Žukovskyj
 text: Oleksa Juščenko
 preklad: Jelena Holečková

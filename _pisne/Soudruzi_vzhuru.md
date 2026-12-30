@@ -1,6 +1,7 @@
 ---
 title: Soudruzi, vzhůru!
 obdobi: budovatelske
+zeme: rumunsko
 music: Sergin Niculescu
 text:
   - Nina Cassian

@@ -1,6 +1,7 @@
 ---
 title: Pionýrská pochodová
 obdobi: budovatelske
+zeme: cesko
 music: S. Grossman
 text: B. Novotný
 ---

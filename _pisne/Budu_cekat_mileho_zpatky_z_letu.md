@@ -1,6 +1,7 @@
 ---
 title: Budu čekat milého zpátky z letu
 obdobi: budovatelske
+zeme: sssr
 music: Vano Muradeli
 text: A. Salnikov
 preklad: M. Kubr

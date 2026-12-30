@@ -1,6 +1,7 @@
 ---
 title: Borodino
 obdobi: obrozeni
+zeme: sssr
 music: M. Jordanovskij
 text: Michail Lermontov
 preklad: Bohumil Mathesius

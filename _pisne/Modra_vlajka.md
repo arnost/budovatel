@@ -1,6 +1,7 @@
 ---
 title: Modrá vlajka
 obdobi: budovatelske
+zeme: nemecko
 music: Hanns Eisler
 text: Johannes R. Becher
 preklad: Miroslav Kroh

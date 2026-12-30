@@ -1,6 +1,7 @@
 ---
 title: Pojď, soudruhu, nám podej ruku
 obdobi: budovatelske
+zeme: sssr
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: Jelena Holečková

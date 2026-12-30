@@ -1,6 +1,7 @@
 ---
 title: Píseň z fronty o Stalinovi
 obdobi: mezivalecne
+zeme: sssr
 music: V. Kočetov
 text: Vladimir Lugovskoj
 preklad: Jelena Holečková

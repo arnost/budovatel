@@ -1,6 +1,7 @@
 ---
 title: Na obranu míru
 obdobi: budovatelske
+zeme: cina
 text: Miroslav Kroh
 ---
 

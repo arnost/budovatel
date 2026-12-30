@@ -1,6 +1,7 @@
 ---
 title: Letci
 obdobi: budovatelske
+zeme: sssr
 music: A. Alexandrov
 text: Olga Vysotská
 preklad: Ludvík Kundera

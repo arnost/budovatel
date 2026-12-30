@@ -1,6 +1,7 @@
 ---
 title: Puška – dobrá družka
 obdobi: budovatelske
+zeme: rumunsko
 music: Mircea Alexe
 text: Mircea Radina
 preklad: L. Kubišta

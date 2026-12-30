@@ -1,6 +1,7 @@
 ---
 title: Pionýrská
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Strniště
 text: Jan Trefulka
 ---

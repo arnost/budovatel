@@ -1,6 +1,7 @@
 ---
 title: O svolánie Konstanské
 obdobi: nejstarsi
+zeme: cesko
 youtube: NB2N_dKkdJg
 ---
 

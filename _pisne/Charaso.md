@@ -1,6 +1,7 @@
 ---
 title: Charašó
 obdobi: budovatelske
+zeme: sssr
 music: Vano Muradeli
 text: Alexandr Žarov
 preklad:

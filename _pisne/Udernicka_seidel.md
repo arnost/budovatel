@@ -1,6 +1,7 @@
 ---
 title: Údernická
 obdobi: budovatelske
+zeme: cesko
 music: Jan Seidel
 text: Jarmil Sekera
 ---

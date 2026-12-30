@@ -1,6 +1,7 @@
 ---
 title: Já jsem horník a kdo je víc
 obdobi: budovatelske
+zeme: cesko
 music: Rudolf Kubín
 text: Bedřich Bičiště
 ---

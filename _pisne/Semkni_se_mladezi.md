@@ -1,6 +1,7 @@
 ---
 title: Semkni se, mládeži!
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Kručinin
 text: Pavel German
 preklad: B. V. Kanar

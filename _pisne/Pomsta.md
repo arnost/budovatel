@@ -1,6 +1,7 @@
 ---
 title: Pomsta
 obdobi: mezivalecne
+zeme: albanie
 music: Dhora Leka
 text: Fatmir Gjata
 preklad: Kamil Bednář

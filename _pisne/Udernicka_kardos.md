@@ -1,6 +1,7 @@
 ---
 title: Údernícka
 obdobi: budovatelske
+zeme: slovensko
 music: Dezider Kardoš
 text: Belo Tkáč
 ---

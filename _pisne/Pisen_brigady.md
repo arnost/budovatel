@@ -1,6 +1,7 @@
 ---
 title: Píseň brigády
 obdobi: mezivalecne
+zeme: sssr
 music: Dmitrij Šostakovič
 text:  B. Kornilov
 preklad: Josef Urban

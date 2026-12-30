@@ -1,6 +1,7 @@
 ---
 title: Všichni jsme mladí
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Vítězslav Nezval
 youtube: r3nqeUOtgpM

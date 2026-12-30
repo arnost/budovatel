@@ -1,6 +1,7 @@
 ---
 title: V cizí zemi
 obdobi: mezivalecne
+zeme: albanie
 preklad: Kamil Bednář
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Pochod rudých sportovců
 obdobi: mezivalecne
+zeme: cesko
 music: Vít Nejedlý
 text: Jan Dolina
 youtube: TxsWGaEiCTU

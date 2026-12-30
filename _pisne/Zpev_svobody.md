@@ -1,6 +1,7 @@
 ---
 title: Zpěv svobody
 obdobi: budovatelske
+zeme: cesko
 music: Jan Seidel
 text: Josef Hora
 youtube: GzSKf1x1JuA

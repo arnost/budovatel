@@ -1,6 +1,7 @@
 ---
 title: Pochod Dombrovského brigády
 obdobi: mezivalecne
+zeme: polsko
 text: A. Czak
 preklad: Erich Sojka
 ---

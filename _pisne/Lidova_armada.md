@@ -1,6 +1,7 @@
 ---
 title: Lidová armáda
 obdobi: budovatelske
+zeme: rumunsko
 music: Const. Costoli
 text: Valeriu Cămpeanu
 preklad: Erich Sojka

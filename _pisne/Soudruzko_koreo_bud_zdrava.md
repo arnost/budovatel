@@ -1,6 +1,7 @@
 ---
 title: Soudružko Koreo, buď zdráva!
 obdobi: budovatelske
+zeme: cesko
 music: Karel Reiner
 text: Václav Sýkora
 ---

@@ -1,6 +1,7 @@
 ---
 title: Zavzpomínal kozák
 obdobi: budovatelske
+zeme: sssr
 music: Konstantin Listov
 text: Alexandr Žarov
 preklad: L. Kubišta

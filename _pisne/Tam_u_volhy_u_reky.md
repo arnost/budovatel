@@ -1,6 +1,7 @@
 ---
 title: Tam u Volhy, u řeky
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Makarov
 text: J. Belinskij
 preklad: M. Kubr

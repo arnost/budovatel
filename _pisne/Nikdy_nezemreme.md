@@ -1,6 +1,7 @@
 ---
 title: Nikdy nezemřeme
 obdobi: mezivalecne
+zeme: cesko
 music: Karel Reiner
 text: Jan Noha
 ---

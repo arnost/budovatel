@@ -1,6 +1,7 @@
 ---
 title: Dva sokoli
 obdobi: mezivalecne
+zeme: sssr
 music: E. Jurevič
 preklad: Jelena Holečková
 youtube: hMF5C1xL1JM

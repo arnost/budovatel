@@ -1,6 +1,7 @@
 ---
 title: Lakomec
 obdobi: mezivalecne
+zeme: cesko
 music: Jan Urban
 text: Jan Hostáň
 ---

@@ -1,6 +1,7 @@
 ---
 title: Slavný den
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 youtube: rAH8kMe9f8A

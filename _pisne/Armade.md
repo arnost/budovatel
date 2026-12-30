@@ -1,6 +1,7 @@
 ---
 title: Armádě
 obdobi: budovatelske
+zeme: bulharsko
 music: Paraškev Chadžijev
 text: B. Rajnov
 preklad: Kamil Bednář

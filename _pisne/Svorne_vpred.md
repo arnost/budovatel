@@ -1,6 +1,7 @@
 ---
 title: Svorně vpřed
 obdobi: budovatelske
+zeme: cesko
 music: Karel Hába
 ---
 

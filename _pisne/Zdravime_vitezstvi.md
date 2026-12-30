@@ -1,6 +1,7 @@
 ---
 title: Zdravíme vítězství
 obdobi: budovatelske
+zeme: cina
 ---
 
 *Čínská bojová píseň.*

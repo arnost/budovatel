@@ -1,6 +1,7 @@
 ---
 title: Rudý prapor
 obdobi: delnicke
+zeme: polsko
 wikipedie: "Rudý prapor"
 text: Boleslav Czerwienski
 preklad: Běla Raichlová

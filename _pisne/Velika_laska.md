@@ -1,6 +1,7 @@
 ---
 title: Veliká láska
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Kručinin
 text: O. Fadějevová
 preklad: Milan Kundera

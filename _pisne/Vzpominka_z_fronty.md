@@ -1,6 +1,7 @@
 ---
 title: Vzpomínka z fronty
 obdobi: mezivalecne
+zeme: sssr
 music: Matvej Blantěr
 text: Jevgenij Dolmatovskij
 preklad: Josef Urban

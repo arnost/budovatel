@@ -1,6 +1,7 @@
 ---
 title: Maminkám
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: Z. Horal
 ---

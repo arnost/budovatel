@@ -1,6 +1,7 @@
 ---
 title: Partyzánská
 obdobi: mezivalecne
+zeme: polsko
 preklad: Erich Sojka
 ---
 

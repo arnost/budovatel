@@ -1,6 +1,7 @@
 ---
 title: Věrni rodné straně
 obdobi: budovatelske
+zeme: madarsko
 music: Béla Tardos
 text: Béla Tardos
 preklad: L. Kubišta

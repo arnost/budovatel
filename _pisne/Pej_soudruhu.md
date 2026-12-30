@@ -1,6 +1,7 @@
 ---
 title: Pěj, soudruhu
 obdobi: budovatelske
+zeme: sssr
 music: Z. Kompanějec
 text: Lev Ošanin
 preklad: Kamil Bednář

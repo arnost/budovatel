@@ -1,6 +1,7 @@
 ---
 title: Kročeje duní
 obdobi: budovatelske
+zeme: cesko
 music: Miroslav Krejčí
 text: Zd. Vaňorná
 ---

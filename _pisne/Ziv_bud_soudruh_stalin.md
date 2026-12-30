@@ -1,6 +1,7 @@
 ---
 title: Živ buď soudruh Stalin
 obdobi: budovatelske
+zeme: bulharsko
 music: F. Kutev
 text: Asen Bosev
 preklad: Kamil Bednář

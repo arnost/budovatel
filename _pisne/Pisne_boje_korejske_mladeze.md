@@ -1,6 +1,7 @@
 ---
 title: Písně boje korejské mládeže
 obdobi: budovatelske
+zeme: korea
 ---
 
 *Útlý sešitek obsahující písně plné bojů, krve, nadšení a Kim Ir-Sena. (Praha, 1950)*

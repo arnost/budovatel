@@ -1,6 +1,7 @@
 ---
 title: Vzhůru pionýři
 obdobi: budovatelske
+zeme: cesko
 music: Jan Tausinger
 text: Miloš Povondra
 ---

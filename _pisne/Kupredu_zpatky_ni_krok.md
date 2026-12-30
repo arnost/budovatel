@@ -1,6 +1,7 @@
 ---
 title: Kupředu, zpátky ni krok!
 obdobi: budovatelske
+zeme: cesko
 wikipedie: "Kupředu, zpátky ni krok!"
 music: Jan Seidel
 text: Bedřich Bobek

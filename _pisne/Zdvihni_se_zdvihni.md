@@ -1,6 +1,7 @@
 ---
 title: Zdvihni se, zdvihni
 obdobi: obrozeni
+zeme: cesko
 text: Karel Havlíček Borovský
 ---
 

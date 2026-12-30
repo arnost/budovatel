@@ -1,6 +1,7 @@
 ---
 title: Píseň o Sovětské armádě
 obdobi: mezivalecne
+zeme: sssr
 music: A. V. Alexandrov
 text: O. Kolyčev
 preklad: H. Vrbová

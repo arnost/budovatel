@@ -1,6 +1,7 @@
 ---
 title: Píseň o rozhodném kroku
 obdobi: budovatelske
+zeme: cesko
 music: Jan Seidel
 text: Jarmil Sekera
 youtube: Zll5Tpaj08k

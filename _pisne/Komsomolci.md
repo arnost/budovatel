@@ -1,6 +1,7 @@
 ---
 title: Komsomolci
 obdobi: budovatelske
+zeme: sssr
 music: Arkadij Ostrovskij
 text: Lev Ošanin
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Pochod desetitunařů
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Erich Sojka
 ---

@@ -1,6 +1,7 @@
 ---
 title: Zemědělská
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Pauer
 text: Jiří Pauer
 youtube: 3f1skfNGKME

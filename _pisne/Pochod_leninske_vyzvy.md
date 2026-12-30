@@ -1,6 +1,7 @@
 ---
 title: Pochod Leninské výzvy
 obdobi: mezivalecne
+zeme: cesko
 youtube: nIfaWm3KTP4
 ---
 

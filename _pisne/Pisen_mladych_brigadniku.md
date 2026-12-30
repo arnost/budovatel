@@ -1,6 +1,7 @@
 ---
 title: Píseň mladých brigádníků
 obdobi: budovatelske
+zeme: cesko
 music:  Miroslav Barvík
 text: Karel Michal Walló
 youtube: h7e7ltLyrts

@@ -1,6 +1,7 @@
 ---
 title: Píseň rudých borců
 obdobi: mezivalecne
+zeme: cesko
 music: Jan Urban
 text: S. K. Neumann
 youtube: 2HOsu9NyJNQ

@@ -1,6 +1,7 @@
 ---
 title: Elegie na Qemala Stafu
 obdobi: mezivalecne
+zeme: albanie
 preklad: Kamil Bednář
 ---
 

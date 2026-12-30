@@ -1,6 +1,7 @@
 ---
 title: Láska za lásku
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Stanislav Zvoníček
 ---

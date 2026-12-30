@@ -1,6 +1,7 @@
 ---
 title: Častuška do svědomí
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 ---

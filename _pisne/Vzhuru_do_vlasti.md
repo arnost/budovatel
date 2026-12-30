@@ -1,6 +1,7 @@
 ---
 title: Vzhůru do vlasti
 obdobi: mezivalecne
+zeme: polsko
 music: Aleksander Barchacz
 text: Leon Pasternak
 preklad: Erich Sojka

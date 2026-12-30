@@ -1,6 +1,7 @@
 ---
 title: Píseň francouzských přístavních dělníků
 obdobi: budovatelske
+zeme: francie
 music: Sullivan
 text: Morelly
 preklad: M. Kubr

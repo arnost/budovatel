@@ -1,6 +1,7 @@
 ---
 title: Častuška o nejmilejších
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Pavel Kohout
 ---

@@ -1,6 +1,7 @@
 ---
 title: Hymna polských družstevníků
 obdobi: mezivalecne
+zeme: polsko
 music: Ludomir Rogowski
 text: Kazimierz Andrzej Czyżowski
 preklad: Erich Sojka

@@ -1,6 +1,7 @@
 ---
 title: Brigádnický pochod
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Székely
 text: István Raics
 preklad: Josef Urban

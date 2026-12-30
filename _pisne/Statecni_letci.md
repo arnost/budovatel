@@ -1,6 +1,7 @@
 ---
 title: Stateční letci
 obdobi: budovatelske
+zeme: rumunsko
 music: Mircea Alexe
 text: C. Ghiban
 preklad: M. Kubr

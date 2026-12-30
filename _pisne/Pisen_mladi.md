@@ -1,6 +1,7 @@
 ---
 title: Píseň mládí
 obdobi: budovatelske
+zeme: sssr
 music: L. Bakalov
 text: Cezar Solodar
 preklad: Jelena Holečková

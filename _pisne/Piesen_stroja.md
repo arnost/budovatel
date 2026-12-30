@@ -1,6 +1,7 @@
 ---
 title: Pieseň stroja
 obdobi: budovatelske
+zeme: slovensko
 music: Alex. Dominik
 text: Aug. Petrik
 ---

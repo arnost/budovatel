@@ -1,6 +1,7 @@
 ---
 title: Jarní
 obdobi: budovatelske
+zeme: rumunsko
 music: Al. Manole
 text: G. Talaz
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Píseň o dalekém druhu
 obdobi: budovatelske
+zeme: sssr
 music: Isaak Dunajevskij
 text: Jevgenij Dolmatovskij
 preklad: Jelena Holečková

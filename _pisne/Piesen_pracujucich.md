@@ -1,6 +1,7 @@
 ---
 title: Pieseň pracujúcich
 obdobi: budovatelske
+zeme: slovensko
 music: Alexander Moyzes
 text: V. Húska
 ---

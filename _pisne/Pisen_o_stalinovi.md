@@ -1,6 +1,7 @@
 ---
 title: Píseň o Stalinovi
 obdobi: mezivalecne
+zeme: sssr
 music: Matvej Blantěr
 text:  A. Surkov
 preklad: Josef Urban

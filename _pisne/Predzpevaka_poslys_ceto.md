@@ -1,6 +1,7 @@
 ---
 title: Předzpěváka poslyš, četo
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Kručinin
 text: M. Borodovskij
 preklad: L. Kubišta

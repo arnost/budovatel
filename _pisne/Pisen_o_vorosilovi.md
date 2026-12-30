@@ -1,6 +1,7 @@
 ---
 title: Píseň o Vorošilovi
 obdobi: mezivalecne
+zeme: sssr
 music: A. V. Alexandrov
 text: O. Kolyčev
 preklad: Josef Urban

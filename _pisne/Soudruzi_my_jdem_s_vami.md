@@ -1,6 +1,7 @@
 ---
 title: Soudruzi, my jdem' s Vámi
 obdobi: budovatelske
+zeme: cesko
 music: V. Novotný
 text: E. Prkno
 ---

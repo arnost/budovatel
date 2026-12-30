@@ -1,6 +1,7 @@
 ---
 title: Oj, vy hory, vy balkánské hory
 obdobi: budovatelske
+zeme: sssr
 music: F. Maslov
 text: J. Belinskij
 preklad: L. Kubišta

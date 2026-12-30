@@ -1,6 +1,7 @@
 ---
 title: Píseň vítězná
 obdobi: budovatelske
+zeme: cesko
 music: Fr. A. Kypta
 text: Ant. Čejka
 ---

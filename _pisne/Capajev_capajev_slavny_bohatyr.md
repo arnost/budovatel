@@ -1,6 +1,7 @@
 ---
 title: Čapajev, Čapajev slavný bohatýr
 obdobi: mezivalecne
+zeme: sssr
 preklad: Michal Sedloň
 ---
 

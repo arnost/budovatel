@@ -1,6 +1,7 @@
 ---
 title: Veselá píseň
 obdobi: budovatelske
+zeme: madarsko
 music: Iván Patachich
 text: Olga Sárközy
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Letecká
 obdobi: budovatelske
+zeme: cesko
 music: Vladimír Sommer
 text: Miroslav Kroh
 ---

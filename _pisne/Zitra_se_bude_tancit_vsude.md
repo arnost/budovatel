@@ -1,6 +1,7 @@
 ---
 title: Zítra se bude tančit všude
 obdobi: budovatelske
+zeme: cesko
 wikipedie: "Zítra se bude tančit všude"
 music: Ludvík Podéšť
 text: Pavel Kohout

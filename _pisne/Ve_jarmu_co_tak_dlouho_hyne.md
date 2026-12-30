@@ -1,6 +1,7 @@
 ---
 title: Ve jarmu, co tak dlouho hyne
 obdobi: obrozeni
+zeme: cesko
 ---
 
 Ve jarmu, co tak dlouho hyne,  

@@ -1,6 +1,7 @@
 ---
 title: Do zbraně
 obdobi: mezivalecne
+zeme: recko
 ---
 
 Hřmí vrchol olympský, blesk blesky stíhá,  

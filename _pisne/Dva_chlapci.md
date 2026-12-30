@@ -1,6 +1,7 @@
 ---
 title: Dva chlapci
 obdobi: budovatelske
+zeme: polsko
 music: Alfred Gradstein
 text: Helena Kołaczkowska
 preklad: Erich Sojka

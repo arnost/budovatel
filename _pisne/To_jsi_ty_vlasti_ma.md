@@ -1,6 +1,7 @@
 ---
 title: To jsi ty, vlasti má
 obdobi: mezivalecne
+zeme: sssr
 music: Aram Chačaturjan
 text: Grigorij Gridov
 preklad: Kamil Bednář

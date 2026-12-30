@@ -1,6 +1,7 @@
 ---
 title: Rozletěla se strojů kola
 obdobi: mezivalecne
+zeme: cesko
 ---
 
 1. Rozletěla se strojů kola  

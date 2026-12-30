@@ -1,6 +1,7 @@
 ---
 title: Pohřební pochod ruských revolucionářů
 obdobi: delnicke
+zeme: sssr
 text: A. Archangelskij
 preklad: Jan Urban
 youtube: FDzh9PyAqPI

@@ -1,6 +1,7 @@
 ---
 title: Zpátky ni krok!
 obdobi: budovatelske
+zeme: cesko
 music: Josef Stanislav
 text:
   - O. Rambousková

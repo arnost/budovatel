@@ -1,6 +1,7 @@
 ---
 title: Žňová
 obdobi: budovatelske
+zeme: madarsko
 music: István Sárközy
 text: Dezső Mészöly
 preklad: L. Kubišta

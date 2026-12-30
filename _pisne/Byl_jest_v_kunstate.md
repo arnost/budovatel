@@ -1,6 +1,7 @@
 ---
 title: Byl jest v Kunštátě
 obdobi: selske
+zeme: cesko
 youtube: CH_X0hmrU8I
 ---
 

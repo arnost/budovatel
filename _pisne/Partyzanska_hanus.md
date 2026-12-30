@@ -1,6 +1,7 @@
 ---
 title: Partyzánská
 obdobi: budovatelske
+zeme: cesko
 music: Jan Hanuš
 ---
 

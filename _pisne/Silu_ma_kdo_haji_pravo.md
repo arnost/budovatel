@@ -1,6 +1,7 @@
 ---
 title: Sílu má, kdo hájí právo
 obdobi: budovatelske
+zeme: sssr
 music: Vladimir Zacharov
 text: Sergej Michalkov
 preklad: M. Kubr

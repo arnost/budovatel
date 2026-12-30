@@ -1,6 +1,7 @@
 ---
 title: Jedním proudem
 obdobi: budovatelske
+zeme: cesko
 music: F. A. Tichý
 text: Jan Korda
 ---

@@ -1,6 +1,7 @@
 ---
 title: Zdvihni se vzhůru
 obdobi: delnicke
+zeme: cesko
 text: Leopold Kochmann
 youtube: 87aO-QmlQ9Q
 ---

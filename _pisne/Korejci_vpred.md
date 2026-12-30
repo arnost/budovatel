@@ -1,6 +1,7 @@
 ---
 title: Korejci, vpřed
 obdobi: budovatelske
+zeme: korea
 music: Pak Chan Gu
 text: Li Čan
 preklad: L. Kubišta

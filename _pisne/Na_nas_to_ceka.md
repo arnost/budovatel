@@ -1,6 +1,7 @@
 ---
 title: Na nás to čeká
 obdobi: budovatelske
+zeme: cesko
 music: J. Boháč
 text:  Erich Sojka
 ---

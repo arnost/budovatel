@@ -1,6 +1,7 @@
 ---
 title: Crvena zvjezda
 obdobi: mezivalecne
+zeme: jugoslavie
 text: Vladimir Nazor
 youtube: tebQGMYR9MA
 ---

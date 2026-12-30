@@ -1,6 +1,7 @@
 ---
 title: Pochod veselých dětí
 obdobi: mezivalecne
+zeme: sssr
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: Jan Noha

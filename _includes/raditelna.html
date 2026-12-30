@@ -1,7 +1,7 @@
 <script>
 // Řazení tabulek class="raditelna" kliknutím na záhlaví sloupce (znovu = obráceně), výchozí podle 1. sloupce.
-// Buňka s data-razeni se řadí podle té hodnoty místo textu. #x v adrese seřadí podle sloupce th[data-skupina]
-// a skočí na první řádek tr[data-skupina="x"] (např. /pisne.phtml/#budovatelske).
+// Buňka s data-razeni se řadí podle té hodnoty místo textu. #x v adrese seřadí podle sloupce th[data-skupina="s"],
+// pokud některý řádek má tr[data-s="x"], a skočí na první takový (např. /pisne.phtml/#budovatelske, #polsko).
 (function () {
     var cesky = new Intl.Collator('cs', { numeric: true });
     Array.prototype.forEach.call(document.querySelectorAll('table.raditelna'), function (tabulka) {
@@ -25,9 +25,11 @@
             th.addEventListener('click', function () { serad(i, th.getAttribute('aria-sort') === 'ascending'); });
         });
         serad(0, false);
-        var skupina = decodeURIComponent(location.hash.slice(1)), sloupec = tabulka.tHead.querySelector('th[data-skupina]');
-        var prvni = skupina && sloupec && telo.querySelector('tr[data-skupina="' + skupina + '"]');
-        if (prvni) { serad(sloupec.cellIndex, false); prvni.scrollIntoView(); }
+        var skupina = decodeURIComponent(location.hash.slice(1));
+        Array.prototype.forEach.call(tabulka.tHead.querySelectorAll('th[data-skupina]'), function (sloupec) {
+            var prvni = skupina && telo.querySelector('tr[data-' + sloupec.getAttribute('data-skupina') + '="' + skupina + '"]');
+            if (prvni) { serad(sloupec.cellIndex, false); prvni.scrollIntoView(); }
+        });
     });
 })();
 </script>

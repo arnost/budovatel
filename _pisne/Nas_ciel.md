@@ -1,6 +1,7 @@
 ---
 title: Náš cieľ
 obdobi: budovatelske
+zeme: slovensko
 ---
 
 Náš cieľ je dnes trať mládeže,  

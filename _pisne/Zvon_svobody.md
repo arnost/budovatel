@@ -1,6 +1,7 @@
 ---
 title: Zvon svobody
 obdobi: budovatelske
+zeme: korea
 music: Li Ken-U
 text: Kim San-Hun
 preklad: Josef Urban

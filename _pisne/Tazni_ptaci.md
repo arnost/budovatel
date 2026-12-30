@@ -1,6 +1,7 @@
 ---
 title: Tažní ptáci
 obdobi: mezivalecne
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: L. Kubišta

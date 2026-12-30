@@ -1,6 +1,7 @@
 ---
 title: Píseň o hrdinech dněprovské přepravy
 obdobi: budovatelske
+zeme: sssr
 music: David Saliman-Vladimirov
 text: M. Lapirov
 preklad: Kamil Bednář

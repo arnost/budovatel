@@ -1,6 +1,7 @@
 ---
 title: Píseň komunistické straně
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: Vítězslav Nezval
 ---

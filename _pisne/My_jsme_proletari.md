@@ -1,6 +1,7 @@
 ---
 title: My jsme proletáři
 obdobi: delnicke
+zeme: cesko
 ---
 
 My jsme proletáři, tichý jako pěna,  

@@ -1,6 +1,7 @@
 ---
 title: Se zpěvem a smíchem
 obdobi: budovatelske
+zeme: cesko
 music: Josef Stanislav
 text: O. Rambousková
 youtube: YKwH__FDbJQ

@@ -1,6 +1,7 @@
 ---
 title: Pionýrský šátek
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: Jan Alda
 ---

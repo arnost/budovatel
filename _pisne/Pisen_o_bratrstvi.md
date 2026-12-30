@@ -1,6 +1,7 @@
 ---
 title: Píseň o bratrství
 obdobi: budovatelske
+zeme: polsko
 music: A. Klon
 text: R. Sadowski
 preklad: Erich Sojka

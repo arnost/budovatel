@@ -1,6 +1,7 @@
 ---
 title: Země krásná
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: nXWgPBNNDHA

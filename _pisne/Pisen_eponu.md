@@ -1,6 +1,7 @@
 ---
 title: Píseň Eponu
 obdobi: mezivalecne
+zeme: recko
 ---
 
 My mládež zlatou zbraní svého mládí  

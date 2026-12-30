@@ -1,6 +1,7 @@
 ---
 title: Brigádní
 obdobi: budovatelske
+zeme: cesko
 music: Alois Hába
 text: Alois Hába
 ---

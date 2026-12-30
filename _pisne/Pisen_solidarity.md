@@ -1,6 +1,7 @@
 ---
 title: Píseň solidarity
 obdobi: mezivalecne
+zeme: nemecko
 music: Hanns Eisler
 text: Bertolt Brecht
 preklad: F. Petřík

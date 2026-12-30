@@ -1,6 +1,7 @@
 ---
 title: Pionýři, pionýři
 obdobi: budovatelske
+zeme: cesko
 youtube: wVTYb86H938
 ---
 

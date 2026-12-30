@@ -1,6 +1,7 @@
 ---
 title: Traktoristka
 obdobi: budovatelske
+zeme: cesko
 music: Častuška
 text: M. Dušková
 ---

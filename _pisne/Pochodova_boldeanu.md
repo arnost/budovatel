@@ -1,6 +1,7 @@
 ---
 title: Pochodová
 obdobi: budovatelske
+zeme: rumunsko
 music: G. Boldeanu
 text: St. Gheorghiu
 preklad: L. Kubišta

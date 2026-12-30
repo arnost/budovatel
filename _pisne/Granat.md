@@ -1,6 +1,7 @@
 ---
 title: Granát
 obdobi: mezivalecne
+zeme: sssr
 music: Anatolij Novikov
 text: Viktor Gusev
 preklad: L. Kubišta

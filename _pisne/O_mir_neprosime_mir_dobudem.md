@@ -1,6 +1,7 @@
 ---
 title: O mír neprosíme, mír dobudem
 obdobi: budovatelske
+zeme: rumunsko
 music: Petre Filimon
 text: Stefan Tita
 preklad: L. Kubišta

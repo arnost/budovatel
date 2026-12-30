@@ -1,6 +1,7 @@
 ---
 title: Píseň mladých vojáků
 obdobi: budovatelske
+zeme: sssr
 music: P. Akulenko
 text: Jakov Švedov
 preklad: Kamil Bednář

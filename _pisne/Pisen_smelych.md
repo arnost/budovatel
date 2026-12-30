@@ -1,6 +1,7 @@
 ---
 title: Píseň smělých
 obdobi: mezivalecne
+zeme: sssr
 music: V. Bělyj
 text: A. Surkov
 preklad: Jelena Holečková

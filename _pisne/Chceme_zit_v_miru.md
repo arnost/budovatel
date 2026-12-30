@@ -1,6 +1,7 @@
 ---
 title: Chceme žít v míru!
 obdobi: budovatelske
+zeme: cesko
 music: Jaroslav Hurt
 text: Milan Vlček
 ---

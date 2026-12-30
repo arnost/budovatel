@@ -1,6 +1,7 @@
 ---
 title: Letecký kujavjak
 obdobi: budovatelske
+zeme: polsko
 music: S. Wysocki
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

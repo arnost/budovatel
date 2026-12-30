@@ -1,6 +1,7 @@
 ---
 title: Píseň o rudém tisku
 obdobi: mezivalecne
+zeme: cesko
 music: Josef Stanislav
 text: Franta Němec
 ---

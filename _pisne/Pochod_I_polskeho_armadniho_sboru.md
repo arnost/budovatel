@@ -1,6 +1,7 @@
 ---
 title: Pochod I. polského armádního sboru
 obdobi: mezivalecne
+zeme: polsko
 music: Aleksander Barchacz
 text: Adam Ważyk
 preklad: Erich Sojka

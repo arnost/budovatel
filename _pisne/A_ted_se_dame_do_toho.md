@@ -1,6 +1,7 @@
 ---
 title: A teď se dáme do toho
 obdobi: budovatelske
+zeme: cesko
 music: Saša Razov
 ---
 

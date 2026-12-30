@@ -1,6 +1,7 @@
 ---
 title: Se zpěvem na barikády práce
 obdobi: budovatelske
+zeme: cesko
 music: Jarmil Burghauser
 text: Jarmil Burghauser
 ---

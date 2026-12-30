@@ -1,6 +1,7 @@
 ---
 title: Píseň krumpáčů
 obdobi: budovatelske
+zeme: cesko
 music: Jaroslav Vaďura
 text: Jaroslav Rouček
 ---

@@ -1,6 +1,7 @@
 ---
 title: Písnička radostná
 obdobi: budovatelske
+zeme: cesko
 music: Karel Reiner
 text: Ada Kavan-Rys
 ---

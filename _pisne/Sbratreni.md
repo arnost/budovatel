@@ -1,6 +1,7 @@
 ---
 title: Sbratření
 obdobi: budovatelske
+zeme: rumunsko
 music: M. Vescan
 text: N. Nasta
 preklad: L. Kubišta

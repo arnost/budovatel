@@ -1,6 +1,7 @@
 ---
 title: Chceme mír!
 obdobi: budovatelske
+zeme: cesko
 music: Harry Macourek
 text: Karel Šiktanc
 ---

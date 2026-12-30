@@ -1,6 +1,7 @@
 ---
 title: Nedaleko Rostova
 obdobi: mezivalecne
+zeme: sssr
 preklad: Miroslav Kroh
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Do boje za mír
 obdobi: budovatelske
+zeme: bulharsko
 music: S. Obretenov
 preklad: Kamil Bednář
 ---

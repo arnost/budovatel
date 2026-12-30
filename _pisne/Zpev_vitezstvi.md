@@ -1,6 +1,7 @@
 ---
 title: Zpěv vítězství
 obdobi: budovatelske
+zeme: madarsko
 music: András Mihály
 text: István Raics
 preklad: L. Kubišta

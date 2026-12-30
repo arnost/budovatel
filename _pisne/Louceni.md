@@ -1,6 +1,7 @@
 ---
 title: Loučení
 obdobi: mezivalecne
+zeme: sssr
 music: Dmitrij Pokrass
 text: Michail Isakovskij
 preklad: S. Machonin

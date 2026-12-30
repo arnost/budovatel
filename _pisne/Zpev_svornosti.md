@@ -1,6 +1,7 @@
 ---
 title: Zpěv svornosti
 obdobi: budovatelske
+zeme: rumunsko
 music: Al. Manole
 text: Maria Ranteş
 preklad: L. Kubišta

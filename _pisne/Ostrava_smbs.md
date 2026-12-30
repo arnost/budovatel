@@ -1,6 +1,7 @@
 ---
 title: Ostrava – SMBS
 obdobi: budovatelske
+zeme: cesko
 music: Jan Tausinger
 text: Bohumír Fron
 ---

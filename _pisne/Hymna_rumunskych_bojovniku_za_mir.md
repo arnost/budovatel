@@ -1,6 +1,7 @@
 ---
 title: Hymna rumunských bojovníků za mír
 obdobi: budovatelske
+zeme: rumunsko
 music: Schwartzmann
 text: Eugen Frunză
 preklad: L. Kubišta

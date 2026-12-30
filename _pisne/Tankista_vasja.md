@@ -1,6 +1,7 @@
 ---
 title: Tankista Vasja
 obdobi: budovatelske
+zeme: polsko
 music: T. Ratkowski
 text: Robert Stiller
 preklad: Erich Sojka

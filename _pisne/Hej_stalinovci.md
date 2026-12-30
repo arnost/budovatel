@@ -1,6 +1,7 @@
 ---
 title: Hej, Stalinovci!
 obdobi: budovatelske
+zeme: cesko
 music: Vladimír Sommer
 text: Miloslav Zachata
 ---

@@ -1,6 +1,7 @@
 ---
 title: Vojákem jsem v armádě udatné
 obdobi: budovatelske
+zeme: madarsko
 music: Zdenko Tamássy
 text: István Raics
 preklad: L. Kubišta

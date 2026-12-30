@@ -1,6 +1,7 @@
 ---
 title: Říjnová
 obdobi: budovatelske
+zeme: sssr
 music: N. Fomenko
 text: N. Najďonová
 preklad: O. Bárta

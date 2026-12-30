@@ -1,6 +1,7 @@
 ---
 title: Pochod havířů
 obdobi: budovatelske
+zeme: cesko
 music: Zbyněk Přecechtěl
 text: Jan Šmolka
 ---

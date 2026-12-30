@@ -1,6 +1,7 @@
 ---
 title: Brigádnický pochod
 obdobi: budovatelske
+zeme: bulharsko
 music: Asen Karastojanov
 text: Ivan Burin
 preklad: Vlastimil Školaudy

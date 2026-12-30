@@ -1,6 +1,7 @@
 ---
 title: Naše strana
 obdobi: budovatelske
+zeme: bulharsko
 music: Georgi Zlatev-Čerkin
 text: K. Maslarski
 preklad: Kamil Bednář

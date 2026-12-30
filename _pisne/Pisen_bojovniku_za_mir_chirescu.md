@@ -1,6 +1,7 @@
 ---
 title: Píseň bojovníků za mír
 obdobi: budovatelske
+zeme: rumunsko
 music: I. D. Chirescu
 text: Gonciu D. Emil
 preklad: L. Kubišta

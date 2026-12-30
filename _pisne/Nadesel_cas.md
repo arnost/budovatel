@@ -1,6 +1,7 @@
 ---
 title: Nadešel čas
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Stanislav Neumann
 youtube: F208l1H7vNs

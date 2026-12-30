@@ -1,6 +1,7 @@
 ---
 title: Milion paží
 obdobi: delnicke
+zeme: cesko
 text: Fráňa Šrámek
 youtube: MSsajMR5Do8
 ---

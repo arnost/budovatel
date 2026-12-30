@@ -1,6 +1,7 @@
 ---
 title: Přátelé
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: Václav Dobiáš
 ---

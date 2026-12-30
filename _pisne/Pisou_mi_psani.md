@@ -1,6 +1,7 @@
 ---
 title: Píšou mi psaní
 obdobi: delnicke
+zeme: cesko
 text: Fráňa Šrámek
 youtube: rnc8XIGvjw4
 ---

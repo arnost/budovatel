@@ -1,6 +1,7 @@
 ---
 title: Kantáta straně a Enverovi
 obdobi: budovatelske
+zeme: albanie
 music: Kostandin Trako
 text: Andrea Varfi
 preklad: Kamil Bednář

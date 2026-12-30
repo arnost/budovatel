@@ -1,6 +1,7 @@
 ---
 title: Píseň svobody
 obdobi: mezivalecne
+zeme: albanie
 music: Dhora Leka
 preklad: Erich Sojka
 youtube: _nTD4psIEJM

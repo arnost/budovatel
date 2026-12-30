@@ -1,6 +1,7 @@
 ---
 title: U ohně
 obdobi: budovatelske
+zeme: bulharsko
 music: S. Obretenov
 text: L. Ogňanov
 preklad: Kamil Bednář

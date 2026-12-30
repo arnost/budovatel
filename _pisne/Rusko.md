@@ -1,6 +1,7 @@
 ---
 title: Rusko
 obdobi: budovatelske
+zeme: sssr
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: J. Milde

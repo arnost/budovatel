@@ -1,6 +1,7 @@
 ---
 title: Hraničářská
 obdobi: budovatelske
+zeme: cesko
 ---
 
 Lesy šumí smutnou píseň, bouře stromy vyvrací  

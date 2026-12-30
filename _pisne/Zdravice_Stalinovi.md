@@ -1,6 +1,7 @@
 ---
 title: Zdravice Stalinovi
 obdobi: budovatelske
+zeme: madarsko
 music: György Kurtág
 text: Rezső Baros
 preklad: L. Kubišta

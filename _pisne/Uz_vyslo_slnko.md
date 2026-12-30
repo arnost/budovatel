@@ -1,6 +1,7 @@
 ---
 title: Už vyšlo slnko
 obdobi: budovatelske
+zeme: slovensko
 music: Ján Pöschl
 text:
   - Pavol Štefánik

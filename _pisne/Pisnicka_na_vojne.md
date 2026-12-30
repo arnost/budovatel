@@ -1,6 +1,7 @@
 ---
 title: Písnička na vojně
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: Acte1jAkiCU

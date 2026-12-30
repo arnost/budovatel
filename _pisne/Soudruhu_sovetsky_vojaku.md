@@ -1,6 +1,7 @@
 ---
 title: Soudruhu sovětský vojáku
 obdobi: normalizacni
+zeme: cesko
 music: Pavel Brunát
 ---
 

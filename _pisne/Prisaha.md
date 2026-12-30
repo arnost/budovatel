@@ -1,6 +1,7 @@
 ---
 title: Přísaha
 obdobi: budovatelske
+zeme: cesko
 music: F. Říčka
 text: F. Dobeš
 ---

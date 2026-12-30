@@ -1,6 +1,7 @@
 ---
 title: Radost zemědělce
 obdobi: budovatelske
+zeme: cesko
 text: J. Hilčr
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Píseň pracujících
 obdobi: budovatelske
+zeme: nemecko
 music: Hanns Eisler
 text: Stephan Hermlin
 preklad: Erich Sojka

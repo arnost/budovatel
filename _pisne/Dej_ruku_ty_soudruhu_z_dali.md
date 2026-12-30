@@ -1,6 +1,7 @@
 ---
 title: Dej ruku, ty soudruhu z dáli
 obdobi: budovatelske
+zeme: sssr
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad:

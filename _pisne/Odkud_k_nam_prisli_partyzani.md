@@ -1,6 +1,7 @@
 ---
 title: Odkud k nám přišli partyzáni
 obdobi: mezivalecne
+zeme: albanie
 preklad: Kamil Bednář
 ---
 

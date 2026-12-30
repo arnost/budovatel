@@ -1,6 +1,7 @@
 ---
 title: Armáda a lid
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

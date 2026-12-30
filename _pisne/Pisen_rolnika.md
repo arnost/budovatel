@@ -1,6 +1,7 @@
 ---
 title: Píseň rolníka
 obdobi: budovatelske
+zeme: korea
 music: Ten Ten-Gil
 text: Pak Sek-Ten
 preklad: Josef Urban

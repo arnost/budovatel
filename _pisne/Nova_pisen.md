@@ -1,6 +1,7 @@
 ---
 title: Nová píseň
 obdobi: obrozeni
+zeme: cesko
 music: J. Vorel
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Demokratická mládež
 obdobi: budovatelske
+zeme: cina
 music: Ma-Ko
 text: Hsi Yang
 preklad: Kamil Bednář

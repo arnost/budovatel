@@ -1,6 +1,7 @@
 ---
 title: Mi smo mladi skojevci
 obdobi: budovatelske
+zeme: jugoslavie
 ---
 
 My smo mladi skojevci,  

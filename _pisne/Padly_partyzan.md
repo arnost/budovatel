@@ -1,6 +1,7 @@
 ---
 title: Padlý partyzán
 obdobi: mezivalecne
+zeme: albanie
 preklad: Kamil Bednář
 ---
 

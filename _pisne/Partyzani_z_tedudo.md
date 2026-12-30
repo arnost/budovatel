@@ -1,6 +1,7 @@
 ---
 title: Partyzáni z Teďudo
 obdobi: budovatelske
+zeme: korea
 music: Kim Sun-Nam
 text: Pak Čan-Mo
 preklad: Josef Urban

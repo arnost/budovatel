@@ -1,6 +1,7 @@
 ---
 title: Miluji novou Čínu
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

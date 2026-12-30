@@ -1,6 +1,7 @@
 ---
 title: Jednou nebudeme malí
 obdobi: budovatelske
+zeme: cesko
 music: Svatopluk Havelka
 text: Josef Brukner
 youtube: kataXaJRDRA

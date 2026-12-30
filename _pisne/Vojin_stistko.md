@@ -1,6 +1,7 @@
 ---
 title: Vojín Štístko
 obdobi: normalizacni
+zeme: cesko
 music: Karel Černoch
 youtube: dqsHkgCS7Qo
 ---

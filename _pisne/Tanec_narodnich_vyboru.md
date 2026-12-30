@@ -1,6 +1,7 @@
 ---
 title: Tanec národních výborů
 obdobi: budovatelske
+zeme: rumunsko
 music: G. Boldeanu
 text: C. Ghiban
 preklad: M. Kubr

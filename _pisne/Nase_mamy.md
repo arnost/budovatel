@@ -1,6 +1,7 @@
 ---
 title: Naše mámy
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: Jiří V. Svoboda
 ---

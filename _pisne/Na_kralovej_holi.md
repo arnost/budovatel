@@ -1,6 +1,7 @@
 ---
 title: Na Královej holi
 obdobi: selske
+zeme: slovensko
 ---
 
 Na Kráľovej holi jasná vatra svieti,  

@@ -1,6 +1,7 @@
 ---
 title: Za hvězdou jitřní
 obdobi: delnicke
+zeme: nemecko
 music:  Leopold Knebelsberger
 text: Heinrich A. Eildermann
 preklad: Vilém Závada

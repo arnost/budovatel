@@ -1,6 +1,7 @@
 ---
 title: Zpěv o Mao Ce-tunovi
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

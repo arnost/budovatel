@@ -1,6 +1,7 @@
 ---
 title: Koreo vpřed!
 obdobi: budovatelske
+zeme: korea
 preklad: Miroslav Kroh
 youtube: m7GIwbO_wgM
 ---

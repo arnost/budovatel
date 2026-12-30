@@ -1,6 +1,7 @@
 ---
 title: Hymna Mezinárodního svazu studentstva
 obdobi: budovatelske
+zeme: sssr
 music:  Vano Muradeli
 preklad: V. Šárovec
 youtube: te8dl5PN35w

@@ -1,6 +1,7 @@
 ---
 title: Píseň jednotné fronty
 obdobi: mezivalecne
+zeme: nemecko
 music: Hanns Eisler
 text: Bertolt Brecht
 preklad: Erich Sojka

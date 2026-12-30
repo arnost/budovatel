@@ -1,6 +1,7 @@
 ---
 title: Zpíváme si o překrásné zemi
 obdobi: budovatelske
+zeme: cesko
 music: Jan Seidel
 text:
   - Karel Michal Walló

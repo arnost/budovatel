@@ -1,6 +1,7 @@
 ---
 title: Ve jménu Jana Žižky
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: pw6VLeVMLqo

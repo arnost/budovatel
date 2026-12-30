@@ -1,6 +1,7 @@
 ---
 title: Setkání Buďonného s kozáky
 obdobi: mezivalecne
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: A. Čurkin
 preklad:

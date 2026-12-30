@@ -1,6 +1,7 @@
 ---
 title: Píseň úderky
 obdobi: budovatelske
+zeme: cesko
 music: Bedřich Bičiště
 text:
   - M. Šmíd

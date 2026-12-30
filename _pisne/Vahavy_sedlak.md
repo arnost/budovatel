@@ -1,6 +1,7 @@
 ---
 title: Váhavý sedlák
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Válek
 text: Antonín Lacina
 ---

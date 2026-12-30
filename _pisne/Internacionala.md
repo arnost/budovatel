@@ -1,6 +1,7 @@
 ---
 title: Internacionála
 obdobi: delnicke
+zeme: mezinarodni
 wikipedie: "Internacionála (píseň)"
 music: Pierre Degeyter
 text: Eugène Pottier

@@ -1,6 +1,7 @@
 ---
 title: Dopis Svobodné Evropě
 obdobi: normalizacni
+zeme: cesko
 music: Bohuslav Myslík
 text:
   - Josef Laufer

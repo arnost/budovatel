@@ -1,6 +1,7 @@
 ---
 title: Hoj, dělníče
 obdobi: delnicke
+zeme: cesko
 text: Běta K.
 ---
 

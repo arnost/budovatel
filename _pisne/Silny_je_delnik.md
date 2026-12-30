@@ -1,6 +1,7 @@
 ---
 title: Silný je dělník
 obdobi: budovatelske
+zeme: cina
 music: Ma-Ko
 text: Ma-Ko
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Píseň míru
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Šostakovič
 text:  Jevgenij Dolmatovskij
 preklad: Ilja Bart

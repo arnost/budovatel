@@ -1,6 +1,7 @@
 ---
 title: My to vždycky vyhrávali
 obdobi: mezivalecne
+zeme: cesko
 youtube: tqJDe8PdLFw
 ---
 

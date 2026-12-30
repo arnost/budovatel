@@ -1,6 +1,7 @@
 ---
 title: Paliči svobody
 obdobi: budovatelske
+zeme: nemecko
 music: Bert Augustin Dahmen
 text: Bert Augustin Dahmen
 preklad: Erich Sojka

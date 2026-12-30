@@ -1,6 +1,7 @@
 ---
 title: Tankistům
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: h6P0dEpt1Cc

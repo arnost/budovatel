@@ -1,6 +1,7 @@
 ---
 title: Letecká (Pochod letců)
 obdobi: mezivalecne
+zeme: sssr
 music: Julius Chait
 text: Pavel German
 youtube: 1fhEkk9lJIY

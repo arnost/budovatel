@@ -1,6 +1,7 @@
 ---
 title: Píseň mladých kozáků
 obdobi: mezivalecne
+zeme: sssr
 music: A. Lifšic
 text: F. Kanatov
 preklad: Josef Urban

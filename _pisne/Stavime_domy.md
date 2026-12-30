@@ -1,6 +1,7 @@
 ---
 title: Stavíme domy
 obdobi: budovatelske
+zeme: cesko
 music: Felix Zrno
 text: V. Merhautová
 ---

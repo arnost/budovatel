@@ -1,6 +1,7 @@
 ---
 title: Jen vlaj, ty prapore náš!
 obdobi: budovatelske
+zeme: cesko
 music: Oldřich Blecha
 text: Míla Kulišan
 ---

@@ -1,6 +1,7 @@
 ---
 title: Kovářská
 obdobi: obrozeni
+zeme: cesko
 music: Ludvík Procházka
 text: František Ladislav Rieger
 ---

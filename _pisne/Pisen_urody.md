@@ -1,6 +1,7 @@
 ---
 title: Píseň úrody
 obdobi: budovatelske
+zeme: sssr
 music: Isaak Dunajevskij
 preklad: Pavel Kohout
 youtube: h9AYYPdqeg0

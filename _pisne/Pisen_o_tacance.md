@@ -1,6 +1,7 @@
 ---
 title: Píseň o „tačance“
 obdobi: mezivalecne
+zeme: sssr
 music: Konstantin Listov
 text: Michail Ruděrman
 preklad: Josef Urban

@@ -1,6 +1,7 @@
 ---
 title: Genius lidstva
 obdobi: delnicke
+zeme: cesko
 music: A. V. Žitek
 text: Leopold Kochmann
 ---

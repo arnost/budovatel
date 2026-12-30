@@ -1,6 +1,7 @@
 ---
 title: Kandidát
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 youtube: pMU1JB4RZnI

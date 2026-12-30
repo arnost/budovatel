@@ -1,6 +1,7 @@
 ---
 title: Na barykady
 obdobi: delnicke
+zeme: polsko
 preklad: Anna Hostomská
 youtube: bTDgUSeSfv4
 ---

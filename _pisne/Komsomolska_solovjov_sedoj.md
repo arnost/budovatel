@@ -1,6 +1,7 @@
 ---
 title: Komsomolská
 obdobi: budovatelske
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: Alexandr Galič
 preklad: Josef Urban

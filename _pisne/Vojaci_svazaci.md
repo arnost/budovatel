@@ -1,6 +1,7 @@
 ---
 title: Vojáci-svazáci
 obdobi: budovatelske
+zeme: polsko
 music: Edward Olearczyk
 text: Robert Stiller
 preklad: Erich Sojka

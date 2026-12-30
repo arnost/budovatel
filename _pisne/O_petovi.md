@@ -1,6 +1,7 @@
 ---
 title: O Péťovi
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Kabalevskij
 text: N. Gal
 preklad: L. Kubišta

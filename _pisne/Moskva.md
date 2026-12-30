@@ -1,6 +1,7 @@
 ---
 title: Moskva
 obdobi: mezivalecne
+zeme: sssr
 music:
   - Daniil Pokrass
   - Dmitrij Pokrass

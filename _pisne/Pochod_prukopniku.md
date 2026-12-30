@@ -1,6 +1,7 @@
 ---
 title: Pochod průkopníků
 obdobi: mezivalecne
+zeme: sssr
 ---
 
 Soustruh, traktor, ponk i pluh  

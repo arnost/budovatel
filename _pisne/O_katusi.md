@@ -1,6 +1,7 @@
 ---
 title: O „Kaťuši“
 obdobi: mezivalecne
+zeme: sssr
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Josef Urban

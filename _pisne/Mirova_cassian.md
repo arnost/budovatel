@@ -1,6 +1,7 @@
 ---
 title: Mírová
 obdobi: budovatelske
+zeme: rumunsko
 music: Nina Cassian
 text: Nina Cassian
 preklad: L. Kubišta

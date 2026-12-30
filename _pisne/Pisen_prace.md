@@ -1,6 +1,7 @@
 ---
 title: Píseň práce
 obdobi: delnicke
+zeme: rakousko
 wikipedie: "Píseň práce"
 music: J. Scheu
 text:  J. Zapf

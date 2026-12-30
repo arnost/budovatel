@@ -1,6 +1,7 @@
 ---
 title: Rudý traktorista
 obdobi: budovatelske
+zeme: cesko
 music: E. F. Burian
 text: E. F. Burian
 youtube: fuACZ-nLBkY

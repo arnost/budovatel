@@ -1,6 +1,7 @@
 ---
 title: Píseň o Ščorsovi
 obdobi: mezivalecne
+zeme: sssr
 music: Matvej Blantěr
 text: Michail Golodnyj
 preklad: L. Kubišta

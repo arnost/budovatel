@@ -1,6 +1,7 @@
 ---
 title: Cesty
 obdobi: budovatelske
+zeme: sssr
 music: Anatolij Novikov
 text: Lev Ošanin
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Kladivo a srp
 obdobi: budovatelske
+zeme: cesko
 music: Alois Hába
 text: Ladislav Urban
 ---

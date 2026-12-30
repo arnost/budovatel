@@ -1,6 +1,7 @@
 ---
 title: Šli na smrt
 obdobi: budovatelske
+zeme: bulharsko
 music: Paraškev Chadžijev
 text: B. Rajnov
 preklad: Kamil Bednář

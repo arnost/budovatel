@@ -1,6 +1,7 @@
 ---
 title: Zpěv rolníků
 obdobi: budovatelske
+zeme: rumunsko
 music: R. Oschanitzky
 preklad: L. Kubišta
 ---

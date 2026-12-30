@@ -1,6 +1,7 @@
 ---
 title: Ami go home
 obdobi: budovatelske
+zeme: nemecko
 music: Hanns Eisler
 text: Ernst Busch
 preklad: M. Kubr

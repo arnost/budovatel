@@ -1,6 +1,7 @@
 ---
 title: Jde Frantík kolem zahrádky
 obdobi: budovatelske
+zeme: cesko
 music:  Ludvík Podéšť
 text: Jaroslav Dietl
 youtube: WY96qeteLN4

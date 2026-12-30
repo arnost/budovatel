@@ -1,6 +1,7 @@
 ---
 title: Mám chaloupku rozbitou
 obdobi: delnicke
+zeme: cesko
 ---
 
 Mám chaloupku rozbitou,  

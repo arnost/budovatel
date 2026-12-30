@@ -1,6 +1,7 @@
 ---
 title: Rodný Sevastopol
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Makarov
 text: Sergej Alymov
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Proletářský pochod
 obdobi: mezivalecne
+zeme: sssr
 preklad:
   - Ilja Bart
   - V. Zavázalová

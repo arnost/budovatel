@@ -1,6 +1,7 @@
 ---
 title: My všichni
 obdobi: budovatelske
+zeme: cesko
 music: V. Černík
 text: V. Černík
 ---

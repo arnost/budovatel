@@ -1,6 +1,7 @@
 ---
 title: Pochod nováčků
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Székely
 text: István Raics
 preklad: L. Kubišta

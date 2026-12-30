@@ -1,6 +1,7 @@
 ---
 title: Jen vpřed
 obdobi: obrozeni
+zeme: nemecko
 music: K. Gaebel
 preklad: J. Sládek
 ---

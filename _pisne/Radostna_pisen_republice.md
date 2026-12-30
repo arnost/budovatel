@@ -1,6 +1,7 @@
 ---
 title: Radostná píseň republice
 obdobi: budovatelske
+zeme: bulharsko
 music: Ljubomir Pipkov
 text: Mladen Isajev
 preklad: Kamil Bednář

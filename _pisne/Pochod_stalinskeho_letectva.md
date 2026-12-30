@@ -1,6 +1,7 @@
 ---
 title: Pochod stalinského letectva
 obdobi: budovatelske
+zeme: sssr
 music: P. Akulenko
 text: Sergej Alymov
 preklad: J. Sládek

@@ -1,6 +1,7 @@
 ---
 title: Ej, zelenými pláněmi
 obdobi: mezivalecne
+zeme: sssr
 music: Vladimir Zacharov
 text: Michail Isakovskij
 preklad: Pavel Kohout

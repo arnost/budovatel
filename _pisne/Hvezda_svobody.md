@@ -1,6 +1,7 @@
 ---
 title: Hvězda svobody
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Székely
 text: Zsuzsa Gál
 preklad: L. Kubišta

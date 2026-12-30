@@ -1,6 +1,7 @@
 ---
 title: Letecká
 obdobi: budovatelske
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: S. Fogelson
 preklad: Josef Urban

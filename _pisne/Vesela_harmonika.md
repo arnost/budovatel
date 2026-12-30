@@ -1,6 +1,7 @@
 ---
 title: Veselá harmonika
 obdobi: budovatelske
+zeme: sssr
 music: Serafim Tulikov
 text: M. Lapirov
 preklad: L. Kubišta

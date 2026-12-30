@@ -1,6 +1,7 @@
 ---
 title: Jen dál!
 obdobi: mezivalecne
+zeme: cesko
 music: Otakar Jeremiáš
 text: Jan Neruda
 youtube: hFdrL3h6nQU

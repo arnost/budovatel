@@ -1,6 +1,7 @@
 ---
 title: Naše země je dnes krásná
 obdobi: budovatelske
+zeme: cesko
 music: František Šauer
 text:  Jaromír Hořec
 ---

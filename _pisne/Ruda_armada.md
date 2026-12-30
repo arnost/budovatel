@@ -1,6 +1,7 @@
 ---
 title: Rudá armáda
 obdobi: mezivalecne
+zeme: sssr
 youtube: PbD2ftzNLTc
 ---
 

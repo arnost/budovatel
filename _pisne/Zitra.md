@@ -1,6 +1,7 @@
 ---
 title: Zítra
 obdobi: budovatelske
+zeme: cesko
 music: Z. Petr
 text: V. Dvořák
 ---

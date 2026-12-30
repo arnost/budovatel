@@ -1,6 +1,7 @@
 ---
 title: Rudý prapor jsme vztyčili
 obdobi: delnicke
+zeme: cesko
 ---
 
 Rudý prapor jsme vztyčili,  

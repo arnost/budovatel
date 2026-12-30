@@ -1,6 +1,7 @@
 ---
 title: Orkán duje
 obdobi: budovatelske
+zeme: cina
 music: Gü Si-Sien
 text: Ma Fong-Tou
 preklad: Kamil Bednář

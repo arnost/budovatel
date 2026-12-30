@@ -1,6 +1,7 @@
 ---
 title: Život a láska
 obdobi: mezivalecne
+zeme: cesko
 music: Josef Stanislav
 text: Franta Němec
 ---

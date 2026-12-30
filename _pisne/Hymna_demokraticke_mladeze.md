@@ -1,6 +1,7 @@
 ---
 title: Hymna demokratické mládeže
 obdobi: budovatelske
+zeme: sssr
 music: Anatolij Novikov
 text: Lev Ošanin
 preklad: Josef Urban

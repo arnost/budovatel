@@ -1,6 +1,7 @@
 ---
 title: Píseň jednotných odborů
 obdobi: budovatelske
+zeme: cesko
 music: Josef Stanislav
 text: J. Pelc
 ---

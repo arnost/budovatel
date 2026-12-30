@@ -1,6 +1,7 @@
 ---
 title: Kdo zlato vydobývá?
 obdobi: delnicke
+zeme: nemecko
 text: J. Most
 preklad: Josef Boleslav Pecka
 ---

@@ -1,6 +1,7 @@
 ---
 title: Na pochod!
 obdobi: budovatelske
+zeme: slovensko
 music: Zdenek Cón
 text:
   - Pavol Štefánik

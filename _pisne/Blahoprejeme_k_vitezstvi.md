@@ -1,6 +1,7 @@
 ---
 title: Blahopřejeme k vítězství
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Braňte mír
 obdobi: budovatelske
+zeme: cina
 music: Ša Hang
 text: Ša Hang
 preklad: Kamil Bednář

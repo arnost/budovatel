@@ -1,6 +1,7 @@
 ---
 title: Píseň Juliu Fučíkovi
 obdobi: budovatelske
+zeme: cesko
 music: Alois Palouček
 text: Pavel Kohout
 ---

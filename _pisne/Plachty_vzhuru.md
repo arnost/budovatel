@@ -1,6 +1,7 @@
 ---
 title: Plachty vzhůru
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: Hynek Stuchlý
 ---

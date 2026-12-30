@@ -1,6 +1,7 @@
 ---
 title: Jaro
 obdobi: budovatelske
+zeme: bulharsko
 preklad: Kamil Bednář
 ---
 

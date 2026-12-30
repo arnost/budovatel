@@ -1,6 +1,7 @@
 ---
 title: Pod vlajkou ATK
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Jiří Kafka
 ---

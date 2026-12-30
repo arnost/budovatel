@@ -1,6 +1,7 @@
 ---
 title: Leninův prapor
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Karel Michal Walló
 ---

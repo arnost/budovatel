@@ -1,6 +1,7 @@
 ---
 title: Národ muzikantů
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text:  František Halas
 youtube: YaxzsSHGshQ

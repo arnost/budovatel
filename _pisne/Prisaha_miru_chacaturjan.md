@@ -1,6 +1,7 @@
 ---
 title: Přísaha míru
 obdobi: budovatelske
+zeme: sssr
 music: Aram Chačaturjan
 text: G. Rublov
 preklad: Kamil Bednář

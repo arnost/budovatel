@@ -1,6 +1,7 @@
 ---
 title: Ta družstevní pračka
 obdobi: budovatelske
+zeme: cesko
 music: G. Třísková
 ---
 Ta družstevní pračka dobře pere,  

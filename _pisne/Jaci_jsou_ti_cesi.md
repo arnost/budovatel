@@ -1,6 +1,7 @@
 ---
 title: Jací jsou ti češi
 obdobi: budovatelske
+zeme: cesko
 music:  Jan Tausinger
 text: Miloš Povondra
 ---

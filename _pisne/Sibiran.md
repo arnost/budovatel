@@ -1,6 +1,7 @@
 ---
 title: Sibiřan
 obdobi: budovatelske
+zeme: sssr
 music: Nikolaj Krjukov
 text: Jevgenij Dolmatovskij
 preklad: Josef Urban

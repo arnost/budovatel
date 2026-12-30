@@ -1,6 +1,7 @@
 ---
 title: Píseň výstavby
 obdobi: budovatelske
+zeme: nemecko
 music: Kurt Schwaen
 text: Walther Victor
 preklad: Erich Sojka

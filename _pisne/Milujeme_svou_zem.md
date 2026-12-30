@@ -1,6 +1,7 @@
 ---
 title: Milujeme svou zem
 obdobi: budovatelske
+zeme: nemecko
 music: S. Wolpe
 text: D. Ussow
 preklad: J. Sládek

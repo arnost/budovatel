@@ -1,6 +1,7 @@
 ---
 title: Mučedníkům národa
 obdobi: budovatelske
+zeme: albanie
 music: Dhora Leka
 text: Andrea Varfi
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: V boj když táhl hrdina Čapajev
 obdobi: mezivalecne
+zeme: sssr
 ---
 
 V boj když táhl hrdina Čapájev,  

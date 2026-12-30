@@ -1,6 +1,7 @@
 ---
 title: Proč jsem sociál
 obdobi: delnicke
+zeme: cesko
 text: Leopold Kochmann
 ---
 

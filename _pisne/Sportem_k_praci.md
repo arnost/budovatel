@@ -1,6 +1,7 @@
 ---
 title: Sportem k práci!
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Jiří Kafka
 ---

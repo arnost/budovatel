@@ -1,6 +1,7 @@
 ---
 title: Píseň polských námořníků
 obdobi: mezivalecne
+zeme: polsko
 preklad: Erich Sojka
 ---
 

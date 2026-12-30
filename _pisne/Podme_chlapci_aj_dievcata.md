@@ -1,6 +1,7 @@
 ---
 title: Poďme, chlapci aj dievčatá!
 obdobi: budovatelske
+zeme: slovensko
 music: Karol Elbert
 text:
   - Otto Kaušitz

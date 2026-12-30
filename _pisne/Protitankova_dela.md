@@ -1,6 +1,7 @@
 ---
 title: Protitanková děla
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

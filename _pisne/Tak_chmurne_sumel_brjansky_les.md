@@ -1,6 +1,7 @@
 ---
 title: Tak chmurně šuměl Brjanský les
 obdobi: mezivalecne
+zeme: sssr
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: Jelena Holečková

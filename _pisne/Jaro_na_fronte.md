@@ -1,6 +1,7 @@
 ---
 title: Jaro na frontě
 obdobi: mezivalecne
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: Josef Urban

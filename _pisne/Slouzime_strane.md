@@ -1,6 +1,7 @@
 ---
 title: Sloužíme straně
 obdobi: budovatelske
+zeme: cesko
 youtube: vgKAVLIfdrs
 ---
 

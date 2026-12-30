@@ -1,6 +1,7 @@
 ---
 title: Do daleka prostírá se rodná zem
 obdobi: budovatelske
+zeme: sssr
 music: L. Bakalov
 text: Jakov Švedov
 preklad: M. Kubr

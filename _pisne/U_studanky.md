@@ -1,6 +1,7 @@
 ---
 title: U studánky
 obdobi: mezivalecne
+zeme: sssr
 music: Anatolij Novikov
 text: Sergej Alymov
 preklad: L. Kubišta

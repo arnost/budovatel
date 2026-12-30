@@ -1,6 +1,7 @@
 ---
 title: Píseň o Prvním máji
 obdobi: budovatelske
+zeme: cesko
 music: Fr. A. Kypta
 text: Karel Bradáč
 youtube: -Hr-_1nPg-U

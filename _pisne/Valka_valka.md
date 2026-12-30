@@ -1,6 +1,7 @@
 ---
 title: Válka! Válka!
 obdobi: obrozeni
+zeme: cesko
 music: Bedřich Smetana
 text: Josef Jiří Kolár
 youtube: 3FpBZc_KlKQ

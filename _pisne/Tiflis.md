@@ -1,6 +1,7 @@
 ---
 title: Tiflis
 obdobi: budovatelske
+zeme: nemecko
 music: Jean Kurt Forest
 text: Kuba
 preklad: Erich Sojka

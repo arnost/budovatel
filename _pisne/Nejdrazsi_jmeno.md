@@ -1,6 +1,7 @@
 ---
 title: Nejdražší jméno
 obdobi: budovatelske
+zeme: bulharsko
 music: Alexandr Rajčev
 text: V. Pančev
 preklad: Kamil Bednář

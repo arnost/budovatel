@@ -1,6 +1,7 @@
 ---
 title: Soustružnická
 obdobi: budovatelske
+zeme: albanie
 music: Kristo Kono
 text: Aleks Çaçi
 preklad: Kamil Bednář

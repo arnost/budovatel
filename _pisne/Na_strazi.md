@@ -1,6 +1,7 @@
 ---
 title: Na stráži
 obdobi: budovatelske
+zeme: bulharsko
 music: T. Popov
 text: Krum Penev
 preklad: Kamil Bednář

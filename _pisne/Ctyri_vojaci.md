@@ -1,6 +1,7 @@
 ---
 title: Čtyři vojáci
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

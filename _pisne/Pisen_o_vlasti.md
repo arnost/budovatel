@@ -1,6 +1,7 @@
 ---
 title: Píseň o vlasti
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Šostakovič
 text: Jevgenij Dolmatovskij
 preklad: Jelena Holečková

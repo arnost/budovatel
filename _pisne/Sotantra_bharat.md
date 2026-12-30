@@ -1,6 +1,7 @@
 ---
 title: Šotantra bhárat
 obdobi: mezivalecne
+zeme: indie
 preklad: M. Kubr
 ---
 

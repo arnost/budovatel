@@ -1,6 +1,7 @@
 ---
 title: Do práce již
 obdobi: budovatelske
+zeme: madarsko
 music: István Raics
 text: Ferenc Szabó
 preklad: Josef Urban

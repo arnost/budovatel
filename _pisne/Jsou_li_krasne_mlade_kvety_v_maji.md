@@ -1,6 +1,7 @@
 ---
 title: Jsou-li krásné mladé květy v máji
 obdobi: budovatelske
+zeme: sssr
 music: B. Mokrousov
 text: Sergej Alymov
 preklad: Pavel Kohout

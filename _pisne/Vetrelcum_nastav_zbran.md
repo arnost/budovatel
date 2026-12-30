@@ -1,6 +1,7 @@
 ---
 title: Vetřelcům nastav zbraň
 obdobi: budovatelske
+zeme: bulharsko
 music: S. Obretenov
 text: V. Krstev
 preklad: Kamil Bednář

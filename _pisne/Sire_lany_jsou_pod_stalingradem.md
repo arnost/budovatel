@@ -1,6 +1,7 @@
 ---
 title: Širé lány jsou pod Stalingradem
 obdobi: budovatelske
+zeme: sssr
 music: Valentin Makarov
 text: Jevgenij Dolmatovskij
 preklad: F. Soukup

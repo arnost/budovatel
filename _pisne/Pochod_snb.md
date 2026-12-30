@@ -1,6 +1,7 @@
 ---
 title: Pochod SNB
 obdobi: budovatelske
+zeme: cesko
 youtube: mPjMvnNEKHo
 ---
 

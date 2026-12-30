@@ -1,6 +1,7 @@
 ---
 title: Partyzánská
 obdobi: mezivalecne
+zeme: bulharsko
 preklad: Kamil Bednář
 ---
 

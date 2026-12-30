@@ -1,6 +1,7 @@
 ---
 title: Píseň o Stalinovi
 obdobi: budovatelske
+zeme: rumunsko
 music: Ovidiu Varga
 text: Ovidiu Varga
 preklad: L. Kubišta

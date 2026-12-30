@@ -1,6 +1,7 @@
 ---
 title: Přísaha míru
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: H51ajeOrZ3U

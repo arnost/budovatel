@@ -1,6 +1,7 @@
 ---
 title: My jsme vojáci naší republiky
 obdobi: budovatelske
+zeme: cesko
 music: F. Vojnar
 text: F. Vojnar
 ---

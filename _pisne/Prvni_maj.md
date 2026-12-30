@@ -1,6 +1,7 @@
 ---
 title: První máj
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Kabalevskij
 text: Olga Vysotská
 preklad: Ludvík Kundera

@@ -1,6 +1,7 @@
 ---
 title: Pochod hornických učňů
 obdobi: budovatelske
+zeme: cesko
 music: Vítězslav Juřina
 text: Erich Sojka
 youtube: o75l1xxA5HY

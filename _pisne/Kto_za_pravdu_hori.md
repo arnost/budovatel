@@ -1,6 +1,7 @@
 ---
 title: Kto za pravdu horí
 obdobi: obrozeni
+zeme: slovensko
 wikipedie: "Kdo za pravdu hoří"
 text: Karol Kuzmány
 youtube: MpDE7QLQW9Y

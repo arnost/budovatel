@@ -1,6 +1,7 @@
 ---
 title: Čtyři z tanku a pes
 obdobi: sedesata
+zeme: polsko
 wikipedie: "Čtyři z tanku a pes (seriál)"
 music: Wojciech Kilar
 text:

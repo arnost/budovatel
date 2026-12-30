@@ -1,6 +1,7 @@
 ---
 title: Nenecháme zahálet tu zem
 obdobi: budovatelske
+zeme: cesko
 music: Miloš Konvalinka
 text: Richard Böhnel
 ---

@@ -1,6 +1,7 @@
 ---
 title: Směr Praha
 obdobi: mezivalecne
+zeme: cesko
 music: E. Toman
 text: J. Mareš
 youtube: 0GlK-xk6d7E

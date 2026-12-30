@@ -1,6 +1,7 @@
 ---
 title: Miliony rukou
 obdobi: budovatelske
+zeme: polsko
 music: Edward Olearczyk
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

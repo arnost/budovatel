@@ -1,6 +1,7 @@
 ---
 title: Za jednotnou Čínu
 obdobi: budovatelske
+zeme: cina
 music: Džan Dičan
 text: Si Njan
 preklad: L. Kubišta

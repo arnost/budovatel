@@ -1,6 +1,7 @@
 ---
 title: Naše cesta nová
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Srnka
 text: Jan Noha
 ---

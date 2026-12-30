@@ -1,6 +1,7 @@
 ---
 title: Rozleť se světem, písni práce!
 obdobi: budovatelske
+zeme: cesko
 music: Arnošt Košťál
 text: Miloslav Zachata
 ---

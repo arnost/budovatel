@@ -1,6 +1,7 @@
 ---
 title: Pochod Nachimovců
 obdobi: budovatelske
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: N. Glejzarov
 youtube: 3nJU9wOSjWQ

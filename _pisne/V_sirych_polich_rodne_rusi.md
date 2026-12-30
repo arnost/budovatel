@@ -1,6 +1,7 @@
 ---
 title: V širých polích rodné Rusi
 obdobi: budovatelske
+zeme: sssr
 music: Jurij Miljutin
 text: Jevgenij Dolmatovskij
 preklad: M. Kubr

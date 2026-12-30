@@ -1,6 +1,7 @@
 ---
 title: Píseň továrny
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: O. Bárta
 ---

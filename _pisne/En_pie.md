@@ -1,6 +1,7 @@
 ---
 title: En pie
 obdobi: mezivalecne
+zeme: spanelsko
 preklad: Miroslav Kroh
 ---
 

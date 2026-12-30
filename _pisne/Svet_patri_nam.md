@@ -1,6 +1,7 @@
 ---
 title: Svět patří nám
 obdobi: mezivalecne
+zeme: cesko
 wikipedie: "Rub a líc (divadelní hra)"
 music: Jaroslav Ježek
 text:

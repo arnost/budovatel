@@ -1,6 +1,7 @@
 ---
 title: Otwarte okna
 obdobi: budovatelske
+zeme: polsko
 youtube: gyz-PhYjohU
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Plán nám dává sílu
 obdobi: budovatelske
+zeme: nemecko
 music: Paul Rahner
 text: P. Jurgen
 preklad: Erich Sojka

@@ -1,6 +1,7 @@
 ---
 title: Náš zpěv
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Šostakovič
 text: Konstantin Simonov
 preklad: L. Kubišta

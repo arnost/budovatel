@@ -1,6 +1,7 @@
 ---
 title: No passaran
 obdobi: budovatelske
+zeme: cesko
 music: E. F. Burian
 text: E. F. Burian
 ---

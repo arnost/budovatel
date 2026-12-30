@@ -1,6 +1,7 @@
 ---
 title: Pozdrav Číně
 obdobi: budovatelske
+zeme: sssr
 music: Arkadij Ostrovskij
 text: Alexandr Žarov
 preklad: M. Kubr

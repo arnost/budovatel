@@ -1,6 +1,7 @@
 ---
 title: Svátky ze všech nejkrásnější Vánoce
 obdobi: budovatelske
+zeme: cesko
 text: Neznámý
 ---
 

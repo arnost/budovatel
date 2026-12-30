@@ -1,6 +1,7 @@
 ---
 title: Dobre je, že už néni pána
 obdobi: budovatelske
+zeme: cesko
 music: O. Horký
 text: Anežka Gorlová
 ---

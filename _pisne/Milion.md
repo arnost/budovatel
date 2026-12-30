@@ -1,6 +1,7 @@
 ---
 title: Milion
 obdobi: budovatelske
+zeme: cesko
 wikipedie: "Hudba z Marsu"
 music: Jiří Sternwald
 text:

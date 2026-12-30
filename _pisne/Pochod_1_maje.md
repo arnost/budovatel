@@ -1,6 +1,7 @@
 ---
 title: Pochod 1. máje
 obdobi: mezivalecne
+zeme: cesko
 music: E. F. Burian
 text: E. F. Burian
 youtube: ltZQlvC1dFs

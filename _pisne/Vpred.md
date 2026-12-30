@@ -1,6 +1,7 @@
 ---
 title: Vpřed
 obdobi: budovatelske
+zeme: nemecko
 music: H. Koch
 text: W. Dehmel
 preklad: F. Petřík

@@ -1,6 +1,7 @@
 ---
 title: Občan republiky
 obdobi: budovatelske
+zeme: cesko
 music: Karel Hába
 text: Zd. Vaňorná
 ---

@@ -1,6 +1,7 @@
 ---
 title: Dobrý den
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text:  Rudolf Franz
 youtube: uuaQJthbpx4

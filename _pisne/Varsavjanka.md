@@ -1,6 +1,7 @@
 ---
 title: Varšavjanka
 obdobi: delnicke
+zeme: polsko
 wikipedie: "Varšavjanka (1905)"
 text: Wacław Święcicki
 preklad: Erich Sojka

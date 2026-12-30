@@ -1,6 +1,7 @@
 ---
 title: Mládež táhne na Berlín
 obdobi: budovatelske
+zeme: nemecko
 music: André Asriel
 text: KuBa
 preklad: Erich Sojka

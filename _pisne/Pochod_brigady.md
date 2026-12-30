@@ -1,6 +1,7 @@
 ---
 title: Pochod brigády
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Szervánszky
 text: Tibor Méray
 preklad: Josef Urban

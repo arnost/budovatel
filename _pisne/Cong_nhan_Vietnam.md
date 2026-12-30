@@ -1,6 +1,7 @@
 ---
 title: Công nhân Việt Nam
 obdobi: budovatelske
+zeme: vietnam
 music: Văn Cao
 preklad: M. Kubr
 ---

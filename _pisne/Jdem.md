@@ -1,6 +1,7 @@
 ---
 title: Jdem!
 obdobi: mezivalecne
+zeme: polsko
 text: Leon Pasternak
 preklad: Erich Sojka
 ---

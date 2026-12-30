@@ -1,6 +1,7 @@
 ---
 title: Pochod kulometníka
 obdobi: budovatelske
+zeme: bulharsko
 music: T. Popov
 text: T. Popov
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Elate chiljadi mladeži
 obdobi: budovatelske
+zeme: bulharsko
 youtube: Q56quVfQ6VQ
 ---
 

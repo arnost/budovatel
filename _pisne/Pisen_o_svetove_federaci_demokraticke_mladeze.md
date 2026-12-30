@@ -1,6 +1,7 @@
 ---
 title: Píseň o Světové federaci demokratické mládeže
 obdobi: budovatelske
+zeme: polsko
 music: E. Bekier
 text: Krzysztof Gruszczyński
 preklad: Erich Sojka

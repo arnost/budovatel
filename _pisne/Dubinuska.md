@@ -1,6 +1,7 @@
 ---
 title: Dubinuška
 obdobi: delnicke
+zeme: sssr
 text:
   - Vasilij Bogdanov
   - Alexandr Olchin

@@ -1,6 +1,7 @@
 ---
 title: Omladinářská
 obdobi: delnicke
+zeme: cesko
 ---
 
 Vzhůru, bratři, spojme hlasy  

@@ -1,6 +1,7 @@
 ---
 title: Píseň traktoru
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Székely
 text: László Horváth
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Letní cvičení
 obdobi: budovatelske
+zeme: madarsko
 music: Béla Tardos
 text: Tibor Méray
 preklad: L. Kubišta

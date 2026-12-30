@@ -1,6 +1,7 @@
 ---
 title: Sportovní pochod
 obdobi: mezivalecne
+zeme: sssr
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: Josef Urban

@@ -1,6 +1,7 @@
 ---
 title: Píseň o Leninovi
 obdobi: mezivalecne
+zeme: sssr
 music: V. Šafrannikov
 text:  K. Altajskij
 preklad: Jelena Holečková

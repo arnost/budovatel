@@ -1,6 +1,7 @@
 ---
 title: Píseň vojáka
 obdobi: budovatelske
+zeme: rumunsko
 music: Vasile Popovici
 text: Radu Boureanu
 preklad: L. Kubišta

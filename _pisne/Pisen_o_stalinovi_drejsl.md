@@ -1,6 +1,7 @@
 ---
 title: Píseň o Stalinovi
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

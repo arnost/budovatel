@@ -1,6 +1,7 @@
 ---
 title: Sláva Stalinu
 obdobi: budovatelske
+zeme: sssr
 music: Dmitrij Šostakovič
 text: Jevgenij Dolmatovskij
 preklad: Pavel Kohout

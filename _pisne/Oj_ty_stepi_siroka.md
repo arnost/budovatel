@@ -1,6 +1,7 @@
 ---
 title: Oj, ty stepi široká
 obdobi: mezivalecne
+zeme: sssr
 preklad: L. Kubišta
 youtube: 7LQbxm11YTE
 ---

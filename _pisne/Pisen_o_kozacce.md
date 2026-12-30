@@ -1,6 +1,7 @@
 ---
 title: Píseň o kozačce
 obdobi: budovatelske
+zeme: sssr
 music: Matvej Blantěr
 text: Sergej Alymov
 preklad: L. Kubišta

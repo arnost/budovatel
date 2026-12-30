@@ -1,6 +1,7 @@
 ---
 title: Nový život
 obdobi: budovatelske
+zeme: nemecko
 preklad: Vilém Závada
 youtube: cNXUK8-8wUI
 ---

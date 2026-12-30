@@ -1,6 +1,7 @@
 ---
 title: Svatá válka
 obdobi: mezivalecne
+zeme: sssr
 wikipedie: "Svatá válka (píseň)"
 music: A. V. Alexandrov
 text: Vasilij Lebeděv-Kumač

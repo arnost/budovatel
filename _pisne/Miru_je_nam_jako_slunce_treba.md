@@ -1,6 +1,7 @@
 ---
 title: Míru je nám jako slunce třeba
 obdobi: budovatelske
+zeme: madarsko
 music: Pál Kadosa
 text: László Benjámin
 preklad: L. Kubišta

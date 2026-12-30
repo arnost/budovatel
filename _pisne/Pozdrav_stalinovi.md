@@ -1,6 +1,7 @@
 ---
 title: Pozdrav Stalinovi
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Karel Michal Walló
 ---

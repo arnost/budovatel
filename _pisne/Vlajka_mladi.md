@@ -1,6 +1,7 @@
 ---
 title: Vlajka mládí
 obdobi: budovatelske
+zeme: cesko
 music: M. Hroněk
 text: Kupka
 ---

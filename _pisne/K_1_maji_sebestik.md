@@ -1,6 +1,7 @@
 ---
 title: K 1. máji
 obdobi: budovatelske
+zeme: cesko
 music: Alois Šebestík
 text: Z. Horal
 ---

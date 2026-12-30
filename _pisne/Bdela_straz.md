@@ -1,6 +1,7 @@
 ---
 title: Bdělá stráž
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: František Halas
 ---

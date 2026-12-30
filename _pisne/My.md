@@ -1,6 +1,7 @@
 ---
 title: My!
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text:  František Halas
 ---

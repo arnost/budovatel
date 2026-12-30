@@ -1,6 +1,7 @@
 ---
 title: Kantáta o Stalinovi
 obdobi: mezivalecne
+zeme: sssr
 music: A. V. Alexandrov
 text: M. Injuškin
 preklad: Josef Urban

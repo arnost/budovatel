@@ -1,6 +1,7 @@
 ---
 title: Sad jeden znám
 obdobi: budovatelske
+zeme: sssr
 music: Vasilij Solovjov-Sedoj
 text: Alexej Faťjanov
 preklad: Miroslav Kroh

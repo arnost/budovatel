@@ -1,6 +1,7 @@
 ---
 title: Píseň nové armády
 obdobi: budovatelske
+zeme: madarsko
 music: Lajos Vass
 text: László Sugár
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Dělostřelecká
 obdobi: mezivalecne
+zeme: cesko
 music: Vít Nejedlý
 text: J. Mareš
 youtube: PcmdMZFNIP0

@@ -1,6 +1,7 @@
 ---
 title: Když ve zbrani zvedly se zástupy
 obdobi: obrozeni
+zeme: polsko
 preklad: Erich Sojka
 ---
 

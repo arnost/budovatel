@@ -1,6 +1,7 @@
 ---
 title: Hej, Slované
 obdobi: obrozeni
+zeme: slovensko
 wikipedie: "Hej, Slované"
 text: Samo Tomášik
 youtube: h1Pw7xekOcE

@@ -1,6 +1,7 @@
 ---
 title: Píseň o Stalinovi
 obdobi: budovatelske
+zeme: rumunsko
 music: Anatol Vieru
 text: Mihu Dragomir
 preklad: M. Kubr

@@ -1,6 +1,7 @@
 ---
 title: Nejlepší zbraň
 obdobi: budovatelske
+zeme: cesko
 music: Karel Reiner
 text: Michal Sedloň
 ---

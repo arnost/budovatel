@@ -1,6 +1,7 @@
 ---
 title: Příroda nám káže
 obdobi: delnicke
+zeme: cesko
 text: Josef Boleslav Pecka
 ---
 

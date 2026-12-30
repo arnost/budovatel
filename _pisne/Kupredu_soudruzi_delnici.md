@@ -1,6 +1,7 @@
 ---
 title: Kupředu, soudruzi dělníci
 obdobi: budovatelske
+zeme: albanie
 text: Kolë Jakova
 preklad: Kamil Bednář
 ---

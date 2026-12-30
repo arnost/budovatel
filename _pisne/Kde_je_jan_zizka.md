@@ -1,6 +1,7 @@
 ---
 title: Kde je Jan Žižka...
 obdobi: selske
+zeme: cesko
 ---
 
 Kde je Jan Žižka na ty jezouce,  

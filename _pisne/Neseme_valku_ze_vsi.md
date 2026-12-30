@@ -1,6 +1,7 @@
 ---
 title: Neseme válku ze vsi
 obdobi: budovatelske
+zeme: cesko
 music: Ludvík Podéšť
 text: Vlastimil Pantůček
 ---

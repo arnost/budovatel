@@ -1,6 +1,7 @@
 ---
 title: Blahopřání Stalinovi
 obdobi: budovatelske
+zeme: albanie
 music: Kostandin Trako
 text: Kolë Jakova
 preklad: Kamil Bednář

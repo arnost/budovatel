@@ -1,6 +1,7 @@
 ---
 title: Dohnat a předehnat
 obdobi: mezivalecne
+zeme: cesko
 music: Josef Stanislav
 text: Franta Němec
 ---

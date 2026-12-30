@@ -1,6 +1,7 @@
 ---
 title: My s Leninem a Stalinem
 obdobi: mezivalecne
+zeme: sssr
 music: Valentin Kručinin
 text: Vasilij Lebeděv-Kumač
 preklad: Jelena Holečková

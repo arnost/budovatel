@@ -1,6 +1,7 @@
 ---
 title: Nové Německo
 obdobi: budovatelske
+zeme: nemecko
 music: André Asriel
 text: Kurt Barthel
 preklad: Erich Sojka

@@ -1,6 +1,7 @@
 ---
 title: Pochod rudých námořníků
 obdobi: mezivalecne
+zeme: nemecko
 youtube: gk6FybD2mVo
 ---
 

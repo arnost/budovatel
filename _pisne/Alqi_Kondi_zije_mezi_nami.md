@@ -1,6 +1,7 @@
 ---
 title: Alqi Kondi žije mezi námi
 obdobi: budovatelske
+zeme: albanie
 music: Dhora Leka
 preklad: Kamil Bednář
 ---

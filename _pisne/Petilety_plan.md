@@ -1,6 +1,7 @@
 ---
 title: Pětiletý plán
 obdobi: budovatelske
+zeme: nemecko
 music: Bert Augustin Dahmen
 text: Sigrid Brockhause
 preklad: Erich Sojka

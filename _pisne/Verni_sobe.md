@@ -1,6 +1,7 @@
 ---
 title: Věrni sobě
 obdobi: budovatelske
+zeme: cesko
 music:
   - Hana Reinerová
   - Karel Reiner

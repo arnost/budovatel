@@ -1,6 +1,7 @@
 ---
 title: Pochod letců
 obdobi: budovatelske
+zeme: polsko
 music: Edward Olearczyk
 text: Tadeusz Kubiak
 preklad: Erich Sojka

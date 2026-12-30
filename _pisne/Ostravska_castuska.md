@@ -1,6 +1,7 @@
 ---
 title: Ostravská častuška
 obdobi: budovatelske
+zeme: cesko
 music: Ivan Růžička
 text: Erich Sojka
 youtube: gWzeOrgqpho

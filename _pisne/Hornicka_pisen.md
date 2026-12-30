@@ -1,6 +1,7 @@
 ---
 title: Hornická píseň
 obdobi: mezivalecne
+zeme: cesko
 music: Jaroslav Teklý
 text: Modrá
 ---

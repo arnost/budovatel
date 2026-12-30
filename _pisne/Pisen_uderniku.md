@@ -1,6 +1,7 @@
 ---
 title: Píseň úderníků
 obdobi: budovatelske
+zeme: cesko
 music: František Šauer
 text: H. G. Ivan
 ---

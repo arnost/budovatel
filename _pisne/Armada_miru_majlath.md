@@ -1,6 +1,7 @@
 ---
 title: Armáda míru
 obdobi: budovatelske
+zeme: madarsko
 music: Júlia Majláth
 text: Sándor Szabó
 preklad: L. Kubišta

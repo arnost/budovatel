@@ -1,6 +1,7 @@
 ---
 title: Hej ty puško
 obdobi: mezivalecne
+zeme: cesko
 music: E. Toman
 text: J. Mareš
 ---

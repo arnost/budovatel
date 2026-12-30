@@ -1,6 +1,7 @@
 ---
 title: Veselí námořníci
 obdobi: budovatelske
+zeme: polsko
 preklad: Erich Sojka
 ---
 

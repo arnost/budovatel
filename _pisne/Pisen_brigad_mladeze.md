@@ -1,6 +1,7 @@
 ---
 title: Píseň brigád mládeže
 obdobi: budovatelske
+zeme: cesko
 music: Alois Palouček
 text:  Jan Procházka
 ---

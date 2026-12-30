@@ -1,6 +1,7 @@
 ---
 title: Vzhůru, Francie
 obdobi: budovatelske
+zeme: francie
 preklad: M. Kubr
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Usměvavá zem
 obdobi: budovatelske
+zeme: cesko
 music: Harry Macourek
 text: Václav Sýkora
 ---

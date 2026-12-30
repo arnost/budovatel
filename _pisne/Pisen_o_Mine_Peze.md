@@ -1,6 +1,7 @@
 ---
 title: Píseň o Mine Peze
 obdobi: mezivalecne
+zeme: albanie
 preklad: Kamil Bednář
 ---
 

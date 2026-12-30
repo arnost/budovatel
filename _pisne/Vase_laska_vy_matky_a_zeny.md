@@ -1,6 +1,7 @@
 ---
 title: Vaše láska, vy matky a ženy
 obdobi: budovatelske
+zeme: nemecko
 preklad: F. Petřík
 ---
 

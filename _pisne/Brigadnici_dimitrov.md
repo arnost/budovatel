@@ -1,6 +1,7 @@
 ---
 title: Brigádníci
 obdobi: budovatelske
+zeme: bulharsko
 music: Georgi Dimitrov
 text: K. Bosev
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Povstaň, povstaň, veliké město Pražské
 obdobi: nejstarsi
+zeme: cesko
 wikipedie: "Povstaň, povstaň veliké město pražské"
 youtube: BVfQcEcmi_w
 ---

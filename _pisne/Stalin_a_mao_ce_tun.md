@@ -1,6 +1,7 @@
 ---
 title: Stalin a Mao Ce-tun
 obdobi: budovatelske
+zeme: cina
 preklad: Václav Sýkora
 ---
 

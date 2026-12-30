@@ -1,6 +1,7 @@
 ---
 title: Pochod jednotné dělnické fronty
 obdobi: mezivalecne
+zeme: cesko
 music: Vít Nejedlý
 text: František Kubr
 youtube: vauvUs7eY_8

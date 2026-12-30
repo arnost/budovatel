@@ -1,6 +1,7 @@
 ---
 title: Hymna 9. září
 obdobi: budovatelske
+zeme: bulharsko
 music: Ljubomir Pipkov
 text: Božidar Božilov
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Gottwaldova pětiletka
 obdobi: budovatelske
+zeme: cesko
 music: Boleslav Vomáčka
 text: M. Záhejská
 ---

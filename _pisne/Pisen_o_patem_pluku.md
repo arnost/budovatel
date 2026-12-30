@@ -1,6 +1,7 @@
 ---
 title: Píseň o pátém pluku
 obdobi: mezivalecne
+zeme: spanelsko
 preklad: Josef Urban
 youtube: KzoGrAEg-94
 ---

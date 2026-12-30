@@ -1,6 +1,7 @@
 ---
 title: Vždy buď připraven
 obdobi: mezivalecne
+zeme: sssr
 music: Děškin
 text: Alexandr Žarov
 preklad: Josef Urban

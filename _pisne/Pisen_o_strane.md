@@ -1,6 +1,7 @@
 ---
 title: Píseň o straně
 obdobi: budovatelske
+zeme: rumunsko
 music: Ion Dragomir
 text: C. Ghiban
 preklad: M. Kubr

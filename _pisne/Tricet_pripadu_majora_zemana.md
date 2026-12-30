@@ -1,6 +1,7 @@
 ---
 title: Třicet případů majora Zemana
 obdobi: normalizacni
+zeme: cesko
 wikipedie: "30 případů majora Zemana"
 music: Zdeněk Liška
 youtube: fAjxA3uwxYQ

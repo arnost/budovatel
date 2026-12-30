@@ -1,6 +1,7 @@
 ---
 title: Píseň Stalinovi
 obdobi: budovatelske
+zeme: bulharsko
 music: Asen Karastojanov
 text: Božidar Božilov
 preklad: Kamil Bednář

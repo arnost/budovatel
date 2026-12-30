@@ -1,6 +1,7 @@
 ---
 title: Nad okeány prapor vlaje
 obdobi: mezivalecne
+zeme: cesko
 youtube: nb3pLagQGFs
 ---
 

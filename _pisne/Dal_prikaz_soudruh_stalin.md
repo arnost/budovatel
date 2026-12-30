@@ -1,6 +1,7 @@
 ---
 title: Dal příkaz soudruh Stalin
 obdobi: budovatelske
+zeme: sssr
 music: Michail Krasev
 text: Sergej Michalkov
 preklad: Ludvík Kundera

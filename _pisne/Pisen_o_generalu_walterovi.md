@@ -1,6 +1,7 @@
 ---
 title: Píseň o generálu Walterovi
 obdobi: budovatelske
+zeme: polsko
 music: Henryk Swolkień
 text: Robert Stiller
 preklad: Erich Sojka

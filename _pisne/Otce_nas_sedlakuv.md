@@ -1,6 +1,7 @@
 ---
 title: Otče náš sedlákův
 obdobi: selske
+zeme: cesko
 ---
 
 *aneb Volání k císařské milosti o zbavení robot a ouzkosti*

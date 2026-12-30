@@ -1,6 +1,7 @@
 ---
 title: Hedvábný náš rudý prapor
 obdobi: budovatelske
+zeme: madarsko
 music: Endre Székely
 text: István Raics
 preklad: L. Kubišta

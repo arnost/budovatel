@@ -1,6 +1,7 @@
 ---
 title: Svou prací mírovou
 obdobi: budovatelske
+zeme: madarsko
 music: Rudolf Maros
 text: András Bajcza
 preklad: L. Kubišta

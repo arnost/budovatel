@@ -1,6 +1,7 @@
 ---
 title: Ktož jsú boží bojovníci
 obdobi: nejstarsi
+zeme: cesko
 wikipedie: "Ktož jsú boží bojovníci"
 youtube: FhPy0TdNu9E
 ---

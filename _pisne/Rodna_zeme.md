@@ -1,6 +1,7 @@
 ---
 title: Rodná země
 obdobi: budovatelske
+zeme: cesko
 music: Jan Hanuš
 text: Kamil Bednář
 ---

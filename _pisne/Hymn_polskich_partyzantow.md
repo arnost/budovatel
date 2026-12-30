@@ -1,6 +1,7 @@
 ---
 title: Hymn polskich partyzantów
 obdobi: mezivalecne
+zeme: polsko
 ---
 
 Już kres nadchodzi naszego męczeństwa,  

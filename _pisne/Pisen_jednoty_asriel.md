@@ -1,6 +1,7 @@
 ---
 title: Píseň jednoty
 obdobi: budovatelske
+zeme: nemecko
 music: André Asriel
 text: Herbert Keller
 preklad: Erich Sojka

@@ -1,6 +1,7 @@
 ---
 title: Stavíme nový svět
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Pauer
 text: Jiří Pauer
 youtube: Vh5Yibo5Bmc

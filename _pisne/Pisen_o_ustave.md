@@ -1,6 +1,7 @@
 ---
 title: Píseň o ústavě
 obdobi: budovatelske
+zeme: albanie
 music: Kostandin Trako
 text: Andrea Varfi
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Havířská (Šrámek)
 obdobi: delnicke
+zeme: cesko
 text: Fráňa Šrámek
 ---
 

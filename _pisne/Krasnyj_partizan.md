@@ -1,6 +1,7 @@
 ---
 title: Krasnyj partizan
 obdobi: mezivalecne
+zeme: sssr
 preklad: Josef Urban
 youtube: f9JbMlVFBCw
 ---

@@ -1,6 +1,7 @@
 ---
 title: Hospodine, pomiluj ny
 obdobi: nejstarsi
+zeme: cesko
 wikipedie: "Hospodine, pomiluj ny"
 youtube: uP0-XSESMpo
 ---

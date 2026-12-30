@@ -1,6 +1,7 @@
 ---
 title: Já z tábora píšu ti, mámo
 obdobi: budovatelske
+zeme: rumunsko
 music: St. Georgescu
 text: C. Ghiban
 preklad: M. Kubr

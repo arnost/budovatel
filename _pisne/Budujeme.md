@@ -1,6 +1,7 @@
 ---
 title: Budujeme
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: František Halas
 youtube: fH8tpq9Cgik

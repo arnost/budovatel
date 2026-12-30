@@ -1,6 +1,7 @@
 ---
 title: V boj za rodnou zem
 obdobi: mezivalecne
+zeme: sssr
 music: Z. Kompanějec
 text: Lev Ošanin
 preklad: L. Kubišta

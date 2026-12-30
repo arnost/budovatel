@@ -1,6 +1,7 @@
 ---
 title: Písnička o traktoru
 obdobi: budovatelske
+zeme: rumunsko
 music: Const. Palade
 text: V. M. Moldoveanu
 preklad: L. Kubišta

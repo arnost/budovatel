@@ -1,6 +1,7 @@
 ---
 title: Kdo by vás vojáci
 obdobi: budovatelske
+zeme: cesko
 music:  Alois Šebestík
 text: Jan Alda
 ---

@@ -1,6 +1,7 @@
 ---
 title: Nová pieseň znie
 obdobi: budovatelske
+zeme: slovensko
 music: Fedor Ilnickij
 text: A. T. Izotuško
 ---

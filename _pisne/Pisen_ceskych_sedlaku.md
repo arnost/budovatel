@@ -1,6 +1,7 @@
 ---
 title: Píseň českých sedláků
 obdobi: selske
+zeme: cesko
 youtube: HRHytELZFBM
 ---
 

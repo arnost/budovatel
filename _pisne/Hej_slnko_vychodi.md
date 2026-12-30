@@ -1,6 +1,7 @@
 ---
 title: Hej, slnko vychodí
 obdobi: budovatelske
+zeme: slovensko
 music: B. Urbanec
 text: B. Urbanec
 youtube: 43NOfx3tNY0

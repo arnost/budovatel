@@ -1,6 +1,7 @@
 ---
 title: Krajem letí naše dělnická píseň
 obdobi: mezivalecne
+zeme: sssr
 music: Isaak Dunajevskij
 ---
 

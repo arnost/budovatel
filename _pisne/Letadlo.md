@@ -1,6 +1,7 @@
 ---
 title: Letadlo
 obdobi: budovatelske
+zeme: sssr
 music: Michail Rauchverger
 text: Olga Vysotská
 preklad: O. Bárta

@@ -1,6 +1,7 @@
 ---
 title: Tři tankisti
 obdobi: mezivalecne
+zeme: sssr
 music:
   - Daniil Pokrass
   - Dmitrij Pokrass

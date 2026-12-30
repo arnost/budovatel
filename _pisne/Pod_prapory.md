@@ -1,6 +1,7 @@
 ---
 title: Pod prapory
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: František Halas
 ---

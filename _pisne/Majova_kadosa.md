@@ -1,6 +1,7 @@
 ---
 title: Májová
 obdobi: budovatelske
+zeme: madarsko
 music: Pál Kadosa
 text: István Raics
 preklad:

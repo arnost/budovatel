@@ -1,6 +1,7 @@
 ---
 title: Boj za svobodu
 obdobi: mezivalecne
+zeme: albanie
 music: Hysen Pelingu
 text: Hysen Pelingu
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Pojďte s námi na brigádu!
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: V. Hofman
 ---

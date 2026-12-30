@@ -1,6 +1,7 @@
 ---
 title: Kamarádi
 obdobi: budovatelske
+zeme: cesko
 youtube: EXnPkZk70ps
 ---
      

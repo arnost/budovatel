@@ -1,6 +1,7 @@
 ---
 title: Písnička pětiletky
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: František Kožík
 ---

@@ -1,6 +1,7 @@
 ---
 title: Konjuh planinom
 obdobi: mezivalecne
+zeme: jugoslavie
 text: Miloš Popović Đurin
 youtube: FSf26kBPA2E
 ---

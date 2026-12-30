@@ -1,6 +1,7 @@
 ---
 title: Píseň osvobození
 obdobi: budovatelske
+zeme: korea
 music: Kim Sun-Nam
 text: Lim-Hua
 preklad: Josef Urban

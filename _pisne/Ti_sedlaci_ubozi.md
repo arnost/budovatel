@@ -1,6 +1,7 @@
 ---
 title: Ti sedláci ubozí
 obdobi: selske
+zeme: cesko
 ---
 
 Ti sedláci ubozí,  

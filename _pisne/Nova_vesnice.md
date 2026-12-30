@@ -1,6 +1,7 @@
 ---
 title: Nová vesnice
 obdobi: budovatelske
+zeme: nemecko
 music: Bert Augustin Dahmen
 text: Johannes R. Becher
 preklad: Erich Sojka

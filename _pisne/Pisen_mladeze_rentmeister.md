@@ -1,6 +1,7 @@
 ---
 title: Píseň mládeže
 obdobi: budovatelske
+zeme: nemecko
 music: H. Rentmeister
 text: W. Huhde
 preklad: J. Sládek

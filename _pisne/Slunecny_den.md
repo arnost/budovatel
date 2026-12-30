@@ -1,6 +1,7 @@
 ---
 title: Slunečný den
 obdobi: budovatelske
+zeme: cesko
 music: Alois Palouček
 text: Jiří Horčička
 youtube: Cgwwq-BONt4

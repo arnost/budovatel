@@ -1,6 +1,7 @@
 ---
 title: Píseň sportovců
 obdobi: budovatelske
+zeme: cesko
 music: Sláva Mach
 text: Jiří Kafka
 ---

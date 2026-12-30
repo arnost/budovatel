@@ -1,6 +1,7 @@
 ---
 title: Festivalová
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: Pavel Kohout
 ---

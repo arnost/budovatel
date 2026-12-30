@@ -1,6 +1,7 @@
 ---
 title: Armáda míru
 obdobi: budovatelske
+zeme: sssr
 music: Serafim Tulikov
 text: G. Rublov
 preklad: L. Kubišta

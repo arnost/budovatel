@@ -1,6 +1,7 @@
 ---
 title: Thälmannova kolona
 obdobi: mezivalecne
+zeme: nemecko
 music: Paul Dessau
 text: Gudrun Kabisch
 preklad: J. Sládek

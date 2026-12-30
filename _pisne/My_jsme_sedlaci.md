@@ -1,6 +1,7 @@
 ---
 title: My jsme sedláci
 obdobi: selske
+zeme: cesko
 ---
 
 My jsme sedláci  

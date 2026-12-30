@@ -1,6 +1,7 @@
 ---
 title: Rovnost chceme
 obdobi: obrozeni
+zeme: cesko
 youtube: vxS2Sk3GpaI
 ---
 

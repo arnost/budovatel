@@ -1,6 +1,7 @@
 ---
 title: Mládí
 obdobi: mezivalecne
+zeme: francie
 music: Arthur Honegger
 text:  P. V. Couturier
 preklad: M. Kubr

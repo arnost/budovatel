@@ -1,6 +1,7 @@
 ---
 title: Píseň o padlých z Pojsky
 obdobi: mezivalecne
+zeme: albanie
 music: Sofokli Paparisto
 preklad: Kamil Bednář
 ---

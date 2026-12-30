@@ -1,6 +1,7 @@
 ---
 title: Hájíme mír
 obdobi: budovatelske
+zeme: albanie
 music: Pjetër Dungu
 text: Andrea Varfi
 preklad: Kamil Bednář

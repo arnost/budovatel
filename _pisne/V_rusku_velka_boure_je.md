@@ -1,6 +1,7 @@
 ---
 title: V Rusku velká bouře je
 obdobi: delnicke
+zeme: cesko
 youtube: am5KeFL5EJo
 ---
 

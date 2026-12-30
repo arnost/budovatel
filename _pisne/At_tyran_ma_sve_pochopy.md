@@ -1,6 +1,7 @@
 ---
 title: Ať tyran má své pochopy
 obdobi: delnicke
+zeme: cesko
 ---
 
 Ať tyran má své pochopy,  

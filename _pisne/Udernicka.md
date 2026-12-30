@@ -1,6 +1,7 @@
 ---
 title: Údernická
 obdobi: budovatelske
+zeme: cesko
 music: Miroslav Barvík
 text: Karel Michal Walló
 ---

@@ -1,6 +1,7 @@
 ---
 title: Dietky, v hromadu se senděme
 obdobi: nejstarsi
+zeme: cesko
 youtube: Um89WSzmzGA
 ---
 

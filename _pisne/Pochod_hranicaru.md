@@ -1,6 +1,7 @@
 ---
 title: Pochod pohraniční stráže
 obdobi: budovatelske
+zeme: cesko
 ---
 
 Po dědech a našich otcích, máme svou vlast na starosti

@@ -1,6 +1,7 @@
 ---
 title: Tramvaj
 obdobi: budovatelske
+zeme: sssr
 music: Michail Jordanskij
 text: Olga Vysotská
 preklad: O. Bárta

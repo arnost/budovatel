@@ -1,6 +1,7 @@
 ---
 title: Píseň o pravdě
 obdobi: nejstarsi
+zeme: cesko
 youtube: -S0enUKWRJg
 ---
 

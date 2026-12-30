@@ -1,6 +1,7 @@
 ---
 title: Stráž míru
 obdobi: budovatelske
+zeme: bulharsko
 music: Asen Karastojanov
 text: A. R. Ralin
 preklad: Kamil Bednář

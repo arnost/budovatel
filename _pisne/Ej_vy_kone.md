@@ -1,6 +1,7 @@
 ---
 title: Ej, vy koně!
 obdobi: budovatelske
+zeme: sssr
 music: R. Cheif
 text: S. Fogelson
 preklad: J. Sládek

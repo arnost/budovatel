@@ -1,6 +1,7 @@
 ---
 title: Avanti o popolo
 obdobi: delnicke
+zeme: italie
 wikipedie: "Bandiera rossa"
 youtube: hAXoGxLx6yk
 ---

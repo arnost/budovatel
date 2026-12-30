@@ -1,6 +1,7 @@
 ---
 title: Festivalová
 obdobi: budovatelske
+zeme: sssr
 music: Anatolij Novikov
 text: Vladimir Charitonov
 preklad: Kamil Bednář

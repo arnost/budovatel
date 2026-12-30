@@ -1,6 +1,7 @@
 ---
 title: Partyzánská
 obdobi: mezivalecne
+zeme: sssr
 youtube: 4UuFrpo4E2k
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Píseň bitevních letců
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: pcqs9WyaBaQ

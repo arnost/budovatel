@@ -1,8 +1,10 @@
 {% assign o = site.data.obdobi | where: "id", pisen.obdobi | first %}
 {% assign poradi = 99 %}{% for x in site.data.obdobi %}{% if x.id == pisen.obdobi %}{% assign poradi = forloop.index %}{% endif %}{% endfor %}
-<tr data-skupina="{{ pisen.obdobi }}">
+{% assign z = site.data.zeme | where: "id", pisen.zeme | first %}
+<tr data-obdobi="{{ pisen.obdobi }}" data-zeme="{{ pisen.zeme }}">
         <td><a href="{{ pisen.url | downcase }}">{{ pisen.title }}</a></td>
         <td data-razeni="{{ poradi }}">{{ o.kratce }}</td>
+        <td>{{ z.nazev }}</td>
         <td>{{ pisen.music | join: ", " }}</td>
         <td>{{ pisen.text | join: ", " }}</td>
         <td>{{ pisen.preklad | join: ", " }}</td>

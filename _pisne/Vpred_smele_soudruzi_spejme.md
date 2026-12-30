@@ -1,6 +1,7 @@
 ---
 title: Vpřed směle soudruzi spějme
 obdobi: delnicke
+zeme: sssr
 music: L. P. Radin
 text: Josef Urban
 youtube: K60k-ueAb4I

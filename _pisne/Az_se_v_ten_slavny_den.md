@@ -1,6 +1,7 @@
 ---
 title: Až se v ten slavný den
 obdobi: budovatelske
+zeme: sssr
 music: Anatolij Novikov
 preklad: Miroslav Kroh
 ---

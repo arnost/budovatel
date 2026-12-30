@@ -1,6 +1,7 @@
 ---
 title: Jsme pro mír!
 obdobi: budovatelske
+zeme: sssr
 music: Serafim Tulikov
 text: Alexandr Žarov
 preklad: Kamil Bednář

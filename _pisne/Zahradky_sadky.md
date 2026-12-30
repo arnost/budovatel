@@ -1,6 +1,7 @@
 ---
 title: Zahrádky, sádky
 obdobi: mezivalecne
+zeme: sssr
 music: Matvej Blantěr
 text: Michail Svetlov
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Soustruh si písničku zpívá
 obdobi: budovatelske
+zeme: madarsko
 music: Rudolf Maros
 text: András Bajcza
 preklad: L. Kubišta

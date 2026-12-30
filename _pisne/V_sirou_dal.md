@@ -1,6 +1,7 @@
 ---
 title: V širou dál
 obdobi: mezivalecne
+zeme: sssr
 music: Isaak Dunajevskij
 text: Vasilij Lebeděv-Kumač
 preklad: J. Černý

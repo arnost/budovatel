@@ -1,6 +1,7 @@
 ---
 title: Sportem k míru
 obdobi: budovatelske
+zeme: cesko
 music: Bohumil Mališka
 text: Jiří Kafka
 ---

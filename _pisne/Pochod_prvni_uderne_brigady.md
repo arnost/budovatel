@@ -1,6 +1,7 @@
 ---
 title: Pochod první úderné brigády
 obdobi: mezivalecne
+zeme: albanie
 text: Mehmet Shehu
 preklad: Erich Sojka
 ---

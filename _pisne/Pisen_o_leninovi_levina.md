@@ -1,6 +1,7 @@
 ---
 title: Píseň o Leninovi
 obdobi: budovatelske
+zeme: sssr
 music: Zara Leviná
 text: Taťjana Spendiarová
 preklad: Jelena Holečková

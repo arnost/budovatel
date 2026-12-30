@@ -1,6 +1,7 @@
 ---
 title: Radosť z práce
 obdobi: budovatelske
+zeme: slovensko
 music: R. Červenka
 text: Otto Kaušitz
 ---

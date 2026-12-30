@@ -1,6 +1,7 @@
 ---
 title: Směle vpřed!
 obdobi: mezivalecne
+zeme: cesko
 music: Fr. J. Mach
 text: H. Sedláček
 ---

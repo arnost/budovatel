@@ -1,6 +1,7 @@
 ---
 title: Metro, dobrý den
 obdobi: normalizacni
+zeme: anglie
 music: Black Sabbath
 text: František Ringo Čech
 youtube: xXgNmmVzLBI

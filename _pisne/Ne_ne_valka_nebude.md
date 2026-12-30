@@ -1,6 +1,7 @@
 ---
 title: Ne, ne, válka nebude!
 obdobi: budovatelske
+zeme: cesko
 music: Václav Bláha
 text: Václav Bláha
 ---

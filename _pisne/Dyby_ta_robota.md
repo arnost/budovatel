@@ -1,6 +1,7 @@
 ---
 title: Dyby ta robota
 obdobi: selske
+zeme: cesko
 ---
 
 Dyby ta robota  

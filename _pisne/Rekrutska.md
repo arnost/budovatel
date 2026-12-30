@@ -1,6 +1,7 @@
 ---
 title: Rekrutská
 obdobi: delnicke
+zeme: madarsko
 preklad: Miroslav Kroh
 ---
 

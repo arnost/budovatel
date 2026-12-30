@@ -1,6 +1,7 @@
 ---
 title: Slunce vstává nad Táborem
 obdobi: obrozeni
+zeme: cesko
 text: Josef Bojislav Pichl
 ---
 

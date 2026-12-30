@@ -1,6 +1,7 @@
 ---
 title: Kdo na moje místo?
 obdobi: mezivalecne
+zeme: cesko
 music: Jan Urban
 text: Petr Bezruč
 ---

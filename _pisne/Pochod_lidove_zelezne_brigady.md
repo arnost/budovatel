@@ -1,6 +1,7 @@
 ---
 title: Pochod lidové železné brigády
 obdobi: budovatelske
+zeme: cina
 preklad: Miroslav Kroh
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: 23. srpen
 obdobi: budovatelske
+zeme: rumunsko
 music: Mircea Alexe
 text: T. Uba
 preklad: L. Kubišta

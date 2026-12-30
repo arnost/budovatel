@@ -1,6 +1,7 @@
 ---
 title: Hej, ty pole širé
 obdobi: mezivalecne
+zeme: bulharsko
 preklad: Josef Urban
 youtube: IOSnbFTXcrQ
 ---

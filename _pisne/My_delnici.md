@@ -1,6 +1,7 @@
 ---
 title: My dělníci
 obdobi: delnicke
+zeme: cesko
 youtube: t5XftvrRYAM
 ---
 

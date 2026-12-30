@@ -1,6 +1,7 @@
 ---
 title: Armáda lidu
 obdobi: budovatelske
+zeme: madarsko
 music: Béla Tardos
 text: Zseni Várnai
 preklad: L. Kubišta

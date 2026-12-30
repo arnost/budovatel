@@ -1,6 +1,7 @@
 ---
 title: Hymna ELAS
 obdobi: mezivalecne
+zeme: recko
 music: Nikos Tsakonas
 text: Sofia Mavroidi-Papadaki
 preklad: Josef Urban

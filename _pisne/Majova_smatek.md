@@ -1,6 +1,7 @@
 ---
 title: Májová
 obdobi: budovatelske
+zeme: cesko
 music: Miloš Smatek
 text: K. Baroch
 ---

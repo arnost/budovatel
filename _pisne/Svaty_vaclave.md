@@ -1,6 +1,7 @@
 ---
 title: Svatý Václave
 obdobi: nejstarsi
+zeme: cesko
 wikipedie: "Svatováclavský chorál"
 youtube: MDwHpeJ-7-M
 ---

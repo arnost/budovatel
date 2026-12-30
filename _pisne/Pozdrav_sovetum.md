@@ -1,6 +1,7 @@
 ---
 title: Pozdrav Sovětům
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Miloslav Zachata
 ---

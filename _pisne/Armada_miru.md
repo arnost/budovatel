@@ -1,6 +1,7 @@
 ---
 title: Armáda míru
 obdobi: budovatelske
+zeme: cesko
 music: Harry Macourek
 text: M. Staněk
 ---

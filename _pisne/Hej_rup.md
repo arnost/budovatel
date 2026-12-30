@@ -1,6 +1,7 @@
 ---
 title: Hej rup!
 obdobi: mezivalecne
+zeme: cesko
 wikipedie: "Hej rup!"
 music: Jaroslav Ježek
 text:

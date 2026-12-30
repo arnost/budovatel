@@ -1,6 +1,7 @@
 ---
 title: Septemvrijci
 obdobi: mezivalecne
+zeme: bulharsko
 preklad: Josef Urban
 youtube: 7QfEvHffdS8
 ---

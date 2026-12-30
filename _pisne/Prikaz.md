@@ -1,6 +1,7 @@
 ---
 title: Příkaz
 obdobi: budovatelske
+zeme: cesko
 music: Jan Zdeněk Bartoš
 text: Jan Zdeněk Bartoš
 ---

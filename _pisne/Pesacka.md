@@ -1,6 +1,7 @@
 ---
 title: Pěšácká
 obdobi: budovatelske
+zeme: cesko
 music: Miloš Sedmidubský
 text: Miloš Sedmidubský
 ---

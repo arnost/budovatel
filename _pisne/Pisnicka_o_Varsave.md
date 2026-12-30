@@ -1,6 +1,7 @@
 ---
 title: Písnička o Varšavě
 obdobi: budovatelske
+zeme: polsko
 music: Alfred Gradstein
 text: Włodzimierz Słobodnik
 preklad: Erich Sojka

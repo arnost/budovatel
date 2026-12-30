@@ -1,6 +1,7 @@
 ---
 title: Sovětští vojáci
 obdobi: budovatelske
+zeme: sssr
 music: Michail Krasev
 text:
   - Michail Krasev

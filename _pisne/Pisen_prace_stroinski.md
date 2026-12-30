@@ -1,6 +1,7 @@
 ---
 title: Píseň práce
 obdobi: budovatelske
+zeme: polsko
 music: E. Stroiński
 preklad: Erich Sojka
 ---

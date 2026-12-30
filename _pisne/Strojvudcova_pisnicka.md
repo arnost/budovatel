@@ -1,6 +1,7 @@
 ---
 title: Strojvůdcova písnička
 obdobi: budovatelske
+zeme: sssr
 music: Michail Starokadomskij
 text: A. Vvedenskij
 preklad: O. Bárta

@@ -1,6 +1,7 @@
 ---
 title: Přišel čas
 obdobi: budovatelske
+zeme: cesko
 music: Dalibor C. Vačkář
 text: Dalibor C. Vačkář
 ---

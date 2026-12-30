@@ -1,6 +1,7 @@
 ---
 title: Ivan
 obdobi: budovatelske
+zeme: cesko
 music: Karel Konvalinka
 text: Karel Kalláb
 ---

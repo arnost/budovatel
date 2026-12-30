@@ -1,6 +1,7 @@
 ---
 title: Hlavu výš!
 obdobi: budovatelske
+zeme: cesko
 music: V. Novotný
 text: E. Prkno
 ---

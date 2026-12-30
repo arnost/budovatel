@@ -1,6 +1,7 @@
 ---
 title: Pevně, soudruzi, dál v budování
 obdobi: budovatelske
+zeme: bulharsko
 music: Asen Karastojanov
 text: Ivan Burin
 preklad: Josef Urban

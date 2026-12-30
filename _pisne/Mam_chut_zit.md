@@ -1,6 +1,7 @@
 ---
 title: Mám chuť žít
 obdobi: normalizacni
+zeme: cesko
 music: Olympic
 youtube: SbUTU0QfL7U
 ---

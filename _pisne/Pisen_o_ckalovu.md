@@ -1,6 +1,7 @@
 ---
 title: Píseň o Čkalovu
 obdobi: budovatelske
+zeme: sssr
 music: David Saliman-Vladimirov
 text: D. Sedych
 preklad: J. Sládek

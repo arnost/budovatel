@@ -1,6 +1,7 @@
 ---
 title: Písnička o samopalu
 obdobi: budovatelske
+zeme: polsko
 music: Edward Olearczyk
 text: Tadeusz Urgacz
 preklad: Erich Sojka

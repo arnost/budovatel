@@ -1,6 +1,7 @@
 ---
 title: Svorně k cíli
 obdobi: budovatelske
+zeme: cesko
 music: Jaromír Fiala
 ---
 

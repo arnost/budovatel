@@ -1,6 +1,7 @@
 ---
 title: Armádě zdar
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miloslav Zachata
 youtube: lr8jiTjUb_s

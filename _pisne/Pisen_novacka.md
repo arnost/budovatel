@@ -1,6 +1,7 @@
 ---
 title: Píseň nováčka
 obdobi: budovatelske
+zeme: rumunsko
 music: Anatol Vieru
 text: A. Toma
 preklad: L. Kubišta

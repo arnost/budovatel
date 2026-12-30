@@ -1,6 +1,7 @@
 ---
 title: Tkalcovská údernice
 obdobi: budovatelske
+zeme: albanie
 music: Simon Gjoni
 text: Dhimitër Shuteriqi
 preklad: Kamil Bednář

@@ -1,6 +1,7 @@
 ---
 title: Na pochod, mládeži
 obdobi: budovatelske
+zeme: cesko
 music: J. Šterc
 text: V. Merhaut
 ---

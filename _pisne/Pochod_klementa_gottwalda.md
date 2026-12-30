@@ -1,6 +1,7 @@
 ---
 title: Pochod Klementa Gottwalda
 obdobi: budovatelske
+zeme: cesko
 music: Gracián
 text: El-Car
 ---

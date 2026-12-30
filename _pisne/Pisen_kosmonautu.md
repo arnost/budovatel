@@ -1,6 +1,7 @@
 ---
 title: Píseň kosmonautů
 obdobi: sedesata
+zeme: sssr
 music: Matvej Blantěr
 text:  J. Fuchs
 youtube: h8NRMtpJ1c0

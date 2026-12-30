@@ -1,6 +1,7 @@
 ---
 title: Hymna prvního máje
 obdobi: budovatelske
+zeme: bulharsko
 music: Bojan Ikonomov
 text: P. Matejev
 preklad: Kamil Bednář

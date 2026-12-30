@@ -1,6 +1,7 @@
 ---
 title: Hrdinové lidu
 obdobi: budovatelske
+zeme: bulharsko
 music: M. Goleminov
 text: D. Poljanov
 preklad: Kamil Bednář

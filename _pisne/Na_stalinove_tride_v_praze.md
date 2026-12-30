@@ -1,6 +1,7 @@
 ---
 title: Na Stalinově třídě v Praze
 obdobi: budovatelske
+zeme: sssr
 music: V. Bělyj
 text: G. Rublov
 preklad: Kamil Bednář

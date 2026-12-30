@@ -1,6 +1,7 @@
 ---
 title: Pochod nových sportovců
 obdobi: budovatelske
+zeme: cesko
 music: Jaroslav Hurt
 text: Michal Sedloň
 ---

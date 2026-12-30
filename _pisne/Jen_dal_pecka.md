@@ -1,6 +1,7 @@
 ---
 title: Jen dál (Příroda nám káže)
 obdobi: mezivalecne
+zeme: cesko
 text: Josef Boleslav Pecka
 ---
 

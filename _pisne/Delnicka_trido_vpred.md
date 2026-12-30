@@ -1,6 +1,7 @@
 ---
 title: Dělnická třído, vpřed
 obdobi: budovatelske
+zeme: bulharsko
 music: Asen Karastojanov
 text: K. Maslarski
 preklad: Kamil Bednář

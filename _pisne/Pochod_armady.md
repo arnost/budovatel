@@ -1,6 +1,7 @@
 ---
 title: Pochod armády
 obdobi: budovatelske
+zeme: cesko
 music: Josef Stanislav
 text: Jan Dolina
 ---

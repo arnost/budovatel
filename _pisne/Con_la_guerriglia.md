@@ -1,6 +1,7 @@
 ---
 title: Con la guerriglia
 obdobi: mezivalecne
+zeme: italie
 preklad: M. Kubr
 ---
 

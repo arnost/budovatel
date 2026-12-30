@@ -1,6 +1,7 @@
 ---
 title: Všem, kdo Tě střeží
 obdobi: normalizacni
+zeme: cesko
 music: Jaroslav Uhlíř
 text: Miroslav Černý
 youtube: e15quxRqFMs

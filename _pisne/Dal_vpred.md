@@ -1,6 +1,7 @@
 ---
 title: Dál vpřed
 obdobi: mezivalecne
+zeme: recko
 ---
 
 Dál vpřed a výš a strachu nech,  

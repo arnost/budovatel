@@ -1,6 +1,7 @@
 ---
 title: Píseň o Stalinovi
 obdobi: budovatelske
+zeme: cesko
 music: Václav Dobiáš
 text: K. Galczynski
 preklad: Jan Pilař

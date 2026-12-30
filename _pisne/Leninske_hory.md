@@ -1,6 +1,7 @@
 ---
 title: Leninské hory
 obdobi: budovatelske
+zeme: sssr
 music: Jurij Miljutin
 text: Jevgenij Dolmatovskij
 preklad: Miroslav Kroh

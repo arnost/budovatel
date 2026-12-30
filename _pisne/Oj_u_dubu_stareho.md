@@ -1,6 +1,7 @@
 ---
 title: Oj, u dubu starého
 obdobi: mezivalecne
+zeme: sssr
 music: Sigizmund Kac
 text: Anatolij Sofronov
 preklad: L. Kubišta

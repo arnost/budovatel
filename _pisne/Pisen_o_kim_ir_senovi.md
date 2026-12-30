@@ -1,6 +1,7 @@
 ---
 title: Píseň o Kim Ir-Senovi
 obdobi: budovatelske
+zeme: korea
 music: Kim Ven-Kjun
 text: Li Čan
 preklad: Josef Urban

@@ -1,6 +1,7 @@
 ---
 title: Republiko!
 obdobi: budovatelske
+zeme: bulharsko
 music: Georgi Dimitrov
 text: Krum Penev
 preklad: Josef Urban

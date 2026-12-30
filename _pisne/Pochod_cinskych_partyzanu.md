@@ -1,6 +1,7 @@
 ---
 title: Pochod čínských partyzánů
 obdobi: mezivalecne
+zeme: cina
 preklad: Václav Sýkora
 ---
 

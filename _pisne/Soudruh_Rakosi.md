@@ -1,6 +1,7 @@
 ---
 title: Soudruh Rákosi
 obdobi: budovatelske
+zeme: madarsko
 music: Ferenc Szabó
 text: István Raics
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Farkas Mihály
 obdobi: budovatelske
+zeme: madarsko
 ---
 
 Farkas Mihál rézágyúja fel van virágozva,  

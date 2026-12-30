@@ -1,6 +1,7 @@
 ---
 title: Píseň frontového šoféra
 obdobi: budovatelske
+zeme: sssr
 music: B. Mokrousov
 text:
   - B. Laskin

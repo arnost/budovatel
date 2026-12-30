@@ -1,6 +1,7 @@
 ---
 title: Na vojnu, můj milý, jeď
 obdobi: mezivalecne
+zeme: bulharsko
 music: S. Obretenov
 text: Mladen Isajev
 preklad: Kamil Bednář

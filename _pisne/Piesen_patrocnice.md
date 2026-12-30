@@ -1,6 +1,7 @@
 ---
 title: Pieseň päťročnice
 obdobi: budovatelske
+zeme: slovensko
 music: Ján Pöschl
 text: Jar. Lacina
 ---

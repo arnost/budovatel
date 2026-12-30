@@ -1,6 +1,7 @@
 ---
 title: Naše vlajka vlaje
 obdobi: budovatelske
+zeme: cina
 music: Li Huanči
 text: Ho Činči
 preklad: Kamil Bednář

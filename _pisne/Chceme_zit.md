@@ -1,6 +1,7 @@
 ---
 title: Chceme žít!
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Pauer
 text: O. Lavata
 ---

@@ -1,6 +1,7 @@
 ---
 title: Pionýrská pochodová
 obdobi: budovatelske
+zeme: sssr
 music: Michail Starokadomskij
 text: Sergej Michalkov
 preklad: Ludvík Kundera

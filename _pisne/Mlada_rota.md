@@ -1,6 +1,7 @@
 ---
 title: Mladá rota
 obdobi: budovatelske
+zeme: sssr
 music: Boris Terentěv
 text: Michail Ruděrman
 preklad: M. Kubr

@@ -1,6 +1,7 @@
 ---
 title: Políčko, pole
 obdobi: mezivalecne
+zeme: sssr
 wikipedie: "Poljuško pole"
 music: Lev Knipper
 text: Viktor Gusev

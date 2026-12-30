@@ -1,6 +1,7 @@
 ---
 title: Pochod sovětské mládeže
 obdobi: budovatelske
+zeme: sssr
 music: Serafim Tulikov
 text: Jevgenij Dolmatovskij
 preklad: Kamil Bednář

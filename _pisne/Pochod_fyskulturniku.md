@@ -1,6 +1,7 @@
 ---
 title: Pochod fyskulturníků
 obdobi: mezivalecne
+zeme: cesko
 text: El-Car
 ---
 

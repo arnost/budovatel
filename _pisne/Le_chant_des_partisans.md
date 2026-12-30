@@ -1,6 +1,7 @@
 ---
 title: Le chant des partisans
 obdobi: mezivalecne
+zeme: francie
 music: Anna Marly
 text:
   - Joseph Kessel

@@ -1,6 +1,7 @@
 ---
 title: Východ v rudé záři
 obdobi: mezivalecne
+zeme: cina
 preklad: Václav Sýkora
 youtube: Is_t3EjGL9k
 ---

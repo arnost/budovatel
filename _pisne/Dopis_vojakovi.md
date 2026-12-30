@@ -1,6 +1,7 @@
 ---
 title: Dopis vojákovi
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text: Miroslav Kroh
 ---

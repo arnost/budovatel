@@ -1,6 +1,7 @@
 ---
 title: Hej rup! (rumunská brigádnická)
 obdobi: budovatelske
+zeme: rumunsko
 music: M. Vescan
 text: M. Vescan
 preklad: Erich Sojka

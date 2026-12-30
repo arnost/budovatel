@@ -1,6 +1,7 @@
 ---
 title: Pochod lidové gardy
 obdobi: mezivalecne
+zeme: polsko
 music: Wanda Zieleńczyk
 text: Wanda Zieleńczyk
 preklad: Erich Sojka

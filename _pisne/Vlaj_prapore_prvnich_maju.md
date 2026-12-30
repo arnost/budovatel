@@ -1,6 +1,7 @@
 ---
 title: Vlaj, prapore prvních májů!
 obdobi: mezivalecne
+zeme: bulharsko
 music: Georgi Dimitrov
 text: L. Pipkov
 preklad: Kamil Bednář

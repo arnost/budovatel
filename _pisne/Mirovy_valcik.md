@@ -1,6 +1,7 @@
 ---
 title: Mírový valčík
 obdobi: budovatelske
+zeme: sssr
 music: Tichon Chrennikov
 text: T. Jaščin
 preklad: Kamil Bednář

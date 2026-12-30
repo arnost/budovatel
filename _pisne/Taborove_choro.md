@@ -1,6 +1,7 @@
 ---
 title: Táborové choro
 obdobi: budovatelske
+zeme: bulharsko
 music: F. Kutev
 text: C. Angelov
 preklad: Kamil Bednář

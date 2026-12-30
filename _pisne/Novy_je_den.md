@@ -1,6 +1,7 @@
 ---
 title: Nový je den
 obdobi: budovatelske
+zeme: cesko
 music: Jiří Pauer
 text: Jiří Pauer
 ---

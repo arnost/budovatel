@@ -1,6 +1,7 @@
 ---
 title: Píseň sjednocených stran
 obdobi: budovatelske
+zeme: polsko
 music: Andrzej Panufnik
 text: Leopold Lewin
 preklad: Erich Sojka

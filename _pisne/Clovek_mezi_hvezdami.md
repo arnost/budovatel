@@ -1,6 +1,7 @@
 ---
 title: Člověk mezi hvězdami
 obdobi: sedesata
+zeme: cesko
 music: Zdeněk Marat
 text: J. Fijezová
 ---

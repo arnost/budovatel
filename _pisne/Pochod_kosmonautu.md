@@ -1,6 +1,7 @@
 ---
 title: Pochod kosmonautů
 obdobi: sedesata
+zeme: sssr
 music: S. Zaslavskij
 text: Jiří Aplt
 ---

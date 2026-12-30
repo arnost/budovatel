@@ -1,6 +1,7 @@
 ---
 title: Ruky preč od Kóreje
 obdobi: budovatelske
+zeme: slovensko
 music: Miroslav Barvík
 text: Fero Citovský
 ---

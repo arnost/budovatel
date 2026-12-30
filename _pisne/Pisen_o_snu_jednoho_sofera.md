@@ -1,6 +1,7 @@
 ---
 title: Píseň o snu jednoho šoféra
 obdobi: budovatelske
+zeme: cesko
 music: Radim Drejsl
 text:
   - Ivo Štuka

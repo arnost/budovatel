@@ -1,6 +1,7 @@
 ---
 title: Píseň jednoty
 obdobi: budovatelske
+zeme: polsko
 music: Alfred Gradstein
 text: Stanisław Wygodzki
 preklad: Erich Sojka

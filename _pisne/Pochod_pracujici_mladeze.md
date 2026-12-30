@@ -1,6 +1,7 @@
 ---
 title: Pochod pracující mládeže
 obdobi: budovatelske
+zeme: cesko
 music: Jan Kapr
 text: Miroslav Kroh
 youtube: Rcty7sihM-g

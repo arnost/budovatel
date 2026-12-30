@@ -1,6 +1,7 @@
 ---
 title: Píseň strážného
 obdobi: budovatelske
+zeme: korea
 music: Kim Sun-Nam
 text: Pak San-Un
 preklad: Josef Urban

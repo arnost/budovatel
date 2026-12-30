@@ -1,6 +1,7 @@
 ---
 title: Na nebi západ zlát'
 obdobi: mezivalecne
+zeme: sssr
 music: Mark Fradkin
 text: Jevgenij Dolmatovskij
 preklad: L. Kubišta

@@ -1,6 +1,7 @@
 ---
 title: Varjag
 obdobi: delnicke
+zeme: sssr
 wikipedie: "Varjag (píseň)"
 music: A. V. Alexandrov
 text:

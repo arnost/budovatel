@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: bulharsko
 motivy: [obet, boj, revoluce, radost, nepritel]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 nepritel: [fasiste]

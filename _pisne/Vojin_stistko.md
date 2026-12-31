@@ -4,7 +4,7 @@ obdobi: normalizacni
 zeme: cesko
 motivy: [armada]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 obraz: "Smolař řidič Ivoš v bouři odveze rodičku do porodnice a stane se Štístkem."

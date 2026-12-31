@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [vlast, bida, nepritel]
 hlavni_motiv: vlast
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 nepritel: [kapitaliste]

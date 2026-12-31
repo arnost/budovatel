@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: cina
 motivy: [vudce, strana, vlast, prace]
 hlavni_motiv: vudce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 vzory: [Mao]

@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: jugoslavie
 motivy: [vudce]
 hlavni_motiv: vudce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Tito rozdmýchal skrytý oheň a sjednotil národy jako řeku."

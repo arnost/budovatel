@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: rumunsko
 motivy: [vesnice, prace, prumysl, solidarita, mir, deti, budoucnost, bida, vudce]
 hlavni_motiv: vesnice
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [minulost, pritomnost, budoucnost]
 vzory: [Lenin, Stalin]

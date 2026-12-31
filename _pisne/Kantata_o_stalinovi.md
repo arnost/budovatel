@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: sssr
 motivy: [vudce, solidarita, boj]
 hlavni_motiv: vudce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 vzory: [Stalin]

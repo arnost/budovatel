@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: albanie
 motivy: [obet, boj, zena, priroda]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [minulost]
 obraz: "Mladý partyzán leží mrtvý v horách a matka marně čeká na syna."

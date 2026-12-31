@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: polsko
 motivy: [boj, obet, vudce, solidarita, prumysl, prace, armada]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 vzory: [Walter]

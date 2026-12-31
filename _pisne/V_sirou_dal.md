@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: sssr
 motivy: [sssr, vlast, prace, deti, mladez, solidarita, radost, laska, priroda, nepritel]
 hlavni_motiv: sssr
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 nepritel: [valecni_stvaci]

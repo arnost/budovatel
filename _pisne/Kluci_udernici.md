@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [prace, vesnice, prumysl, solidarita, radost, laska]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Úderníci z dílen přijedou v neděli opravit traktory a večer roztančí vesnici."

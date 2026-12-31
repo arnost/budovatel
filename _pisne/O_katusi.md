@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: sssr
 motivy: [boj, armada, nepritel, sssr]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 nepritel: [fasiste]

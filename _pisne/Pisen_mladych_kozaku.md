@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: sssr
 motivy: [laska, boj]
 hlavni_motiv: laska
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost, budoucnost]
 obraz: "Mladý kozák se u Donu loučí s dívkou a odjíždí do války."

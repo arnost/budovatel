@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: slovensko
 motivy: [revoluce, prace, mir, strana, vudce, solidarita, bida, budoucnost]
 hlavni_motiv: revoluce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 nepritel: [kapitaliste]

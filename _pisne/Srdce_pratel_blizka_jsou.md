@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [solidarita, priroda, mir, radost]
 hlavni_motiv: solidarita
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Píseň z daleké Číny nese přátelský pozdrav a srdce přátel jsou blízko."

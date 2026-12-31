@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [armada, boj, vlast, priroda]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 obraz: "Kozák na jaře vypráví dívce, kudy táhl s frontou až k Berlínu."

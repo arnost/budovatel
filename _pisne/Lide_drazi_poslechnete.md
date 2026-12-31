@@ -4,7 +4,7 @@ obdobi: delnicke
 zeme: cesko
 motivy: [boj, bida, prumysl, nepritel, armada]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost]
 nepritel: [kapitaliste]

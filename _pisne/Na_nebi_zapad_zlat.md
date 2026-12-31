@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: sssr
 motivy: [sssr, boj, armada, radost, laska]
 hlavni_motiv: sssr
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 obraz: "Rudoarmějci táhnou přes Bělehrad a Varšavu do Prahy a zanechávají ruskou píseň."

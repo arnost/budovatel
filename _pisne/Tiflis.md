@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: nemecko
 motivy: [revoluce, solidarita, vudce, prace, nepritel]
 hlavni_motiv: revoluce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 nepritel: [kapitaliste]

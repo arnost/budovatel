@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [deti]
 hlavni_motiv: deti
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost]
 obraz: "Tramvaj jede ulicí a děti mají dávat pozor."

@@ -3,7 +3,7 @@ title: Třicet případů majora Zemana
 obdobi: normalizacni
 zeme: cesko
 motivy: []
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: []
 obraz: "Místo textu písně jen seznam dílů seriálu, znělka je instrumentální."

@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [svatek, mir, deti, vudce, solidarita, priroda]
 hlavni_motiv: svatek
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 vzory: [Stalin]

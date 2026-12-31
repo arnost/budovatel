@@ -28,7 +28,7 @@ MOTIVY = ['prace', 'prumysl', 'vesnice', 'armada', 'boj', 'mir', 'vudce', 'stran
           'revoluce', 'vlast', 'priroda', 'laska', 'zena', 'svatek', 'budoucnost', 'bida', 'obet', 'radost', 'nepritel']
 tabulka('Motivy (podíl písní, ve kterých motiv zazní)', lambda p, h: h in p['motivy'], MOTIVY)
 tabulka('Hlavní motiv', lambda p, h: p.get('hlavni_motiv') == h, MOTIVY)
-tabulka('Mluvčí', lambda p, h: p['mluvci'] == h, ['my', 'ja', 'vypravec', 'dialog', 'smiseny'])
+tabulka('Mluvčí', lambda p, h: p['mluvci'] == h, ['my', 'ja', 'treti_osoba', 'dialog', 'smiseny'])
 tabulka('Výzva v rozkazovacím způsobu', lambda p, h: p['vyzva'], ['ano'])
 tabulka('Časové roviny', lambda p, h: set(h.split('+')) <= set(p['cas']), ['minulost', 'pritomnost', 'budoucnost', 'minulost+budoucnost'])
 tabulka('Nepřítel', lambda p, h: h in p.get('nepritel', []), sorted({n for p in P.values() for n in p.get('nepritel', [])}))

@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [armada, prace, prumysl]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [minulost, pritomnost]
 obraz: "Úderník Jenda se bojí vojny, ale pochopí, že voják a úderník patří k sobě."

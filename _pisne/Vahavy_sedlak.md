@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [vesnice, prace, bida, zena]
 hlavni_motiv: vesnice
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost, budoucnost]
 obraz: "Soukromý sedlák se lopotí na políčku, závidí družstvu a nakonec do něj vstoupí."

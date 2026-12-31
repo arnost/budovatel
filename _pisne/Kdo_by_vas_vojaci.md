@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [armada, mir]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 nepritel: [zradci, valecni_stvaci]

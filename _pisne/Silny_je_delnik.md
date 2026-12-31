@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cina
 motivy: [prace, prumysl, vlast, budoucnost, bida, nepritel]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost, budoucnost]
 nepritel: [kapitaliste]

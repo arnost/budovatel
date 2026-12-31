@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [vudce, obet, solidarita, boj, bida]
 hlavni_motiv: vudce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [minulost, pritomnost]
 vzory: [Stalin]

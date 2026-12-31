@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [svatek, prace, budoucnost, bida]
 hlavni_motiv: svatek
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost, budoucnost]
 obraz: "Statisíce pracujících táhnou pod prapory prvomájovými ulicemi za svobodným světem."

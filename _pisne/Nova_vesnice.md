@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: nemecko
 motivy: [vesnice, bida, revoluce, radost, nepritel]
 hlavni_motiv: vesnice
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 nepritel: [kapitaliste]

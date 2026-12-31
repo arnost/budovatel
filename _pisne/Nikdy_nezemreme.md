@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: cesko
 motivy: [obet, priroda, boj]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 vzory: [Sallai, Fürst]

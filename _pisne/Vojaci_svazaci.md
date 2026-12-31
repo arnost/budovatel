@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: polsko
 motivy: [armada, mladez, mir, budoucnost, vesnice]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost, budoucnost]
 obraz: "Vojáci-svazáci myslí na mír, ale v nebezpečí půjdou do boje."

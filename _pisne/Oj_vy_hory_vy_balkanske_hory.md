@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [vudce, obet, priroda, sssr, solidarita, prace]
 hlavni_motiv: vudce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost, budoucnost]
 vzory: [Dimitrov]

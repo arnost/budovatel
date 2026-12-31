@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [boj, vlast, priroda, armada, mir]
 hlavni_motiv: vlast
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 obraz: "Sibiřský hoch táhne válkou až k Berlínu a vrací se k Jeniseji."

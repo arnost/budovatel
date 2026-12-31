@@ -4,7 +4,7 @@ obdobi: sedesata
 zeme: sssr
 motivy: [sssr, prace, deti, vlast]
 hlavni_motiv: sssr
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Sovětský kosmonaut shlíží z výšky na krásnou Zemi a rodnou Rus."

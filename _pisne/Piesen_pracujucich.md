@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: slovensko
 motivy: [boj, prace, mir, solidarita, vlast, radost]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 obraz: "Vítězná píseň slovenských bojovníků se mění v radostnou píseň pracujících."

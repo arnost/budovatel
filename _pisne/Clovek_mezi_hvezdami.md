@@ -4,7 +4,7 @@ obdobi: sedesata
 zeme: cesko
 motivy: [budoucnost, sssr]
 hlavni_motiv: budoucnost
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "První člověk letí sám vesmírem a odpovídá Zemi rusky."

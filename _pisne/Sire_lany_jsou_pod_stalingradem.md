@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [vesnice, boj, obet, prace, priroda]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost]
 obraz: "Traktoristé vyorají láhev s posledním dopisem padlých námořníků od Stalingradu."

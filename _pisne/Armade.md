@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: bulharsko
 motivy: [boj, armada, svatek, revoluce, nepritel]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost, budoucnost]
 obraz: "Lid, odvěký bojovník, znovu se zbraní čelí nepříteli a zvítězí."

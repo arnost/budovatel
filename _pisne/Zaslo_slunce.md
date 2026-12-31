@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [armada, boj, obet, vlast, vudce, priroda, nepritel]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost, pritomnost, budoucnost]
 nepritel: [okupanti]

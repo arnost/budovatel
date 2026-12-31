@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: spanelsko
 motivy: [boj, armada, obet]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 nepritel: [fasiste]

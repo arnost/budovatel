@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: cesko
 motivy: [bida]
 hlavni_motiv: bida
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Lakomý špaček sní všechny třešně a ptáci ho posměšně nazvou vlastencem."

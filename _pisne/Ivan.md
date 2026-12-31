@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [priroda]
 hlavni_motiv: priroda
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Skřivánek ráno budí zívajícího Ivánka."

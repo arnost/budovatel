@@ -4,7 +4,7 @@ obdobi: selske
 zeme: cesko
 motivy: [revoluce]
 hlavni_motiv: revoluce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 vzory: [Boček]

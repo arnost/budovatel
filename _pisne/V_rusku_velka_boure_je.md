@@ -4,7 +4,7 @@ obdobi: delnicke
 zeme: cesko
 motivy: [revoluce, boj, zena, obet, solidarita, nepritel]
 hlavni_motiv: revoluce
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost, budoucnost]
 nepritel: [cari_a_slechta]

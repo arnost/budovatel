@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: korea
 motivy: [boj, vlast, obet]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Hrdinný partyzán pod praporem s hvězdou stráží a brání jednotnou vlast."

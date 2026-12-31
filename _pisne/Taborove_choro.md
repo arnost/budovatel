@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: bulharsko
 motivy: [radost, priroda]
 hlavni_motiv: radost
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Veselý tanec choro u táboráku v horách přeruší výkřik o medvědovi."

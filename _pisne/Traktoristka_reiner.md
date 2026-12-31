@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [vesnice, zena, prace]
 hlavni_motiv: vesnice
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Dívka na traktoru předjede pyšného chasníka s koňmi, který skončí v příkopu."

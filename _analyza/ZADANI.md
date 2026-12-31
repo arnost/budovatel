@@ -19,7 +19,7 @@ Přečti KAŽDOU píseň celou (ne jen začátek) a zapiš za ni do výstupního
   laska (milostný motiv), zena (žena jako pracovnice, matka, hrdinka), svatek (1. máj, výročí, oslava, festival), budoucnost (zítřek, šťastná budoucnost, komunismus jako cíl),
   bida (minulost bídy, útlaku, pánů), obet (smrt, padlí, oběť, památka mrtvých), radost (zpěv, veselí, tanec, píseň o písni), nepritel (výslovně jmenovaný nepřítel).
 - `hlavni` – jediný nejdůležitější motiv z téhož seznamu.
-- `mluvci` – kdo píseň „mluví“: "my" (kolektivní my), "ja" (lyrický subjekt já), "vypravec" (vypráví o někom ve 3. osobě), "dialog", "smiseny".
+- `mluvci` – kdo píseň „mluví“: "my" (kolektivní my), "ja" (lyrický subjekt já), "treti_osoba" (vypráví o někom ve 3. osobě, mluvčí sám nevystupuje), "dialog", "smiseny".
 - `vyzva` – true, pokud píseň vyzývá rozkazovacím způsobem (pojďte, vstaňte, vpřed, budujte…) aspoň v jednom verši refrénu nebo opakovaně.
 - `cas` – které časové roviny text obsahuje: "minulost" (zlá minulost, útlak, válka za námi), "pritomnost" (teď budujeme/bojujeme), "budoucnost" (zítřek, co bude).
 - `nepritel` – kdo je nepřítel, krátká obecná označení: "fasiste", "imperialiste", "kapitaliste" (páni, buržoazie, vykořisťovatelé), "valecni stvaci", "kulaci", "zradci" (titovci, škůdci, sabotéři), "kolonialiste", "cari a slechta", "okupanti" (jiní), jinak prázdný seznam.

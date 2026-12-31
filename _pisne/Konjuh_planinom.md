@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: jugoslavie
 motivy: [boj, obet, priroda, prumysl]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 obraz: "Partyzáni pohřbívají padlého horníka v lesích hory, nad níž vlaje rudá vlajka."

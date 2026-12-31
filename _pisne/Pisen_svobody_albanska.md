@@ -4,7 +4,7 @@ obdobi: mezivalecne
 zeme: albanie
 motivy: [boj, mladez, nepritel, bida, vlast]
 hlavni_motiv: boj
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 nepritel: [fasiste]

@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [prace, vlast]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost]
 obraz: "Brigádníci pochodují po silnici budovat republiku."

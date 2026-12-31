@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: nemecko
 motivy: [prace, prumysl, vesnice]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Havíř, rolník i dělník u strojů pracují pro pětiletý plán."

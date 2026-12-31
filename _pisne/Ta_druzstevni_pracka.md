@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [vesnice, prace, zena, deti, solidarita]
 hlavni_motiv: vesnice
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Družstevní pračka pere pro školku a družstevnice posílají peníze do Koreje."

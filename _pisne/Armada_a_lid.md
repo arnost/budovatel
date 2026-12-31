@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cina
 motivy: [armada, mir, vlast]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost, budoucnost]
 obraz: "Lid a armáda kráčejí v bratrském spojenectví a chrání mír."

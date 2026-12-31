@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: sssr
 motivy: [boj, obet, zena, priroda, nepritel]
 hlavni_motiv: obet
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [minulost]
 nepritel: [cari_a_slechta]

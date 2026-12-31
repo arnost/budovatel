@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: cesko
 motivy: [armada]
 hlavni_motiv: armada
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Opilý vojenský šofér má sen o katastrofální jízdě a slíbí jezdit rozvážně."

@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: madarsko
 motivy: [prace, mladez, vesnice, radost, budoucnost, prumysl]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: true
 cas: [pritomnost, budoucnost]
 obraz: "Píseň letí krajem a svolává mládež na brigády do vesnic."

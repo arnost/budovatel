@@ -4,7 +4,7 @@ obdobi: budovatelske
 zeme: polsko
 motivy: [prace, laska, zena]
 hlavni_motiv: prace
-mluvci: vypravec
+mluvci: treti_osoba
 vyzva: false
 cas: [pritomnost]
 obraz: "Dva chlapci kvůli stavbám zapomenou na svatbu a dívka se stane údernicí."
